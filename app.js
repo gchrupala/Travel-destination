@@ -103,7 +103,7 @@ const FACT = [
     const { city, high, rain } = FACTS[code], m = state.month;
     if (!high) return { long: `There are no weather measurements for ${city}.` };
     const t = `${high[m]}°C`.replace('-', '−'), days = `${rain[m]} rainy ${rain[m] === 1 ? 'day' : 'days'}`;
-    return { value: high[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
+    return { value: high[m], rain: rain[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
   },
   function beauty(code) {
     return { short: 'scenery', panel: () => [
@@ -127,9 +127,45 @@ function factFor(row, c) {
   return !FACT[c] ? null : code ? FACT[c](code) : { long: 'There is no information for this name.' };
 }
 
+/* ---------- suggested scores ---------- */
+// Fixed rules, also explained at the bottom of the page. Each returns [score, reason].
+const ADVICE = [
+  ({ value: km }) => km <= 1000 ? [5, 'it’s close by'] : km <= 2500 ? [4, 'it’s fairly close'] : km <= 5000 ? [3, 'it’s a medium distance']
+    : km <= 9000 ? [2, 'it’s far away'] : [1, 'it’s very far away'],
+  ({ value: percent }) => percent <= -40 ? [5, 'it’s much cheaper than home'] : percent <= -15 ? [4, 'it’s cheaper than home'] : percent < 15 ? [3, 'prices are similar to home']
+    : percent < 40 ? [2, 'it’s more expensive than home'] : [1, 'it’s much more expensive than home'],
+  ({ value: t, rain }) => {
+    const [score, feel] = t >= 20 && t <= 28 ? [5, 'pleasantly warm'] : t >= 16 && t <= 31 ? [4, t < 20 ? 'mild' : 'quite hot'] : t >= 11 && t <= 34 ? [3, t < 16 ? 'cool' : 'hot']
+      : t >= 5 && t <= 38 ? [2, t < 11 ? 'chilly' : 'very hot'] : [1, t < 5 ? 'cold' : 'extremely hot'];
+    return rain >= 16 ? [Math.max(1, score - 1), `it’s ${feel}, but it rains often`] : [score, `it’s ${feel} and not too rainy`];
+  },
+];
+function adviceFor(row, c) {
+  if (!state.advise || !ADVICE[c]) return null;
+  const fact = factFor(row, c);
+  return fact.value === undefined ? null : ADVICE[c](fact);
+}
+let filled = [];   // boxes just filled with suggestions, so that can be undone
+const unfilled = () => inPlay().flatMap(row => ADVICE.map((_, c) => ({ row, c, n: row.scores[c] === null ? adviceFor(row, c)?.[0] : null }))).filter(b => b.n);
+function fillSuggestions() {
+  if (filled.length) {
+    for (const { row, c, n } of filled) if (row.scores[c] === n) row.scores[c] = null;
+    filled = [];
+  } else {
+    filled = unfilled();
+    for (const { row, c, n } of filled) row.scores[c] = n;
+  }
+  if (sorted && sorted.column !== 0) sorted = null;
+  note = '';
+  save(); paint();
+  if (filled.length) revealIfDone();
+}
+$('advise').onchange = e => { state.advise = e.target.checked; filled = []; save(); paint(); };
+$('fill').onclick = fillSuggestions;
+
 function fillSelect(select, first, choices, onpick) {
   select.append(new Option(first, ''), ...choices.map(([value, text]) => new Option(text, value)));
-  select.onchange = () => { onpick(select.value); save(); paint(); };
+  select.onchange = () => { onpick(select.value); filled = []; save(); paint(); };
   return select;
 }
 const makeSelect = {
@@ -151,6 +187,8 @@ function factPanel(row, c) {
   if (fact.panel) return el('div', { className: 'facts' }, ...fact.panel());
   const all = inPlay().map(r => [r, factFor(r, c)]).filter(([, f]) => f.value !== undefined).sort((a, b) => a[1].value - b[1].value);
   const panel = el('div', { className: 'facts' }, el('strong', { textContent: fact.long }));
+  const advice = adviceFor(row, c);
+  if (advice) panel.append(el('div', { className: 'advice', textContent: `Suggested score: ${advice[0]}, because ${advice[1]}.` }));
   if (all.length > 1) panel.append(el('ul', {}, ...all.map(([r, f]) =>
     el('li', { className: r === row ? 'this' : '' }, el('span', { textContent: r.name.trim() }), el('span', { textContent: f.extra ? `${f.short}, ${f.extra}` : f.short })))));
   return panel;
@@ -240,10 +278,13 @@ function paint() {
       const fact = name && factFor(row, c)?.short || '';
       b.firstChild.textContent = row.scores[c] ?? '';
       b.lastChild.textContent = fact;
+      const advice = name && row.scores[c] === null && adviceFor(row, c);
+      b.firstChild.dataset.hint = advice ? advice[0] : '+';
+      b.classList.toggle('hinted', !!advice);
       b.style.setProperty('--s', row.scores[c] ?? 0);
       b.classList.toggle('high', row.scores[c] >= 4);
       b.disabled = locked || row.out;
-      b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}`);
+      b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}${advice ? `, suggested ${advice[0]}` : ''}`);
     });
     v.tot.firstChild.textContent = name && isFull(row) ? total(row) : '';
   }
@@ -260,6 +301,10 @@ function paint() {
   $('trip-hint').hidden = !!state.home && Number.isInteger(state.month);
   $('mode-solo').checked = state.mode === 'solo';
   $('mode-vote').checked = state.mode === 'vote';
+  $('advise').checked = !!state.advise;
+  $('fill').hidden = !state.advise;
+  $('fill').disabled = !filled.length && !unfilled().length;
+  $('fill').textContent = filled.length ? 'Undo the suggested scores' : 'Use the suggested scores';
   $('people-box').hidden = state.mode !== 'vote';
   if (document.activeElement !== $('people')) $('people').value = state.people;
 
@@ -281,6 +326,7 @@ function addRow() {
 }
 function removeRow(row) {
   state.rows = state.rows.filter(r => r !== row);
+  filled = filled.filter(b => b.row !== row);
   if (!state.rows.length) state.rows.push(newRow());
   save(); build();
 }
@@ -336,6 +382,7 @@ function nameKeys(e, row, input) {
 /* ---------- filling in boxes ---------- */
 function setScore(row, c, n) {
   row.scores[c] = n;
+  filled = filled.filter(b => b.row !== row || b.c !== c);
   if (sorted && sorted.column !== 0) sorted = null;
   note = '';
   save(); paint();
@@ -390,9 +437,11 @@ function drawAsk() {
     if (voting) { votes.push(n); drawAsk(); }
     else { setScore(row, c, n); $('ask').close(); }
   };
+  const advice = adviceFor(row, c);
   const picks = el('div', { className: 'picks' }, ...[1, 2, 3, 4, 5].map(n => {
     const b = button(n, () => pick(n));
     b.style.setProperty('--s', n);
+    if (advice?.[0] === n) { b.classList.add('hint'); b.setAttribute('aria-label', `${n}, suggested`); }
     if (!voting) b.setAttribute('aria-pressed', row.scores[c] === n);
     return b;
   }));
@@ -451,6 +500,7 @@ async function accept() {
   $('result-buttons').replaceChildren();
   if (!calm.matches) await Promise.all([confetti(), fly()]);
   for (const r of state.rows) { r.scores.fill(null); r.out = false; }
+  filled = [];
   if (sorted?.column !== 0) sorted = null;
   note = `You chose ${name}! The table is ready for a new decision.`;
   save(); backToList();
@@ -563,7 +613,7 @@ $('reset').onclick = () => {
   clearTimeout(sure);
   if (sure) {
     sure = 0; $('reset').textContent = 'Start over';
-    state.rows = blank(); note = ''; sorted = null;
+    state.rows = blank(); filled = []; note = ''; sorted = null;
     save(); build();
   } else {
     $('reset').textContent = 'Really erase everything?';

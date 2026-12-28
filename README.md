@@ -9,6 +9,8 @@ Open `index.html` in a browser. There is nothing to install or build.
 
 Entries are remembered in your browser. Categories are listed at the top of `app.js`; the table layout in `style.css` expects five.
 
+Turn on "Suggest scores" for suggested scores for distance, cost and weather. The rules are in `ADVICE` in `app.js` and in the table at the bottom of the page; change both together.
+
 Click a column heading to sort by it (highest first; click again to reverse). On phones, use "Sort by" above the list.
 
 Choose where you travel from and in which month, and the app shows the distance, the price level compared with home and the usual weather. These facts are in `facts.js`, made by `tools/make_facts.py` from GeoNames (CC BY 4.0), World Bank (CC BY 4.0) and CRU TS 4.10 (ODbL) data; `facts.js` is therefore available under the ODbL.

@@ -45,9 +45,17 @@ fieldset :focus-visible+span{outline:3px solid var(--white);outline-offset:2px}
 /* the boarding passes */
 main{padding:22px var(--side) 30px}
 .row{position:relative;display:grid;grid-template-columns:minmax(230px,3.6fr) repeat(5,minmax(0,1fr)) minmax(92px,1.05fr)}
-.head{color:var(--white);font-weight:600;font-size:15px;line-height:1.15;margin-bottom:10px}
-.head>*{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;text-align:center}
-.head>:first-child{align-items:flex-start}
+.head{color:var(--white);font-weight:600;font-size:15px;line-height:1.15;margin-bottom:6px}
+.head>*{display:grid}
+.head button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:8px 4px 14px;border-radius:12px;background:none;line-height:1.15;color:inherit}
+.head button:hover:enabled{background:var(--deep)}
+.head>:first-child button{align-items:flex-start;padding-left:14px;margin-left:-14px}
+.head [aria-sort] button::after{content:"";position:absolute;bottom:3px;left:50%;margin-left:-6px;border:6px solid transparent;border-bottom-width:0;border-top-color:transparent}
+.head>:first-child button::after{left:20px!important}
+.head button:hover::after{border-top-color:#5f94b3!important}
+.head [aria-sort=descending] button::after{border-top-color:var(--sun)!important}
+.head [aria-sort=ascending] button::after{border-width:0 6px 6px;border-bottom-color:var(--sun)}
+#sort-box{display:none}
 .head svg,#ask-icon svg{width:30px;height:30px;fill:none;stroke:var(--sun);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #rows{display:grid;gap:12px}
 #rows .row{background:var(--white);border-radius:14px;transition:background .5s,opacity .5s}
@@ -57,7 +65,7 @@ main{padding:22px var(--side) 30px}
 .flag .flagbox::after{background:linear-gradient(102deg,transparent 8%,rgb(255 255 255/.2) 20%,rgb(0 20 40/.13) 36%,transparent 48%,rgb(255 255 255/.2) 62%,rgb(0 20 40/.13) 80%,transparent 94%)}
 .row:not(.flag) .flagbox::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%2389b3c8' stroke-width='2'%3E%3Ccircle cx='24' cy='24' r='17'/%3E%3Cellipse cx='24' cy='24' rx='7.5' ry='17'/%3E%3Cpath d='M7 24h34M10 15h28M10 33h28'/%3E%3C/svg%3E") center/50px no-repeat}
 .name{flex:1;display:grid}
-.country input{width:100%;padding:8px 0 4px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;font:700 27px/1.1 var(--title);letter-spacing:-.01em;text-overflow:ellipsis}
+.country input{width:100%;padding:3px 0 0;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;font:700 27px/1.5 var(--title);letter-spacing:-.01em;text-overflow:ellipsis}
 .country .long input{font-size:20px}
 .country .longest input{font-size:16px}
 .country input::placeholder{color:var(--soft);opacity:1;font-weight:400}
@@ -179,6 +187,11 @@ a{color:inherit}
   form{padding-block:16px}
   fieldset{margin-left:0}
   .head{display:none}
+  #sort-box{display:flex;align-items:center;gap:10px;margin-bottom:16px;color:var(--white)}
+  #sort-box label{flex:none}
+  #sort{flex:0 1 210px;color:var(--ink)}
+  #reverse{color:var(--ink)}
+  #reverse:disabled{background:#2a6388;color:#a9c9da}
   #rows .row{grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,1.15fr)}
   .country{grid-column:1/-1;height:84px;gap:12px}
   .flagbox{width:104px;border-radius:14px 0 14px 0}

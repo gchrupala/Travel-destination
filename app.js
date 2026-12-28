@@ -157,16 +157,48 @@ function factPanel(row, c) {
 }
 
 /* ---------- the table ---------- */
-$('head').append(...['Country', ...CATEGORIES, 'Total'].map(t => el('div', { role: 'columnheader', textContent: t })));
-[...$('head').children].slice(1, -1).forEach((h, c) => h.insertAdjacentHTML('afterbegin', icon(c)));
+const COLUMNS = ['Country', ...CATEGORIES, 'Total'];
+$('head').append(...COLUMNS.map((name, i) => {
+  const b = button(name, () => sortBy(i));
+  if (CATEGORIES[i - 1]) b.insertAdjacentHTML('afterbegin', icon(i - 1));
+  return el('div', { role: 'columnheader' }, b);
+}));
+$('sort').append(new Option('choose', ''), ...COLUMNS.map((name, i) => new Option(name, i)));
+$('sort').onchange = e => { if (e.target.value) sortBy(+e.target.value, false); };
+$('reverse').onclick = () => { if (sorted) sortBy(sorted.column, !sorted.reversed); };
 const views = new Map();   // row -> its elements
+
+/* ---------- sorting ---------- */
+let sorted = null;   // { column, reversed } while the rows are still in that order
+const BETTER = [-1, -1, 1];   // near, cheap and warm come first when scores are equal
+
+// Sorts once, so rows don't jump around while people are scoring.
+// A to Z or highest score first; choosing the same column again reverses it.
+function sortBy(column, reversed = sorted?.column === column && !sorted.reversed) {
+  const c = column - 1, way = reversed ? -1 : 1;
+  const score = r => column === COLUMNS.length - 1 ? (isFull(r) ? total(r) : null) : r.scores[c];
+  const fact = r => { const v = factFor(r, c)?.value; return v === undefined ? null : v * BETTER[c]; };
+  // Boxes with nothing in them go last in both directions
+  const high = (a, b) => a === b ? 0 : a === null ? 1 : b === null ? -1 : (b - a) * way;
+  const before = new Map([...views].map(([r, v]) => [r, v.root.offsetTop]));
+  state.rows.sort((a, b) => !b.name.trim() - !a.name.trim() ? !a.name.trim() - !b.name.trim()
+    : column === 0 ? a.name.trim().localeCompare(b.name.trim()) * way
+    : high(score(a), score(b)) || high(fact(a), fact(b)));
+  $('rows').append(...state.rows.map(r => views.get(r).root));
+  sorted = { column, reversed };
+  save(); paint();
+  if (!calm.matches) for (const [r, v] of views) {
+    const move = before.get(r) - v.root.offsetTop;
+    if (move) v.root.animate([{ transform: `translateY(${move}px)` }, { transform: 'none' }], { duration: 350, easing: 'ease-out' });
+  }
+}
 
 function build() {
   views.clear();
   $('rows').replaceChildren(...state.rows.map(row => {
     const input = el('input', { placeholder: 'Country name', size: 1, autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country name', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
     input.value = row.name;
-    input.oninput = () => { row.name = input.value; note = ''; save(); paint(); suggest(row, input); };
+    input.oninput = () => { row.name = input.value; note = ''; sorted = null; save(); paint(); suggest(row, input); };
     input.onkeydown = e => nameKeys(e, row, input);
     input.onblur = closeSuggest;
     const side = button('×', () => row.out ? putBack(row) : removeRow(row));
@@ -217,7 +249,12 @@ function paint() {
   }
   $('board').classList.toggle('locked', locked);
   $('tools').hidden = locked;
-  $('settings').inert = $('trip').inert = locked;
+  $('settings').inert = $('head').inert = $('sort-box').inert = locked;
+  $('sort-box').hidden = named().length < 2;
+  $('sort').value = sorted ? sorted.column : '';
+  $('reverse').disabled = !sorted;
+  [...$('head').children].forEach((h, i) =>
+    h.setAttribute('aria-sort', sorted?.column !== i ? 'none' : (i === 0) !== sorted.reversed ? 'ascending' : 'descending'));
   $('home').value = state.home || '';
   $('month').value = state.month ?? '';
   $('trip-hint').hidden = !!state.home && Number.isInteger(state.month);
@@ -299,6 +336,7 @@ function nameKeys(e, row, input) {
 /* ---------- filling in boxes ---------- */
 function setScore(row, c, n) {
   row.scores[c] = n;
+  if (sorted && sorted.column !== 0) sorted = null;
   note = '';
   save(); paint();
 }
@@ -413,6 +451,7 @@ async function accept() {
   $('result-buttons').replaceChildren();
   if (!calm.matches) await Promise.all([confetti(), fly()]);
   for (const r of state.rows) { r.scores.fill(null); r.out = false; }
+  if (sorted?.column !== 0) sorted = null;
   note = `You chose ${name}! The table is ready for a new decision.`;
   save(); backToList();
   $('board').classList.remove('flying');
@@ -524,7 +563,7 @@ $('reset').onclick = () => {
   clearTimeout(sure);
   if (sure) {
     sure = 0; $('reset').textContent = 'Start over';
-    state.rows = blank(); note = '';
+    state.rows = blank(); note = ''; sorted = null;
     save(); build();
   } else {
     $('reset').textContent = 'Really erase everything?';

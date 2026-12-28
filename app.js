@@ -33,6 +33,48 @@ for (const lang of navigator.languages || []) try {
 } catch { /* language not supported */ }
 const flagOf = name => codes.get(norm(name));
 
+// Draws the flag undistorted, and continues its left and right edges to fill the wide box
+const images = new Map();
+function flagImage(code) {
+  if (!images.has(code)) images.set(code, new Promise((ok, no) => {
+    const img = new Image();
+    img.onload = () => ok(img);
+    img.onerror = () => { images.delete(code); no(); };
+    img.src = `flags/${code}.svg`;
+  }));
+  return images.get(code);
+}
+async function drawFlag(view, code) {
+  const { canvas, country } = view, scale = Math.min(devicePixelRatio || 1, 3);
+  const W = Math.round(country.clientWidth * scale), H = Math.round(country.clientHeight * scale);
+  const drawing = `${code} ${W} ${H}`;
+  if (!code || !W || view.drawing === drawing) return;
+  view.drawing = drawing;
+  const img = await flagImage(code).catch(() => null);
+  if (view.drawing !== drawing) return;   // the name or the size changed meanwhile
+  if (!img) { view.drawing = ''; return; }
+  const w = Math.round(H * 4 / 3), x = W - w - Math.round(56 * scale);
+  const flat = el('canvas', { width: w, height: H });
+  flat.getContext('2d').drawImage(img, 0, 0, w, H);
+  canvas.width = W; canvas.height = H;
+  const g = canvas.getContext('2d');
+  g.imageSmoothingEnabled = false;
+  if (code === 'np') {   // Nepal's flag is not a rectangle, so its edges can't be continued
+    g.fillStyle = '#fff';
+    g.fillRect(0, 0, W, H);
+  } else {
+    g.drawImage(flat, 1, 0, 1, H, 0, 0, x + 1, H);
+    g.drawImage(flat, w - 2, 0, 1, H, x + w - 1, 0, W - x - w + 1, H);
+  }
+  g.drawImage(flat, x, 0);
+  // soft folds, like cloth
+  const folds = g.createLinearGradient(0, 0, W, H * .6);
+  for (let i = 0; i <= 12; i++) folds.addColorStop(i / 12, i % 2 ? 'rgb(255 255 255 / .13)' : 'rgb(30 40 50 / .13)');
+  g.fillStyle = folds;
+  g.fillRect(0, 0, W, H);
+}
+const sizes = new ResizeObserver(() => { for (const [row, v] of views) drawFlag(v, flagOf(row.name)); });
+
 /* ---------- state ---------- */
 const newRow = () => ({ name: '', scores: CATEGORIES.map(() => null), out: false });
 const blank = () => Array.from({ length: START_ROWS }, newRow);
@@ -59,15 +101,20 @@ $('head').append(...['Country', ...CATEGORIES, 'Total'].map(t => el('div', { rol
 const views = new Map();   // row -> its elements
 
 function build() {
+  sizes.disconnect();
   views.clear();
   $('rows').replaceChildren(...state.rows.map(row => {
-    const input = el('input', { placeholder: 'Country name', autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country name', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
+    const input = el('input', { placeholder: 'Country name', size: 1, autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country name', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
     input.value = row.name;
     input.oninput = () => { row.name = input.value; note = ''; save(); paint(); suggest(row, input); };
     input.onkeydown = e => nameKeys(e, row, input);
     input.onblur = closeSuggest;
     const side = button('×', () => row.out ? putBack(row) : removeRow(row));
-    const country = el('div', { className: 'country', role: 'rowheader' }, input, side);
+    const canvas = el('canvas', { 'aria-hidden': 'true' });
+    const label = el('div', { className: 'name' }, input);
+    const country = el('div', { className: 'country', role: 'rowheader' }, canvas, label, side);
+    country.onclick = e => { if (e.target !== side) input.focus(); };
+    sizes.observe(country);
     const scores = CATEGORIES.map((cat, c) => {
       const b = el('button', { type: 'button', className: 'score', 'data-l': cat, role: 'cell' });
       b.onclick = () => openBox(row, c);
@@ -76,7 +123,7 @@ function build() {
     });
     const tot = el('div', { className: 'total', role: 'cell', 'data-l': 'Total' });
     const root = el('div', { className: 'row', role: 'row' }, country, ...scores, tot);
-    views.set(row, { root, input, side, country, scores, tot });
+    views.set(row, { root, input, side, country, canvas, label, scores, tot });
     return root;
   }));
   paint();
@@ -92,7 +139,9 @@ function paint() {
     const best = winner ? row === winner : tied.includes(row);
     v.root.classList.toggle('win', locked && best);
     v.root.classList.toggle('lose', locked && !best);
-    v.country.style.backgroundImage = code ? `url(flags/${code}.svg)` : '';
+    v.label.dataset.name = row.name || 'Country name';
+    v.label.classList.toggle('long', row.name.length > 15);
+    drawFlag(v, code);
     v.input.disabled = locked || row.out;
     v.side.textContent = row.out ? 'Put back' : '×';
     v.side.setAttribute('aria-label', `${row.out ? 'Put back' : 'Remove'} ${name || 'empty row'}`);
@@ -148,7 +197,7 @@ function suggest(row, input) {
   $('suggest').replaceChildren(...options.map(([code, name], i) =>
     el('li', { id: `option-${i}`, role: 'option', onmousedown: e => { e.preventDefault(); choose(i); } },
       el('img', { src: `flags/${code}.svg`, alt: '' }), name)));
-  const box = input.parentNode.getBoundingClientRect();
+  const box = input.closest('.country').getBoundingClientRect();
   Object.assign($('suggest').style, { left: `${box.left + scrollX}px`, top: `${box.bottom + scrollY}px`, width: `${box.width}px` });
   $('suggest').hidden = false;
   input.setAttribute('aria-expanded', 'true');

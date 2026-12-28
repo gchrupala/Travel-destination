@@ -13,9 +13,11 @@ Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Font: EB Garamon
 
 ## Installing on a phone
 
-The app has to be served from an https address. Open that address on the phone, then:
+Open https://gchrupala.github.io/Travel-destination/ on the phone, then:
 
 - **Android (Chrome):** tap "Install the app" under the table, or menu > "Add to Home screen".
 - **iPhone (Safari):** Share > "Add to Home Screen".
 
 After the first visit it also works without internet. When you change the files, people see the new version the second time they open the app.
+
+Hosting is GitHub Pages: Settings > Pages > "Deploy from a branch", folder `/ (root)`. There is no build step.

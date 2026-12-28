@@ -1,6 +1,14 @@
 {
 const CATEGORIES = ['Distance', 'Cost', 'Weather', 'Beauty', 'Special places'];
-const START_ROWS = 5;
+const ICONS = [
+  '<circle cx="6" cy="23" r="3"/><path d="M9 23h9a5 5 0 0 0 0-10h-6a4.5 4.5 0 0 1 0-9h7M17 1l4 3-4 3"/>',
+  '<circle cx="15" cy="15" r="12"/><path d="M19.5 10.500a6 6 0 1 0 0 9M7.5 13.500h8M7.5 17h7"/>',
+  '<circle cx="11" cy="10" r="5"/><path d="M11 1v1M2 10h1M4.6 3.6l.8.8M17.4 3.6l-.8.8M10 25h12a4.5 4.5 0 0 0 .5-9 6.5 6.5 0 0 0-12.3 1.200A4 4 0 0 0 10 25z"/>',
+  '<path d="M1 25l9-15 5 8 3.5-5L28 25z"/><circle cx="21" cy="6" r="3"/>',
+  '<path d="M15 28C8 20 5 16 5 11.500a10 10 0 0 1 20 0C25 16 22 20 15 28z"/><path d="M15 7l1.5 3 3.3.5-2.4 2.3.6 3.200-3-1.5-3 1.5.6-3.200-2.4-2.3 3.3-.5z"/>',
+];
+const icon = c => `<svg viewBox="0 0 30 30">${ICONS[c]}</svg>`;
+const START_ROWS = 4;
 const STORE = 'travel-destination';
 const $ = id => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -32,48 +40,6 @@ for (const lang of navigator.languages || []) try {
   }
 } catch { /* language not supported */ }
 const flagOf = name => codes.get(norm(name));
-
-// Draws the flag undistorted, and continues its left and right edges to fill the wide box
-const images = new Map();
-function flagImage(code) {
-  if (!images.has(code)) images.set(code, new Promise((ok, no) => {
-    const img = new Image();
-    img.onload = () => ok(img);
-    img.onerror = () => { images.delete(code); no(); };
-    img.src = `flags/${code}.svg`;
-  }));
-  return images.get(code);
-}
-async function drawFlag(view, code) {
-  const { canvas, country } = view, scale = Math.min(devicePixelRatio || 1, 3);
-  const W = Math.round(country.clientWidth * scale), H = Math.round(country.clientHeight * scale);
-  const drawing = `${code} ${W} ${H}`;
-  if (!code || !W || view.drawing === drawing) return;
-  view.drawing = drawing;
-  const img = await flagImage(code).catch(() => null);
-  if (view.drawing !== drawing) return;   // the name or the size changed meanwhile
-  if (!img) { view.drawing = ''; return; }
-  const w = Math.round(H * 4 / 3), x = W - w - Math.round(56 * scale);
-  const flat = el('canvas', { width: w, height: H });
-  flat.getContext('2d').drawImage(img, 0, 0, w, H);
-  canvas.width = W; canvas.height = H;
-  const g = canvas.getContext('2d');
-  g.imageSmoothingEnabled = false;
-  if (code === 'np') {   // Nepal's flag is not a rectangle, so its edges can't be continued
-    g.fillStyle = '#fff';
-    g.fillRect(0, 0, W, H);
-  } else {
-    g.drawImage(flat, 1, 0, 1, H, 0, 0, x + 1, H);
-    g.drawImage(flat, w - 2, 0, 1, H, x + w - 1, 0, W - x - w + 1, H);
-  }
-  g.drawImage(flat, x, 0);
-  // soft folds, like cloth
-  const folds = g.createLinearGradient(0, 0, W, H * .6);
-  for (let i = 0; i <= 12; i++) folds.addColorStop(i / 12, i % 2 ? 'rgb(255 255 255 / .13)' : 'rgb(30 40 50 / .13)');
-  g.fillStyle = folds;
-  g.fillRect(0, 0, W, H);
-}
-const sizes = new ResizeObserver(() => { for (const [row, v] of views) drawFlag(v, flagOf(row.name)); });
 
 /* ---------- state ---------- */
 const newRow = () => ({ name: '', scores: CATEGORIES.map(() => null), out: false });
@@ -175,10 +141,10 @@ function factPanel(row, c) {
 
 /* ---------- the table ---------- */
 $('head').append(...['Country', ...CATEGORIES, 'Total'].map(t => el('div', { role: 'columnheader', textContent: t })));
+[...$('head').children].slice(1, -1).forEach((h, c) => h.insertAdjacentHTML('afterbegin', icon(c)));
 const views = new Map();   // row -> its elements
 
 function build() {
-  sizes.disconnect();
   views.clear();
   $('rows').replaceChildren(...state.rows.map(row => {
     const input = el('input', { placeholder: 'Country name', size: 1, autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country name', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
@@ -187,11 +153,10 @@ function build() {
     input.onkeydown = e => nameKeys(e, row, input);
     input.onblur = closeSuggest;
     const side = button('×', () => row.out ? putBack(row) : removeRow(row));
-    const canvas = el('canvas', { 'aria-hidden': 'true' });
+    const flag = el('div', { className: 'flagbox' });
     const label = el('div', { className: 'name' }, input);
-    const country = el('div', { className: 'country', role: 'rowheader' }, canvas, label, side);
+    const country = el('div', { className: 'country', role: 'rowheader' }, flag, label, side);
     country.onclick = e => { if (e.target !== side) input.focus(); };
-    sizes.observe(country);
     const scores = CATEGORIES.map((cat, c) => {
       const b = el('button', { type: 'button', className: 'score', 'data-l': cat, role: 'cell' }, el('span', { className: 'n' }), el('span', { className: 'fact' }));
       b.onclick = () => openBox(row, c);
@@ -199,8 +164,8 @@ function build() {
       return b;
     });
     const tot = el('div', { className: 'total', role: 'cell', 'data-l': 'Total' }, el('span', { className: 'n' }));
-    const root = el('div', { className: 'row', role: 'row' }, country, ...scores, tot);
-    views.set(row, { root, input, side, country, canvas, label, scores, tot });
+    const root = el('div', { className: 'row', role: 'row' }, country, ...scores, tot, el('div', { className: 'shine', role: 'presentation' }));
+    views.set(row, { root, input, side, country, flag, label, scores, tot });
     return root;
   }));
   paint();
@@ -216,9 +181,9 @@ function paint() {
     const best = winner ? row === winner : tied.includes(row);
     v.root.classList.toggle('win', locked && best);
     v.root.classList.toggle('lose', locked && !best);
-    v.label.dataset.name = row.name || 'Country name';
-    v.label.classList.toggle('long', row.name.length > 15);
-    drawFlag(v, code);
+    v.label.classList.toggle('long', row.name.length > 12);
+    v.label.classList.toggle('longest', row.name.length > 17);
+    v.flag.style.backgroundImage = code ? `url(flags/${code}.svg)` : '';
     v.input.disabled = locked || row.out;
     v.side.textContent = row.out ? 'Put back' : '×';
     v.side.setAttribute('aria-label', `${row.out ? 'Put back' : 'Remove'} ${name || 'empty row'}`);
@@ -226,6 +191,8 @@ function paint() {
       const fact = name && factFor(row, c)?.short || '';
       b.firstChild.textContent = row.scores[c] ?? '';
       b.lastChild.textContent = fact;
+      b.style.setProperty('--s', row.scores[c] ?? 0);
+      b.classList.toggle('high', row.scores[c] >= 4);
       b.disabled = locked || row.out;
       b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}`);
     });
@@ -346,6 +313,7 @@ function openBox(row, c) {
 function drawAsk() {
   const { row, c, votes } = ask, voting = state.mode === 'vote', people = state.people;
   $('ask-title').textContent = `${row.name.trim()}: ${CATEGORIES[c].toLowerCase()}`;
+  $('ask-icon').innerHTML = icon(c);
   const body = $('ask-body'), after = el('div', { className: 'after' });
 
   if (voting && votes.length === people) {
@@ -369,6 +337,7 @@ function drawAsk() {
   };
   const picks = el('div', { className: 'picks' }, ...[1, 2, 3, 4, 5].map(n => {
     const b = button(n, () => pick(n));
+    b.style.setProperty('--s', n);
     if (!voting) b.setAttribute('aria-pressed', row.scores[c] === n);
     return b;
   }));
@@ -449,7 +418,7 @@ function confetti() {
   canvas.style.cssText = 'width:100%;height:100%';
   $('sky').append(canvas);
   const g = canvas.getContext('2d');
-  const colors = ['#e3b23c', '#fbe6a2', '#ffffff', '#6fb9ea', '#343a40'];
+  const colors = ['#ffd046', '#f4593b', '#ffffff', '#1379a9', '#ff9f66'];
   const bits = Array.from({ length: clamp(W / 5, 90, 240) | 0 }, (_, i) => ({
     x: Math.random() * W, y: -20 - Math.random() * H * 1.1, fall: H * (.36 + Math.random() * .2),
     size: 7 + Math.random() * 8, sway: 15 + Math.random() * 30, spin: 1 + Math.random() * 4, color: colors[i % colors.length],
@@ -477,19 +446,19 @@ const PLANE = `<svg viewBox="0 0 900 330" width="100%" style="display:block">
     <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f1f7"/><stop offset="1" stop-color="#93a6b4"/></linearGradient>
     <clipPath id="body"><path d="M30 128C120 118 200 112 300 112H740C810 112 868 142 884 172C878 198 820 216 740 216H330C210 214 100 176 30 146Z"/></clipPath>
   </defs>
-  <path d="M470 124L390 40H424L570 124Z" fill="#a9bac7" stroke="#343a40" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M42 134L18 14H78L188 124Z" fill="#6fb9ea" stroke="#343a40" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M27 58H118L148 86H33Z" fill="#e3b23c"/>
-  <g clip-path="url(#body)"><path d="M0 100H900V230H0Z" fill="url(#hull)"/><path d="M0 184C200 176 600 182 900 176V190C600 196 300 192 0 200Z" fill="#e3b23c"/><path d="M0 200C300 192 600 196 900 190V240H0Z" fill="#6fb9ea"/></g>
-  <path d="M30 128C120 118 200 112 300 112H740C810 112 868 142 884 172C878 198 820 216 740 216H330C210 214 100 176 30 146Z" fill="none" stroke="#343a40" stroke-width="3"/>
-  <path d="M806 134L842 150C848 153 850 157 846 158L806 156Z" fill="#343a40"/>
-  <g fill="#343a40">${Array.from({ length: 24 }, (_, i) => i === 11 ? '' : `<rect x="${238 + i * 22}" y="140" width="11" height="16" rx="5"/>`).join('')}</g>
-  <rect x="775" y="134" width="19" height="42" rx="4" fill="none" stroke="#343a40" stroke-width="2"/>
-  <rect x="186" y="134" width="18" height="40" rx="4" fill="none" stroke="#343a40" stroke-width="2"/>
-  <path d="M50 142L4 176H48L150 152Z" fill="url(#wing)" stroke="#343a40" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M442 226H524C540 230 544 262 524 268H442C428 260 428 234 442 226Z" fill="#fff" stroke="#343a40" stroke-width="3"/>
-  <ellipse cx="526" cy="247" rx="9" ry="20" fill="#343a40"/>
-  <path d="M400 192H560C540 214 400 300 300 316H262C300 280 360 220 400 192Z" fill="url(#wing)" stroke="#343a40" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M470 124L390 40H424L570 124Z" fill="#a9bac7" stroke="#0a2a42" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42 134L18 14H78L188 124Z" fill="#f4593b" stroke="#0a2a42" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M27 58H118L148 86H33Z" fill="#ffd046"/>
+  <g clip-path="url(#body)"><path d="M0 100H900V230H0Z" fill="url(#hull)"/><path d="M0 184C200 176 600 182 900 176V190C600 196 300 192 0 200Z" fill="#ffd046"/><path d="M0 200C300 192 600 196 900 190V240H0Z" fill="#f4593b"/></g>
+  <path d="M30 128C120 118 200 112 300 112H740C810 112 868 142 884 172C878 198 820 216 740 216H330C210 214 100 176 30 146Z" fill="none" stroke="#0a2a42" stroke-width="3"/>
+  <path d="M806 134L842 150C848 153 850 157 846 158L806 156Z" fill="#0a2a42"/>
+  <g fill="#0a2a42">${Array.from({ length: 24 }, (_, i) => i === 11 ? '' : `<rect x="${238 + i * 22}" y="140" width="11" height="16" rx="5"/>`).join('')}</g>
+  <rect x="775" y="134" width="19" height="42" rx="4" fill="none" stroke="#0a2a42" stroke-width="2"/>
+  <rect x="186" y="134" width="18" height="40" rx="4" fill="none" stroke="#0a2a42" stroke-width="2"/>
+  <path d="M50 142L4 176H48L150 152Z" fill="url(#wing)" stroke="#0a2a42" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M442 226H524C540 230 544 262 524 268H442C428 260 428 234 442 226Z" fill="#fff" stroke="#0a2a42" stroke-width="3"/>
+  <ellipse cx="526" cy="247" rx="9" ry="20" fill="#0a2a42"/>
+  <path d="M400 192H560C540 214 400 300 300 316H262C300 280 360 220 400 192Z" fill="url(#wing)" stroke="#0a2a42" stroke-width="3" stroke-linejoin="round"/>
 </svg>`;
 
 // The plane crosses the screen; each number it passes is swept into a trail behind it.
@@ -502,9 +471,9 @@ function fly() {
   const numbers = [...$('rows').querySelectorAll('.n')].filter(e => e.textContent).map(e => {
     const r = e.getBoundingClientRect(), clone = el('b', { textContent: e.textContent });
     $('sky').append(clone);
-    return { clone, x: r.left + r.width / 2 - 8, y: r.top + r.height / 2 - 12 };
+    return { clone, x: r.left + r.width / 2 - 17, y: r.top + r.height / 2 - 16 };
   }).sort((a, b) => b.x - a.x);
-  const gap = Math.min(26, 700 / (numbers.length || 1)), trail = numbers.length * gap;
+  const gap = Math.min(38, 900 / (numbers.length || 1)), trail = numbers.length * gap;
   $('board').classList.add('flying');
 
   const plane = el('div', { innerHTML: PLANE });

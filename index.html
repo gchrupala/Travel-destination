@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Travel destination chooser</title>
-<meta name="claude:search" content="A travel destination chooser. People list countries, give each one a score from 1 to 5 for distance, cost, weather, beauty and special places, helped by real distances, price levels and monthly weather, and the highest total wins. A baby blue page with a ruled white table, flags behind the country names, a golden winner, confetti and a plane. Also a decision matrix or holiday picker.">
+<meta name="claude:search" content="A travel destination chooser. People list countries, give each one a score from 1 to 5 for distance, cost, weather, beauty and special places, helped by real distances, price levels and monthly weather, and the highest total wins. It looks like a vintage travel poster of a sunrise coast, with each country as a boarding pass, a golden winner, confetti and a plane. Also a decision matrix or holiday picker.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#a6d5f5">
+<meta name="theme-color" content="#f9785a">
 <meta name="apple-mobile-web-app-title" content="Where to go?">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/192.png">
@@ -14,27 +14,47 @@
 </head>
 <body>
 <header>
-  <h1>Where shall we go?</h1>
-  <p>Write down your countries, then score each one from 1 (horrible) to 5 (great).</p>
+  <svg viewBox="0 0 1440 370" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c8db3"/><stop offset="1" stop-color="#0d4a70"/></linearGradient>
+    </defs>
+    <circle cx="985" cy="205" r="150" fill="#ffdf8f" opacity=".45"/><circle cx="985" cy="205" r="108" fill="#fff0bd"/>
+    <path fill="#ffe3b8" d="M1210 60c16-20 44-16 52-3 20-7 36 4 40 15h-126c4-10 18-15 34-12z"/>
+    <path fill="#e8836e" d="M620 292C700 262 740 214 792 196c40 10 58 44 96 58 40-34 66-70 112-86 52 20 74 66 128 82 54-46 96-104 154-122 62 26 100 78 158 104v60z"/>
+    <path fill="#b4586a" d="M820 292c56-10 84-44 130-54 46 8 66 34 104 38 60-30 92-90 150-112 40 14 58 46 92 58 48-20 82-52 144-62v132z"/>
+    <path fill="#ffe9d2" d="M1204 164c-22 9-40 24-56 42 14-3 22 8 34 4 10-5 16 6 28 2 12-6 22 4 34-2-12-20-22-38-40-46z"/>
+    <path fill="#5d4668" d="M1040 296c60-6 80-40 132-46 44 4 66 24 108 22 58-14 100-46 160-48v80z"/>
+    <path fill="url(#water)" d="M0 290h1440v80H0z"/>
+    <path fill="#ffe6a6" opacity=".85" d="M905 294h160l-14 5H922zM926 304h122l-18 5h-88zM946 315h84l-14 5h-54zM962 327h52l-12 5h-30z"/>
+    <path fill="#0d4a70" d="M0 344c90-12 150 8 240 2s150-14 250-2 160 6 250-2 170 10 260 2 150-10 230 0 140 4 210-2v28H0z"/>
+    <path fill="#3a3354" d="M1190 300c50-22 96-20 130-38 40-4 76-20 120-18v66h-250z"/>
+    <path fill="#fff" d="M1322 206h22l5 60h-32zM1318 196h30v10h-30z"/><path fill="#f4593b" d="M1320 222h25l2 14h-28zM1318 250h30l1 12h-32zM1316 196l17-16 17 16z"/>
+    <path fill="#fff" d="M742 262v52h-40c4-24 18-42 40-52z"/><path fill="#ffd9c9" d="M748 252c26 14 40 36 42 62h-42z"/><path fill="#0a2a42" d="M694 319h104c-6 13-14 18-24 18h-58c-10 0-18-6-22-18z"/>
+  </svg>
+  <div>
+    <h1>Where shall we go?</h1>
+    <p>Name your countries, score them from 1 to 5, and see which one wins.</p>
+  </div>
+</header>
+
+<form id="settings">
   <div id="trip">
     <label for="home">Travelling from</label> <select id="home"></select>
     <label for="month">in</label> <select id="month"></select>
-    <span id="trip-hint">Fill this in to see distances, prices and weather.</span>
+    <span id="trip-hint">to see distances, prices and weather</span>
   </div>
-  <form id="settings">
-    <fieldset>
-      <legend>How do you want to score?</legend>
-      <label><input type="radio" name="mode" id="mode-solo" value="solo"><span>Decide together</span></label>
-      <label><input type="radio" name="mode" id="mode-vote" value="vote"><span>Everyone votes</span></label>
-    </fieldset>
-    <div id="people-box">
-      <span id="people-label">People</span>
-      <button type="button" id="fewer" aria-label="One person fewer">−</button>
-      <input id="people" inputmode="numeric" maxlength="2" aria-labelledby="people-label">
-      <button type="button" id="more" aria-label="One person more">+</button>
-    </div>
-  </form>
-</header>
+  <fieldset>
+    <legend>How do you want to score?</legend>
+    <label><input type="radio" name="mode" id="mode-solo" value="solo"><span>Decide together</span></label>
+    <label><input type="radio" name="mode" id="mode-vote" value="vote"><span>Everyone votes</span></label>
+  </fieldset>
+  <div id="people-box">
+    <span id="people-label">People</span>
+    <button type="button" id="fewer" aria-label="One person fewer">−</button>
+    <input id="people" inputmode="numeric" maxlength="2" aria-labelledby="people-label">
+    <button type="button" id="more" aria-label="One person more">+</button>
+  </div>
+</form>
 
 <main>
   <div id="board" role="table" aria-label="Countries and scores">
@@ -67,6 +87,7 @@
 
 <dialog id="ask" aria-labelledby="ask-title">
   <button type="button" id="ask-close" aria-label="Close">×</button>
+  <div id="ask-icon" aria-hidden="true"></div>
   <h2 id="ask-title"></h2>
   <div id="ask-body"></div>
 </dialog>

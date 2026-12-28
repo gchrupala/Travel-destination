@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Travel destination chooser</title>
+<meta name="claude:search" content="A travel destination chooser. People list countries, give each one a score from 1 to 5 for distance, cost, weather, beauty and special places, alone or by passing the screen around, and the highest total wins. A baby blue page with a ruled white table, flags behind the country names, a golden winner, confetti and a plane. Also a decision matrix or holiday picker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Where shall we go?</h1>
+  <p>Write down your countries, then score each one from 1 (horrible) to 5 (great).</p>
+  <form id="settings">
+    <fieldset>
+      <legend>How do you want to score?</legend>
+      <label><input type="radio" name="mode" id="mode-solo" value="solo"><span>Decide together</span></label>
+      <label><input type="radio" name="mode" id="mode-vote" value="vote"><span>Everyone votes</span></label>
+    </fieldset>
+    <div id="people-box">
+      <span id="people-label">People</span>
+      <button type="button" id="fewer" aria-label="One person fewer">−</button>
+      <input id="people" inputmode="numeric" maxlength="2" aria-labelledby="people-label">
+      <button type="button" id="more" aria-label="One person more">+</button>
+    </div>
+  </form>
+</header>
+
+<main>
+  <div id="board" role="table" aria-label="Countries and scores">
+    <div class="row head" role="row" id="head"></div>
+    <div id="rows" role="rowgroup"></div>
+  </div>
+  <div id="tools">
+    <button type="button" id="add">Add a country</button>
+    <button type="button" id="reset">Start over</button>
+    <p id="status" role="status"></p>
+    <button type="button" id="show" class="gold">Show the winner</button>
+  </div>
+</main>
+
+<section id="result" hidden aria-live="polite">
+  <p id="result-intro"></p>
+  <h2 id="result-name" tabindex="-1"></h2>
+  <div id="result-buttons"></div>
+</section>
+
+<dialog id="ask" aria-labelledby="ask-title">
+  <button type="button" id="ask-close" aria-label="Close">×</button>
+  <h2 id="ask-title"></h2>
+  <div id="ask-body"></div>
+</dialog>
+
+<ul id="suggest" role="listbox" aria-label="Countries" hidden></ul>
+<div id="sky" aria-hidden="true"></div>
+
+<script src="countries.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

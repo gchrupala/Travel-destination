@@ -418,5 +418,12 @@ addEventListener('keydown', e => {
   if (e.key === 'Escape' && locked && $('result-buttons').children.length) backToList();
 });
 
+/* ---------- installing on a phone ---------- */
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+let installer = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installer = e; $('install').hidden = false; });
+addEventListener('appinstalled', () => { $('install').hidden = true; });
+$('install').onclick = () => { installer?.prompt(); installer = null; $('install').hidden = true; };
+
 build();
 }

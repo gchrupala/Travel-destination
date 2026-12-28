@@ -11,8 +11,11 @@ Entries are remembered in your browser. Categories are listed at the top of `app
 
 Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Font: EB Garamond (OFL). Both are included, with their licences; the flag files are edited to stretch across the country box.
 
-## Chrome extension
+## Installing on a phone
 
-The folder is also a Chrome extension; its toolbar button opens the app in a tab. To try it, go to `chrome://extensions`, turn on Developer mode, choose "Load unpacked" and select this folder. To make the file for the Chrome Web Store (raise `version` in `manifest.json` for each update):
+The app has to be served from an https address. Open that address on the phone, then:
 
-    zip -r travel-destination.zip manifest.json background.js index.html style.css app.js countries.js flags fonts icons
+- **Android (Chrome):** tap "Install the app" under the table, or menu > "Add to Home screen".
+- **iPhone (Safari):** Share > "Add to Home Screen".
+
+After the first visit it also works without internet. When you change the files, people see the new version the second time they open the app.

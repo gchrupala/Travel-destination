@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Travel destination chooser",
+  "short_name": "Where to go?",
+  "description": "List countries, score them together from 1 to 5, and see which one wins.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a6d5f5",
+  "theme_color": "#a6d5f5",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

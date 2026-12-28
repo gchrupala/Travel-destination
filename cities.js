@@ -1,10 +1,10 @@
 // Made by tools/make_cities.py. Do not edit by hand.
-// name|country, with ~ if it is an island|latitude|longitude|12 daytime highs and 12 counts of rainy days, one sign each|other names
+// name|country, then ~ and what it is if not a city|latitude|longitude|12 daytime highs and 12 counts of rainy days, one sign each|other names
 const CITIES = `Amsterdam|nl|52.37|4.89|RSVZ_bdeaZVS713/00222667|Aemstelredamme;Aemsterdam;Amestelledamme;Amesterdã;Âmesterdâm;Amesterdão;Amistardam;Amseutereudam;Amstadem;Amstardām;Amstèdam;Amstehrdam;Amsteladamum;Amstelodamum;Amstelodhámon;Amsterdã;Amsterdama;Amsterdamas;Amstèrdame;Amsterdami;Amsterdamo;Amsterdams;Amsterdamu;Ámsterdan;Amsterntam;Amsterodam;Amstyerdam;Amszterdam;Amusitedan;Amusuterudamu;Damsko;I-Amsterdami;Mokum;Mokum Aleph
 Rotterdam|nl|51.92|4.48|SSWZ_beea[VT722/10222657|Ratehrdam;Róterdam;Roterdama;Roterdamas;Roterdami;Roterdamo;Róterdan;Roterdão;Roterntam;Roterodamum;Rtdm
 The Hague|nl|52.08|4.30|SSVZ^bddaZVT712/00223667|'s-Gravenhage;A Haia;An Háig;Chage;De Haach;Den Haag;Gaaga;Haag;Hāga;Hago;Khag;Khaga;La Haia;La Haya;La Haye;Lahey
 Utrecht|nl|52.09|5.12|RSVZ_ceea[VS823/01223668|Magaalada Utrecht;Outrechte;Owtrext;Traiectum ad Rhenum;Utert;Utrech;Utrechtas;Utrehkht;Utreht;Utrehta;Utreĥto;Utrei;Utrekht;Utrekht khot;Utreque;Utrext
-Schiermonnikoog|nl~|53.48|6.15|QRUZ^bddaZUR934022544779|Oosterburen;Skiermûntseach
+Schiermonnikoog|nl~Island|53.48|6.15|QRUZ^bddaZUR934022544779|Skiermûntseach
 Maastricht|nl|50.85|5.69|RSW[adffb[VR854232433668|Maastrikht;Maastrixt;Maastrykht;Maestricht;Mastrichtas;Māstrihta;Mastrikht;Mastrique;Mastrixt;Mestreech;Traiectum Mosae
 Brussels|be|50.85|4.35|RTW[adffb[VS743121332667|An Bhruiséil;Brasels;Bréissel;Brisel;Brisele;Briuselis;Brjuksel;Brueksel;Bruessel;Bruesszel;Bruiseal;Brüksel;Bruksela;Brukseli;Brukselo;Brusel;Brusela;Bruselas;Bruseles;Bruselj;Bruselo;Brüssel;Brussele;Bruxel;Bruxelas;Bruxellae;Bruxelles;Brwsel;Bryssel;Bryusel;Bryxelles;Brüsszel;Città di Bruxelles;City of Brussels;Kota Brusel
 Bruges|be|51.21|3.22|SSVZ^bdea[VS742110212667|Brügge;Brige;Briugė;Briž;Brizh;Brjuge;Brjugge;Broegge;Brudje;Bruegge;Brugae;Brugeh;Bruggy;Brugia;Bruĝo;Bruhhe;Brujas;Bruxas;Bruza;Brycg;Brygge;Bryugge;Bryz;Brögge
@@ -135,7 +135,7 @@ Cape Town|za|-33.93|18.42|hihec_^_adfg''(+/000-+*(|Altepetl In Cabo;Ar Chab;Cape
 Johannesburg|za|-26.20|28.04|iihfdaadghhi1..*&&%%&,02|EGoli;Giochanesmpournk;IGoli;IJohannesburg;Ioannesburgum;Joanesburgo;Joburg;Joganesburg;Jogannesburg;Johanesburgas;Johanesburgo;Jóhannesarborg;Johannesbourg;Johannesburga;Johannesburgo;Johannesburgu;Jokhanesburg;Jokhanezburg;Jokhannesburg;Xohanesburgo;Yohannésburg;Yohannesburq;Yok-hon-ni-su-pau;Yoxannesburg
 Nairobi|ke|-1.28|36.82|hiigfedeghgg-+165+)+)-70|Nai-lok-pi;Nairoba;Nairobia;Nairobis;Nairoby;Nairompi;Nairóvi;Najrobi;Najrobi osh;Najrobio;Najrobo;Nayiiroobii;Naýrobi;Nayroobi;Nayropi;Nayrubi
 Mombasa|ke|-4.05|39.66|ooonlkjjklmn)(,26000.01/|Mambasa;Mombaaso;Mombaça;Mombaso;Mombassa;Mompasa;Mvita
-Zanzibar|tz|-6.16|39.20|ooomlkkklmmn,)143**++,11|Ìlú Zanzibar;Poli tis Zanzivaris;Sansibar;Sansibar-Stadt;Unguja;Zanjibar;Zanjibor;Zanzibar City;Zanzibar by;Zanzibaras;Zanzibaro
+Zanzibar|tz~Island|-6.16|39.20|ooomlkkklmmn,)143**++,11
 Addis Ababa|et|9.02|38.75|effgfecccddd((*-01/2/,)(|Addis Abaeba;Addis Abbaba;Addis-Abeba;Addis-Abebae;Addisaaba;Addisz-Abeba;Adis Ababa;Adís Abeba;Adis-Abebo;Adisabeba;Adys-Abeba;Antis Ampempa;Atis Apapa;Finfinne;Neanthopolis;Tungga
 Dakar|sn|14.69|-17.44|kklllmmmnool#####&)/.'##|Dacár;Dakaa;Dakara;Dakaras;Dakaro;Ndakaaru;Ntakar
 Accra|gh|5.56|-0.20|nooomljjkmnn+,01482146/,|Aakrá;Acra;Akara;Akkr;Akkra;Akkrae;Akrao;Nkran
@@ -154,7 +154,7 @@ Guilin|cn|25.28|110.30|WZ^eilnnlhcZ21666532,--.|Guejlin;Guilin Shi;Gujlin;Gveili
 Taipei|tw|25.05|121.53|__bfilnnlieb888787454467|GJai Bac;Kota Taipei;Pan Kiao;Taibei Shi;Taibei Shih;Taibėjus;Taipé;Taipeh;Taipeia;Taipeium;Taipėjus;Tajbehj;Tajbej;Tajpej;Tajpeo;Tayipèh;Taypey;Tchaj-pej
 Bangkok|th|13.75|100.50|nopqppoonnon&&'+234783)%|Amphoe Phra Nakhon;Bancác;Bancocum;Bancoque;Banghok;Bangkok Metropolis;Bangkoka;Banguecoque;Bankok;Bankokas;Bankoko;Banqkok;Changwat Phra Nakhon;Krung Thep;Krung Thep Maha Nakhon;Krung Thep Maha Nakhon Amon Rattanakosin Mahintarayutthaya Maha Dilok Phop Noppharat Ratchathani Buri Rom Udom Ratchaniwet Maha Sathan Amon Phiman Awatan Sathit Sakka Thattiya Witsanukam Prasit;Krungdeb;Màn-kuk;Phra Nakhon;Siayuthia;The City of Angels
 Chiang Mai|th|18.79|98.98|jmoqollkllki&%'+479;70)&|Amphoe Muang Chiang Mai;Changwat Chiang Mai;Chiang-Maj;Chiangmai;Chiengmai;Çian May;Cziang Maj;Kiangmai;Muang Chieng Mai;Muang Jieng Hmai;Mueang Chiang Mai;Xieng Mai;Zimmé
-Phuket|th|7.89|98.40|noponnmmmmmn*(*08788::4-|Amphoe Muang Phuket;Bhuket;Changwat Phuket;Phuketas;Pkhuket;Puketo;Pxuket;Tongka;Tongkah
+Phuket|th~Island|7.89|98.40|noponnmmmmmn*(*08788::4-
 Hanoi|vn|21.02|105.84|bcfjnoponkhd..2013440-*)|Anoi;Anòy;Ganoj;Ha Noi;Ha Nui;Hanoj;Hanoja;Hanojo;Hanojus;Hanoy;Ho-nui-su;Ke Cho;Kecho;Keicho;Kesciò;Khanoj;Thăng Long
 Ho Chi Minh City|vn|10.82|106.63|mnoppnnmnmmm*(),3456871-|Cathair Ho Chi Minh;Cidade de Ho Chi Minh;Ciudad Ho Chi Minh;Gia GJinh;HCM City;HCMC;HCMV;Ho Chi Minh;Hô-Chi-Minh-Ville;Ho Chi Minh-borg;Ho Chi Minh-byen;Ho Chi Minh-staden;Ho Chi Minhin kaupunki;Ho Chi Minhstad;Ho Či Minovo Město;Ho Ši Min;Ho Ši Min Grad;Ho Si Minh-város;Ho-Chi-Minh-Stadt;Ho-Ĉi-Min-urbo;Hočiminovo Mesto;Hoşimin;Hošimina;Hošiminh;Khashymin;Kho Shi Min;Khoshimin;Kota Ho Chi Minh;Sài Gòn;Saïgon;Sajgon;Sayqon;T.P. Ho Chi Minh;TP Ho Chi Minh;TPHCM;Thanh pho Ho Chi Minh
 Hội An|vn|15.88|108.33|fhjlnonomljg)(),278;73,)|Cidade Antiga de Hoi An;Faifo;Faifoh;Faifoo;Feifu;Hojanas;Khoj An;Khojan
@@ -223,6 +223,127 @@ Ushuaia|ar|-54.81|-68.32|YXWURPOQSUWX0/-//,,*++./|Ousouaia;Owsuaya;Ushuaja;Ušua
 Rio de Janeiro|br|-22.91|-43.18|mmlkhhghijjl83520,,,/489|Ciutat de Rio de Janeiro;Rio d Janeiro;Rio de Janeiru;Rio de Janêro;Rio-de-Janeyro;Rio de Žaneiras;Rio dė Žaneiros;Rio-de-Žaneýro;Rio de Zhaneiro;Rio-de-Zhanejro;Rio nte Tzaneiro;Rio-de-Ĵanejro;Rio-de-Žaneiro;Rio-de-Zanejro;Riodežaneiro;Riu de Janeiro;Riu de Janeiru;Riviéthe dé Janvyi;Rya-deh-Zhanehjra;São Sebastião do Rio de Janeiro;Urbs Fluminensis
 São Paulo|br|-23.55|-46.64|jjiheddefghi>:811//.267:|Sampa;San Paolo;San Pàul ëd Brasil;San Paulas;San-Paŭlo;San-Paulu;San Paulu dû Brasili;San Pauluw;San Pawlo;San Polo del Braxil;San Poulo;San Poło del Braxil;Sanpaulu;São Paolo;São Paulo capital;Saun Paulu;Sawo Pålo;Urbs Paulistana
 Salvador|br|-12.98|-38.49|nnnlkjiijllm2348:<=96020|Bahia;Baía;Cidade do São Salvador da Bahia de Todos os Santos;Salvador da Bahia;Salvador de Bahía;Salvador de Bahio;Salvadora;Salvadoras;Salvadoro;Sao Salvador;Soteropolis
+Texel|nl~Island|53.05|4.80|RRUY]acc_ZVS833/10234788
+Vlieland|nl~Island|53.30|5.07|RRUY^add_ZVS823/11334778
+Terschelling|nl~Island|53.36|5.21|RRUY^add_ZVS823/11334778
+Ameland|nl~Island|53.44|5.64|RRUY^add_ZVS923/11444779
+Sylt|de~Island|54.91|8.30|PQTY^bdd_YTQ822/11333757
+Rügen|de~Island|54.42|13.43|OPSX^bdd_YTP422/00211324
+Borkum|de~Island|53.58|6.69|QRUZ_cdeaZUR844132544779
+Norderney|de~Island|53.71|7.16|QRUZ_ceeaZUR844122544769
+Heligoland|de~Island|54.18|7.89|QRUZ_ceeaZUR733022544768|Helgoland
+Usedom|de~Island|53.95|14.17|NPT[adggaZTP523.00201324
+Black Forest|de~Region|48.00|7.85|OQV[_dffaZTP323253331335|Schwarzwald
+Bavarian Alps|de~Mountains|47.49|11.10|LLPTX]__YUOL424467874335
+Bornholm|dk~Island|55.10|14.71|OOQV[_cc^XTP633/01212446
+Gotland|se~Island|57.64|18.30|ONQUZ_cc^WSP641..//00478
+Öland|se~Island|56.88|16.66|OORW[add^XSP531.-//00356
+Saaremaa|ee~Island|58.25|22.49|MLOTY^cc]WRO620..0/12568
+Hiiumaa|ee~Island|59.00|22.75|MLNTY^cb]VRO620..//11557
+Curonian Spit|lt~Peninsula|55.31|21.00|LMQX^bee_WRN631./0101345|Kuršių nerija;Neringa
+Masurian Lakes|pl~Region|54.04|21.76|KKRZadff_XQL532/01201234|Masuria
+Tatra Mountains|pl~Mountains|49.30|19.95|JLPW[_cc]VPK433143511225|Tatry
+Lofoten|no~Islands|68.23|14.57|MLMPTW[[WRON>;<:8546:=<>
+Lapland|fi~Region|66.50|25.69|EEJPW_b_XPJG:9512333368;|Lappi;Lapin
+Isle of Wight|gb-eng~Island|50.70|-1.29|TUWZ^bdda[XU41/..-,..233
+Isles of Scilly|gb-eng~Islands|49.91|-6.31|VUVX[^aa^ZXV;654212247;:|Scilly
+Cornwall|gb-eng~Region|50.27|-5.05|UUWY[_ab_[XV:54210123799
+Lake District|gb-eng~Region|54.60|-3.13|RSUX[^aa]YUS854222344788
+Skye|gb-sct~Island|57.41|-6.19|RSTWZ[^]ZXUS=::756989==>|Isle of Skye
+Orkney|gb-sct~Islands|58.98|-2.96|SSTVXZ]]ZXUS=99534556;<<
+Shetland|gb-sct~Islands|60.15|-1.14|RRSUWY[[YVTR?<;743557==>
+Outer Hebrides|gb-sct~Islands|58.21|-6.39|SSTVYZ]]ZXUS=::755768===
+Scottish Highlands|gb-sct~Region|57.48|-4.22|PQSVY[^^ZVSQ977544555:::|Highlands
+Anglesey|gb-wls~Island|53.31|-4.63|TUVX[^aa^ZWU854211122799
+Ring of Kerry|ie~Coast|52.06|-9.51|UUWX[^__^ZWU=98675898;=<|Kerry
+Ardennes|be~Region|50.18|5.58|PRVZ_ceeaZTS964343554879|Ardennen
+Corsica|fr~Island|41.92|8.74|YXZ^bfijfb]Y//.0-)'(,032|Corse
+Île de Ré|fr~Island|46.20|-1.37|VWZ^begge_YV52222///0366
+Provence|fr~Region|43.53|5.45|UVZ^dhkjfaYV.,-..*))-//-
+Brittany|fr~Region|48.00|-4.10|VWY[^bddb^YW:745322328;:|Bretagne
+Normandy|fr~Region|49.19|-0.36|UUX[_ceec]XU53211///0365|Normandie
+Loire Valley|fr~Region|47.39|0.70|TUY]bfhhd^WT522230///255|Loire
+Sicily|it~Island|38.12|13.36|YY[_dhklhd_Z0..-+'&&+-00|Sicilia
+Sardinia|it~Island|39.23|9.12|YY]_dilmie_Z10/0,)&'-/33|Sardegna
+Capri|it~Island|40.55|14.24|YY]aeilmhd^Z3023.,))./32
+Ischia|it~Island|40.74|13.95|YY]aeilmhd^Z3023.,))./32
+Elba|it~Island|42.81|10.31|YY[_chkkgc^Y0..1.+()-032
+Aeolian Islands|it~Islands|38.47|14.95|YY[_dillhd_Z0---+(&&+-0/|Lipari
+Tuscany|it~Region|43.78|11.25|UWZ_eillgbZV/-.10-*+.131|Toscana
+Cinque Terre|it~Coast|44.15|9.65|STX[aehhd^XT/..10-+,/130
+Amalfi Coast|it~Coast|40.63|14.60|WWZ^dhkkgb[X3012.,))-.22|Amalfi;Positano
+Lake Garda|it~Lake|45.47|10.54|RU[afjllgaXS-,,-/.+---0.|Garda;Lago di Garda
+Lake Como|it~Lake|45.81|9.08|RSX]cgiid]VR/./141010220|Como;Lago di Como
+Dolomites|it~Mountains|46.54|12.14|JKNRVZ]]XTNK213566763233|Dolomiti
+Puglia|it~Region|41.12|16.87|XY[aejllhc^Y/...,*((,-./|Apulia
+Mallorca|es~Island|39.57|2.65|YY[_chklhd^Z310/-)()-/23|Majorca
+Menorca|es~Island|39.89|4.27|ZZ]_diklie_[42/0-)'(.033|Minorca
+Ibiza|es~Island|38.91|1.43|]]_beilmjfb^2/0.,('(+-/1|Eivissa
+Formentera|es~Island|38.71|1.43|]]_beilmjfb^2/0.,('(+-/1
+Andalusia|es~Region|37.38|-5.97|]_ceinrrmhb^10//+'%&*/01|Andalucia;Andalucía
+Tenerife|ic~Island|28.47|-16.25|^^aaceghgeb_***)'%%&'+++
+Gran Canaria|ic~Island|28.10|-15.42|bbcdegiiigec(''&%###%'((
+Lanzarote|ic~Island|28.96|-13.55|bbdefhijihec(''&%###%&''
+Fuerteventura|ic~Island|28.50|-13.86|bbdefhijihec(''&%###%&''
+La Palma|ic~Island|28.68|-17.76|]]^_adffeda^+**)'%%&'+++
+Algarve|pt~Coast|37.02|-7.93|[]abfilmiea]-.,.*&%%(..0
+São Miguel|pt-20~Island|37.74|-25.67|^]^_adfgfda^745433//3659
+Crete|gr~Island|35.33|25.14|YZ[_dhjjgd_[0/,*(&%%&),1|Kreta;Kriti
+Santorini|gr~Island|36.42|25.43|Z[]aejkkhea]0.,)'%#%%(-0|Thira;Thera
+Mykonos|gr~Island|37.45|25.33|ZZ]aeijjgd_[/-,*(%%%&(,/
+Rhodes|gr~Island|36.44|28.22|[[^bgknnkgb]2/-+(&'''*,1|Rodos
+Corfu|gr~Island|39.62|19.92|XY[afjmnid^Y2011.*((-.32|Korfu;Kerkyra
+Zakynthos|gr~Island|37.78|20.90|ZZ]afkmnie_[10/-,&%&),12|Zante
+Kos|gr~Island|36.89|27.29|Z[^bglookgb]2/-+)')*)),2
+Naxos|gr~Island|37.11|25.38|ZZ]aeijjgd_[/-,*(%%%&(,/
+Kefalonia|gr~Island|38.18|20.49|YZ]afjmnie_Z10/.,'&&*-12|Cephalonia
+Lesbos|gr~Island|39.11|26.56|WX[bglnnjd^Y0..-*))+)*-0|Lesvos
+Hvar|hr~Island|43.17|16.44|XY[aejmmhc^Y1/01//,,.011
+Korčula|hr~Island|42.96|17.14|VWZ_eillgb[W1/01/.,+./10
+Brač|hr~Island|43.38|16.55|VWZ_dillgb]W1//1//-,./21
+Krk|hr~Island|45.03|14.58|QRVZaehgb[VR101443112343
+Istria|hr~Peninsula|44.87|13.85|WW[_eillgb[W/..110..0121|Istra
+Gozo|mt~Island|36.04|14.24|]]^bfjmmjgc^0.,*'%#%(-/1
+Cappadocia|tr~Region|38.62|34.71|PRW]cgkkgaXR1/010,')(+,0|Kapadokya
+Transylvania|ro~Region|46.77|23.60|NQW^dghid]TO1010321-../1|Transilvania
+Danube Delta|ro~Wetlands|45.18|28.81|OQV]eikkf^WQ-,-+--+)*++-
+Djerba|tn~Island|33.88|10.86|^_cfjmpqnje_((''&%##&'((
+Lamu|ke~Island|-2.27|40.90|nnonlkjkklnn((+/310-++.,
+Nosy Be|mg~Island|-13.40|48.27|mmnnmlklmmnm9761*+*)+-06
+Socotra|ye~Island|12.65|54.02|jklnonkklmmk&&&&')11(&&&|Soqotra
+Bali|id~Island|-8.65|115.22|mmmmlllllmmm8740+)&%%&-4
+Lombok|id~Island|-8.58|116.12|lmmmmmmmmnmm9852+)'%%'/6
+Komodo|id~Island|-8.50|119.89|mmmnmmmmnoom:740+(&%%'07|Flores
+Langkawi|my~Island|6.33|99.84|opqponnnmmnn)).363479:7/
+Sabah|my~Region|5.97|116.07|ijkkkkjkjjjj83247789:==<|Borneo
+Koh Samui|th~Island|9.54|99.94|lmoppooonmll/(),43556885|Ko Samui
+Koh Phangan|th~Island|9.76|100.03||Ko Pha Ngan
+Phú Quốc|vn~Island|10.22|103.97|mmoponnnmmmm+)*-2667870-
+Palawan|ph~Island|9.74|118.74|mmnonmmmmmml)&')0466562.
+Bohol|ph~Island|9.66|123.85|lmnoonnnnnnm1.-+-3323554
+Siargao|ph~Island|9.76|126.05|klmnoonnnnml=9:5334138:=
+Okinawa|jp~Island|26.21|127.68|bbdfilnnmjgd:886887:::8:
+Hokkaido|jp~Island|43.07|141.35|JKOV]bfgd[SL?=<6645769=@
+Jeju|kr~Island|33.51|126.52|UVY_dgklhd^W0....011/+-/|Jeju Island
+Hainan|cn~Island|18.25|109.51|ghjlmnmmmljg+***/12440,,
+Goa|in~Region|15.50|73.83|nnooomkklnoo###%(:>=2+&#
+Andaman Islands|in~Islands|11.67|92.75|lmnonlllllml&%%(266663.*|Andaman
+Kerala|in~Region|8.49|76.95|ooppomllmmmn%&&*,42/-/.(
+Tasmania|au~Island|-42.88|147.33|dca^YWWXZ]_b131014433520
+Kangaroo Island|au~Island|-35.66|137.64|gfeb_[[[^ace+++),---,-+*
+Maui|us~Island|20.89|-156.47|ffffghiiiigg/021../..021
+Hawaii Big Island|us~Island|19.73|-155.09|dccdefffgfed249:9:;:9:87|Big Island
+Kauai|us~Island|21.98|-159.37|ggghijkkkjih/03223623552
+Florida Keys|us~Islands|24.56|-81.78|fgijlmnnnlig+*)),0144/++
+Martha's Vineyard|us~Island|41.39|-70.51|PPTY_eihe^XS0.0/00..-..1
+Vancouver Island|ca~Island|48.44|-123.35|TTVY^addbZVS7352.,(),377
+Prince Edward Island|ca~Island|46.23|-63.13|JJMSZbffaYSM310110../336
+Newfoundland|ca~Island|47.56|-52.71|LKMRW]cc^WSO644220012657
+Cozumel|mx~Island|20.50|-86.94|jlmnonoonmkk+)'(+0/122,+
+Roatán|hn~Island|16.32|-86.54
+Galápagos Islands|ec~Islands|-0.74|-90.31|kmnmkjhhghhj42-.,2545220|Galapagos
+Easter Island|cl~Island|-27.15|-109.42|ghgfdbaaabdf(&##%&))'#&&|Rapa Nui
+Patagonia|ar~Region|-50.34|-72.28|__[XTQPRVY[^((*,+*+**)()
 Chongqing|cn|29.56|106.56|VY_ehkooic]W0/13550/2541
 Guangzhou|cn|23.12|113.25|_adhlmnnmkgb-.3258440**+
 Shenzhen|cn|22.55|114.07|abdhkmnnmjgc*,//37551*))
@@ -2030,7 +2151,7 @@ Zaxo|iq|37.15|42.69|TVZahossog]U0/00-'(('+-.
 Tegal|id|-6.87|109.14|lmmmnmmmnnnm6543/-)()-56
 Grozny|ru|43.31|45.69|OQV_fkmmg_VP//.,..,,+-.0
 Boma|cd|-5.85|13.05|lmmmkiggikll*+-.)##&&+.-
-Bāli|in|22.65|88.34|hlprrqononli%&&'*0430*%#
+Bāli, India|in|22.65|88.34|hlprrqononli%&&'*0430*%#
 Pu'er|cn|22.79|100.97|dfikkjijihec(').38<<51+(
 Rāmpur|in|28.81|79.03|dgmsvtpoooke&%%%&)-.)%##
 Darbhanga|in|26.15|85.90|ehnrrqooonkg%%%%(*0.,&##
@@ -2046,7 +2167,6 @@ Petrópolis|br|-22.50|-43.18|mmlkhhghijjl83520,,,/489
 Guarujá|br|-23.99|-46.26|jjjhfedefhhi<8711./-2569
 Itajaí|br|-26.91|-48.66|kkjiedcdefhj>;:343316:99
 Lincoln|us|40.80|-96.67|NQX_fknlhaWP++,/0--.,+**
-Phu Quoc|vn|10.22|103.97|mmoponnnmmmm+)*-2667870-
 Baiyin|cn|36.55|104.17|KOV^cgigbZSM'')*,-0/0+'%
 Fukushima|jp|37.75|140.47|NOSZaehje^WQ>:<667:9879@
 Greater Noida|in|28.50|77.54|cgmsvuqppoke%%%%&(--(%%#
@@ -4096,7 +4216,7 @@ Pyatigorsk|ru|44.05|43.05|NOT]dikke]UP101/11.-.//0
 Teófilo Otoni|br|-17.86|-41.51|mmlkihhijkkl:8:31/0./3;;
 Mbanza-Ngungu|cd|-5.26|14.86|klllkihhjkkk--02-%#%'.22
 Mercier–Hochelaga-Maisonneuve|ca|45.57|-73.55|FINWafihcYQJ1///000//101
-Okinawa|jp|26.34|127.80|bbdfilnnmjgd:886887:::8:
+Okinawa, Japan|jp|26.34|127.80|bbdfilnnmjgd:886887:::8:
 Middlesbrough|gb-eng|54.58|-1.23|SSUXZ^aa^YVS642211110476
 Shahrisabz|uz|39.06|66.83|SUZchnpojcYT-//-+&%#%(+,
 Moro|pk|26.66|68.00|fipvzzwuusnh%%%%#%&&%###
@@ -5342,7 +5462,7 @@ Bender|md|46.83|29.48|MOU]dhjjd[TO-,,-./.+,,+-
 Mbombela|za|-25.48|30.97|hhhfecbdfggh0/-*&&&&',01
 Sembawang Estate|sg|1.45|103.83|lmnnnnnmnnml2.2321322499
 Gabès|tn|33.88|10.10|^_cfilopmjd_''''&%%%&'''
-Orkney|za|-26.98|26.67|lkjhebbeikkl0..*&&%%&,.1
+Orkney, South Africa|za|-26.98|26.67|lkjhebbeikkl0..*&&%%&,.1
 Qingnian|cn|36.84|115.71|PT[djnnlicYR&('**,10,*)'
 Temecula|us|33.49|-117.15|aabcegjkjgd_**)'&###%&')
 Lucapa|ao|-8.42|20.74|klllmmnnnmlk0020(%#&)-12
@@ -6112,6 +6232,127 @@ Object.assign(PLACES, {
   "@Rio de Janeiro": [["Christ the Redeemer", "Christ the Redeemer (statue)", "Colossal statue of Jesus in Rio de Janeiro, Brazil", 0, "rl"], ["Sugarloaf Mountain", "Sugarloaf Mountain", "Peak situated in Rio de Janeiro, Brazil", 0, "n"], ["Copacabana", "Copacabana, Rio de Janeiro", "Neighborhood of Rio de Janeiro", 0, "n"], ["Tijuca National Park", "Tijuca National Park", "Brazilian national park", 0, "n"]],
   "@São Paulo": [["São Paulo Museum of Art", "São Paulo Museum of Art", "Art museum in São Paulo, Brazil", 0, "u"], ["Ibirapuera Park", "Ibirapuera Park", "Park in São Paulo", 0, "n"], ["São Paulo Cathedral", "São Paulo Cathedral", "Cathedral in São Paulo city, Brazil", 0, "r"], ["Pinacoteca", "Pinacoteca do Estado de São Paulo", "Art museum in São Paulo, Brazil", 0, "u"]],
   "@Salvador": [["Pelourinho", "Historic Center of Salvador", "World Heritage Site in Salvador, Bahia, Brazil", 1, "o"], ["Bonfim Church", "Church of Nosso Senhor do Bonfim, Salvador", "Church in Salvador, Brazil", 0, "r"], ["Elevador Lacerda", "Elevador Lacerda", "Public elevator in Salvador, Brazil", 0, "l"], ["Barra Lighthouse", "Barra Lighthouse", "Lighthouse in Bahia, Brazil", 0, "l"]],
+  "@Texel": [["Duinen van Texel National Park", "Duinen van Texel National Park", "National park in the Netherlands", 0, "n"], ["Ecomare", "Ecomare", "Museum and bird/seal sanctuary", 0, "u"], ["Eierland Lighthouse", "Eierland Lighthouse", "Lighthouse in the Netherlands", 0, "l"], ["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"]],
+  "@Vlieland": [["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"], ["Oost-Vlieland", "Oost-Vlieland", "Village in Vlieland, Netherlands", 0, "o"], ["Vuurduin", "Vuurduin", "Lighthouse in the Netherlands", 0, "l"], ["Mudflat hiking", "Mudflat hiking", "Type of walking recreation", 0, "n"]],
+  "@Terschelling": [["Brandaris", "Brandaris", "Lighthouse on the island Terschelling, Netherlands", 0, "l"], ["Mudflat hiking", "Mudflat hiking", "Type of walking recreation", 0, "n"], ["Oerol Festival", "Oerol Festival", "Annual cultural festival in the Netherlands", 0, "l"], ["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"]],
+  "@Ameland": [["Bornrif", "Bornrif", "Lighthouse in the Netherlands", 0, "l"], ["Nes", "Nes, Ameland", "Village in Ameland, Netherlands", 0, "o"], ["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"], ["Mudflat hiking", "Mudflat hiking", "Type of walking recreation", 0, "n"]],
+  "@Sylt": [["Rotes Kliff", "Rotes Kliff", "Steep coast on Sylt", 0, "n"], ["List", "List auf Sylt", "Municipality in Schleswig-Holstein, Germany", 0, "n"], ["Keitum", "Keitum", "District of the municipality of Sylt", 0, "o"], ["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"]],
+  "@Rügen": [["Jasmund National Park", "Jasmund National Park", "National park in Germany", 1, "n"], ["Cape Arkona", "Cape Arkona", "Cape on the island of Rügen in Mecklenburg-Vorpommern, Germany", 0, "nl"], ["Prora", "Prora", "Human settlement", 0, "cu"], ["Granitz Hunting Lodge", "Granitz Hunting Lodge", "Castle on Rugia", 0, "c"]],
+  "@Borkum": [["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"], ["Borkumer Kleinbahn", "Borkumer Kleinbahn", "Railway line", 0, "l"], ["Wadden Sea National Park", "Lower Saxon Wadden Sea National Park", "German national park in Lower Saxony", 0, "n"], ["Mudflat hiking", "Mudflat hiking", "Type of walking recreation", 0, "n"]],
+  "@Norderney": [["Mudflat hiking", "Mudflat hiking", "Type of walking recreation", 0, "n"], ["Wadden Sea", "Wadden Sea", "Intertidal zone in the southeastern part of the North Sea", 1, "n"], ["Wadden Sea National Park", "Lower Saxon Wadden Sea National Park", "German national park in Lower Saxony", 0, "n"]],
+  "@Heligoland": [["Lange Anna", "Lange Anna", "Rock formation", 0, "n"], ["Heligoland Lighthouse", "Heligoland Lighthouse", "Lighthouse on the island of Heligoland, Germany", 0, "l"], ["Düne", "Düne", "German Island", 0, "n"]],
+  "@Usedom": [["Heringsdorf Pier", "Heringsdorf Pier", "Longest pier in Germany", 0, "l"], ["Peenemünde Museum", "Historical Technical Museum, Peenemünde", "Technology museum in Peenemünde, Germany", 0, "u"], ["Usedom Island Nature Park", "Usedom Island Nature Park", "Nature park in Mecklenburg-Vorpommern, Germany", 0, "n"]],
+  "@Black Forest": [["Triberg Waterfalls", "Triberg Waterfalls", "Waterfall in Black Forest, Germany", 0, "n"], ["Freiburg Minster", "Freiburg Minster", "Roman-catholic cathedral in Freiburg im Breisgau, Baden-Württemberg, Germany", 0, "r"], ["Titisee", "Titisee", "Lake in the southern Black Forest", 0, "n"], ["Feldberg", "Feldberg (Black Forest)", "Highest mountain in the Black Forest, Baden-Württemberg, Germany", 0, "n"]],
+  "@Bavarian Alps": [["Neuschwanstein Castle", "Neuschwanstein Castle", "Castle in Bavaria, Germany, Europe", 1, "c"], ["Zugspitze", "Zugspitze", "Highest peak of the Wetterstein Mountains (Eastern Alps)", 0, "n"], ["Königssee", "Königssee", "Lake in Schönau am Königsee, Bavaria, Germany", 0, "n"], ["Linderhof Palace", "Linderhof Palace", "Palace in Bavaria, Germany", 1, "c"]],
+  "@Bornholm": [["Hammershus", "Hammershus", "Ruins of fortress on the Danish island Bornholm", 0, "c"], ["Østerlars Church", "Østerlars Church", "Church building in Bornholm Regional Municipality, Denmark", 0, "r"], ["Dueodde", "Dueodde", "Beach in Denmark", 0, "n"], ["Christiansø", "Christiansø", "Island of Denmark", 0, "no"]],
+  "@Gotland": [["Visby", "Visby", "Urban area in Gotland Municipality, Sweden", 0, "o"], ["Fårö", "Fårö", "Swedish Baltic Sea island", 0, "n"], ["Visby Cathedral", "Visby Cathedral", "Cathedral in Visby, Sweden", 0, "r"], ["Gotland Museum", "Gotland Museum", "Museum in Visby, Gotland in Sweden", 0, "u"]],
+  "@Öland": [["Borgholm Castle", "Borgholm Castle", "Historic fortress in Sweden", 0, "c"], ["Stora Alvaret", "Stora Alvaret", "Alvar", 0, "n"], ["Solliden Palace", "Solliden Palace", "Palace in Borgholm Municipality, Sweden", 0, "c"], ["Eketorp", "Eketorp", "Was built in the Iron Age around 400 AD", 0, "c"]],
+  "@Saaremaa": [["Kuressaare Castle", "Kuressaare Castle", "Castle in Kuressaare, Estonia", 0, "c"], ["Kaali crater", "Kaali crater", "Meteorite crater in Estonia, main crater of a crater field", 0, "n"], ["Angla", "Angla", "Village in Saaremaa Rural Municipality, Saare County, Estonia", 0, "l"], ["Vilsandi National Park", "Vilsandi National Park", "Protected area in Estonia", 0, "n"]],
+  "@Hiiumaa": [["Kõpu Lighthouse", "Kõpu Lighthouse", "Lighthouse in Estonia", 0, "l"], ["Tahkuna Lighthouse", "Tahkuna Lighthouse", "Lighthouse in Estonia", 0, "l"], ["Käina Bay", "Käina Bay", "Bay between Hiiumaa and Kassari in Hiiumaa Rural Municipality, Estonia", 0, "n"]],
+  "@Curonian Spit": [["Curonian Spit", "Curonian Spit", "Dune spit in Lithuania and Russia", 1, "n"], ["Hill of Witches", "Hill of Witches", "Outdoor sculpture gallery in Lithuania", 0, "l"], ["Nida", "Nida, Lithuania", "Resort town in Lithuania", 0, "no"], ["Parnidis Dune", "Parnidis Dune", "Dune on Curonian Spit, Lithuania", 0, "n"]],
+  "@Masurian Lakes": [["Śniardwy", "Śniardwy", "Lake in Poland", 0, "n"], ["Wolf's Lair", "Wolf's Lair", "One of Nazi Germany's military headquarters during WW2, now in Gierłoż, Kętrzyn, Poland", 0, "c"], ["Masurian Landscape Park", "Masurian Landscape Park", "Protected area in Masuria", 0, "n"], ["Święta Lipka", "Święta Lipka", "Village of Poland", 0, "r"]],
+  "@Tatra Mountains": [["Morskie Oko", "Morskie Oko", "Lake in the Tatra Mountains, Poland", 0, "n"], ["Giewont", "Giewont", "Mountain range in the Western Tatras, Poland", 0, "n"], ["Kasprowy Wierch", "Kasprowy Wierch", "Peak in the Western Tatras between Slovakia and Poland", 0, "n"], ["Tatra National Park", "Tatra National Park, Poland", "National park in Poland", 0, "n"]],
+  "@Lofoten": [["Reine", "Reine, Norway", "Settlement in Moskenes Municipality, Norway", 0, "no"], ["Lofotr Viking Museum", "Lofotr Viking Museum", "Viking age museum at Lofoten, Norway", 0, "u"], ["Nusfjord", "Nusfjord", "Village in Flakstad Municipality, Norway", 0, "o"], ["Trollfjord", "Trollfjord", "Fjord in Hadsel, Norway", 0, "n"]],
+  "@Lapland": [["Santa Claus Village", "Santa Claus Village", "Amusement Park in Rovaniemi, Finland", 0, "l"], ["Pallas-Yllästunturi National Park", "Pallas-Yllästunturi National Park", "National park in Lapland region, Finland", 0, "n"], ["Urho Kekkonen National Park", "Urho Kekkonen National Park", "National park in Lapland region, Finland", 0, "n"], ["Lake Inari", "Lake Inari", "Lake in Inari, Finland", 0, "n"]],
+  "@Isle of Wight": [["The Needles", "The Needles", "3 distinctive stacks of chalk, ca. 30 m tall, off the western end of the Isle of Wight, UK", 0, "n"], ["Osborne House", "Osborne House", "Former royal residence in East Cowes, Isle of Wight, England, UK", 0, "c"], ["Carisbrooke Castle", "Carisbrooke Castle", "Motte and bailey castle and museum on the Isle of Wight, England, UK", 0, "c"], ["Alum Bay", "Alum Bay", "Bay", 0, "n"]],
+  "@Isles of Scilly": [["Tresco Abbey Gardens", "Tresco Abbey Gardens", "Garden in Tresco, Isles of Scilly, UK", 0, "n"], ["Star Castle", "Star Castle, Isles of Scilly", "Fortress on St Mary's, Isles of Scilly", 0, "c"], ["St Mary's", "St Mary's, Isles of Scilly", "UK island of the Isles of Scilly", 0, "n"]],
+  "@Cornwall": [["Eden Project", "Eden Project", "Visitor attraction in Cornwall in the United Kingdom", 0, "n"], ["St Michael's Mount", "St Michael's Mount", "Tidal island in Mount's Bay, Cornwall", 0, "cn"], ["Tintagel Castle", "Tintagel Castle", "Castle in Cornwall, England, UK", 0, "c"], ["Land's End", "Land's End", "Cape in Cornwall, England, UK", 0, "n"]],
+  "@Lake District": [["Windermere", "Windermere", "Largest natural lake in England", 0, "n"], ["Scafell Pike", "Scafell Pike", "Highest mountain in England", 0, "n"], ["Hill Top", "Hill Top, Cumbria", "Writer's house museum in Hawkshead, Cumbria, England, UK", 0, "u"], ["Castlerigg stone circle", "Castlerigg stone circle", "Stone circle near Keswick in Cumbria, North West England", 0, "c"]],
+  "@Skye": [["Cuillin", "Cuillin", "Mountain range on the Isle of Skye, Scotland, UK", 0, "n"], ["The Storr", "Old Man of Storr", "Rock on the Isle of Skye in Highland, Scotland, UK", 0, "n"], ["Dunvegan Castle", "Dunvegan Castle", "Castle in Duirinish, Highland, Scotland, UK", 0, "c"], ["Quiraing", "Quiraing", "342m high mountain on the Isle of Skye, in Highland, Scotland, UK", 0, "n"]],
+  "@Orkney": [["Skara Brae", "Skara Brae", "Neolithic archaeological site in Scotland", 1, "c"], ["Ring of Brodgar", "Ring of Brodgar", "Neolithic henge and stone circle on Mainland, Orkney, Scotland", 1, "c"], ["St Magnus Cathedral", "St Magnus Cathedral", "Cathedral in Kirkwall, Orkney, Scotland", 0, "r"], ["Old Man of Hoy", "Old Man of Hoy", "Sea stack in Orkney Islands, Scotland, UK", 0, "n"]],
+  "@Shetland": [["Jarlshof", "Jarlshof", "Archeological site in Shetland, Scotland", 0, "c"], ["Mousa Broch", "Broch of Mousa", "Tallest preserved example of an Iron Age broch or round tower", 0, "cn"], ["Sumburgh Head", "Sumburgh Head", "Headland located at the southern tip of the Shetland Mainland", 0, "n"], ["Shetland Museum", "Shetland Museum", "Maritime museum in Shetland Islands, Scotland, United Kingdom", 0, "u"]],
+  "@Outer Hebrides": [["Callanish Stones", "Callanish Stones", "Neolithic standing stones near Calanais, Scotland", 0, "c"], ["Luskentyre", "Luskentyre", "Human settlement in Outer Hebrides, Scotland, UK", 0, "n"], ["Lews Castle", "Lews Castle", "1848-1860 country house in Stornoway, Lewis, Outer Hebrides, Scotland, UK", 0, "c"], ["St Kilda", "St Kilda, Scotland", "Archipelago in Outer Hebrides, Scotland, United Kingdom", 1, "n"]],
+  "@Scottish Highlands": [["Loch Ness", "Loch Ness", "Lake in Highland", 0, "n"], ["Ben Nevis", "Ben Nevis", "Highest mountain of Great Britain", 0, "n"], ["Glen Coe", "Glen Coe", "Glen in Highland, Scotland, UK", 0, "n"], ["Eilean Donan", "Eilean Donan", "Small tidal island in the western Highlands of Scotland", 0, "c"]],
+  "@Anglesey": [["Beaumaris Castle", "Beaumaris Castle", "Castle in Beaumaris, Anglesey, Wales", 1, "c"], ["South Stack Lighthouse", "South Stack Lighthouse", "Lighthouse on South Stack, in Anglesey, Wales", 0, "l"], ["Ynys Llanddwyn", "Ynys Llanddwyn", "Tidal island in Anglesey, Wales", 0, "n"], ["Menai Suspension Bridge", "Menai Suspension Bridge", "Bridge between Anglesey and mainland Wales", 0, "l"]],
+  "@Ring of Kerry": [["Skellig Michael", "Skellig Michael", "UNESCO heritage island off coast of Kerry, Ireland", 1, "nr"], ["Killarney National Park", "Killarney National Park", "National park in Killarney, Co Kerry, Ireland", 0, "n"], ["Muckross House", "Muckross House", "Public building in Ireland", 0, "c"], ["Staigue stone fort", "Staigue stone fort", "Cashel in Staigue", 0, "c"]],
+  "@Ardennes": [["Caves of Han-sur-Lesse", "Caves of Han-sur-Lesse", "Caves near the village of Han-sur-Lesse, Belgium", 0, "n"], ["Bouillon Castle", "Bouillon Castle", "Castle in Wallonia", 0, "c"], ["High Fens", "High Fens", "Upland area in Belgium and Germany", 0, "n"], ["Durbuy", "Durbuy", "City in Wallonia, Belgium", 0, "o"]],
+  "@Corsica": [["Scandola Nature Reserve", "Scandola Nature Reserve", "Natural reserves of Corsica", 0, "n"], ["Bonifacio", "Bonifacio, Corse-du-Sud", "French commune in Corse-du-Sud, Corsica", 0, "o"], ["Calanques de Piana", "Calanques de Piana", "Calanques near Piana, Corsica, France", 0, "n"], ["Maison Bonaparte", "Maison Bonaparte", "Museum in France", 0, "u"]],
+  "@Île de Ré": [["Saint-Martin-de-Ré", "Saint-Martin-de-Ré", "Commune in Charente-Maritime, France", 0, "oc"], ["Ars-en-Ré", "Ars-en-Ré", "Commune in Charente-Maritime, France", 0, "o"], ["Île de Ré bridge", "Île de Ré bridge", "Bridge in France", 0, "l"]],
+  "@Provence": [["Verdon Gorge", "Verdon Gorge", "River canyon in Provence-Alpes-Côte d'Azur, France", 0, "n"], ["Palais des Papes", "Palais des Papes", "Palace and museum in Avignon, France", 0, "c"], ["Pont du Gard", "Pont du Gard", "Ancient Roman aqueduct bridge that crosses the Gardon River in Vers-Pont-du-Gard, France", 1, "c"], ["Mont Ventoux", "Mont Ventoux", "Mountain of the Alps in southern France", 0, "n"]],
+  "@Brittany": [["Carnac stones", "Carnac stones", "Stone rows in Carnac, France", 1, "c"], ["Saint-Malo", "Saint-Malo", "Commune in Ille-et-Vilaine, France", 0, "oc"], ["Pointe du Raz", "Pointe du Raz", "Cape in France", 0, "n"], ["Quimper Cathedral", "Quimper Cathedral", "Cathedral located in Finistère, in France", 0, "r"]],
+  "@Normandy": [["Mont-Saint-Michel", "Mont-Saint-Michel", "French commune in the Manche department", 0, "roc"], ["Étretat", "Étretat", "Commune in Seine-Maritime, France", 0, "n"], ["Omaha Beach", "Omaha Beach", "1944 one of the five sectors of the Allied invasion of German-occupied France", 0, "n"], ["Bayeux Tapestry", "Bayeux Tapestry", "Embroidered wall-hanging art depicting the Norman invasion of England", 0, "u"]],
+  "@Loire Valley": [["Château de Chambord", "Château de Chambord", "Castle in Chambord, Centre-Val de Loire, France", 1, "c"], ["Château de Chenonceau", "Château de Chenonceau", "Castle spanning the River Cher in the Loire Valley, France", 0, "c"], ["Château d'Amboise", "Château d'Amboise", "Château located in Amboise, France", 0, "c"], ["Château de Villandry", "Château de Villandry", "French Renaissance castle in the Loire Valley", 0, "c"]],
+  "@Sicily": [["Mount Etna", "Mount Etna", "Active stratovolcano on the east coast of Sicily, Italy", 0, "n"], ["Valle dei Templi", "Valle dei Templi", "Archaeological site in Sicily, Italy", 1, "c"], ["Ancient theatre of Taormina", "Ancient theatre of Taormina", "Ancient Greek theatre", 0, "c"], ["Palermo Cathedral", "Palermo Cathedral", "Cathedral in Italy", 1, "r"]],
+  "@Sardinia": [["Su Nuraxi", "Su Nuraxi (Barumini)", "Nuraghe in Barumini, Sardinia, Italy", 1, "c"], ["Costa Smeralda", "Costa Smeralda", "Coastal area and tourist destination in northern Sardinia, Italy", 0, "n"], ["Neptune's Grotto", "Neptune's Grotto", "Cave near Alghero", 0, "n"], ["Cagliari Cathedral", "Cagliari Cathedral", "Cathedral in Sardinia, Italy", 0, "r"]],
+  "@Capri": [["Blue Grotto", "Blue Grotto (Capri)", "Sea cave on the coast of Capri, Italy", 0, "n"], ["Faraglioni", "Faraglioni", "Italian term used to refer to rock stacks", 0, "n"], ["Villa Jovis", "Villa Jovis", "Historical building in Capri, Italy", 0, "c"], ["Villa San Michele", "Villa San Michele", "House museum in Italy, built by the Swedish doctor Axel Munthe", 0, "u"]],
+  "@Ischia": [["Aragonese Castle", "Aragonese Castle", "Fortified volcanic islet near the island of Ischia, northwest of the bay of Naples", 0, "c"], ["Mount Epomeo", "Mount Epomeo", "Mountain in Italy", 0, "n"], ["La Mortella", "La Mortella", "Museum in Forio, Italy", 0, "n"]],
+  "@Elba": [["Mount Capanne", "Mount Capanne", "Mountain in Italy", 0, "n"], ["Porto Azzurro", "Porto Azzurro", "Italian comune", 0, "o"], ["Tuscan Archipelago National Park", "Arcipelago Toscano National Park", "National park", 0, "n"]],
+  "@Aeolian Islands": [["Stromboli", "Stromboli", "Island in Italy (about volcano see Q31445600)", 0, "n"], ["Vulcano", "Vulcano", "Small volcanic island north of Sicily", 0, "n"], ["Salina", "Salina, Sicily", "Island north of Sicily", 0, "n"]],
+  "@Tuscany": [["Uffizi", "Uffizi", "Palace and art museum in Florence, Italy", 0, "u"], ["Leaning Tower of Pisa", "Leaning Tower of Pisa", "Cathedral bell tower in Pisa, Italy", 0, "rl"], ["San Gimignano", "San Gimignano", "Italian comune", 0, "o"], ["Siena Cathedral", "Siena Cathedral", "Medieval church in Siena, Italy", 0, "r"]],
+  "@Cinque Terre": [["Cinque Terre National Park", "Cinque Terre National Park", "National park in Italy", 0, "n"], ["Vernazza", "Vernazza", "Comune located in the province of La Spezia, Liguria, northwestern Italy", 0, "o"], ["Manarola", "Manarola", "Human settlement in Riomaggiore, Italy", 0, "o"], ["Riomaggiore", "Riomaggiore", "Italian comune", 0, "o"]],
+  "@Amalfi Coast": [["Amalfi Cathedral", "Amalfi Cathedral", "Cathedral in Italy", 0, "r"], ["Positano", "Positano", "Italian commune", 0, "o"], ["Villa Rufolo", "Villa Rufolo", "Villa of Ravello", 0, "c"], ["Ravello", "Ravello", "Italian comune", 0, "o"]],
+  "@Lake Garda": [["Scaligero Castle", "Scaligero Castle (Sirmione)", "Castle in Sirmione, Italy", 0, "c"], ["Grottoes of Catullus", "Grottoes of Catullus", "Ruins of a Roman villa in Sirmione, Italy", 0, "c"], ["Monte Baldo", "Monte Baldo", "Mountain in Italy", 0, "n"], ["Vittoriale", "Vittoriale degli Italiani", "Building", 0, "u"]],
+  "@Lake Como": [["Bellagio", "Bellagio, Lombardy", "Italian comune", 0, "o"], ["Villa Carlotta", "Villa Carlotta", "Building in Tremezzina, Italy", 0, "cn"], ["Como Cathedral", "Como Cathedral", "Master cathedral in Como", 0, "r"], ["Villa del Balbianello", "Villa del Balbianello", "Villa in Lenno, Italy", 0, "c"]],
+  "@Dolomites": [["Tre Cime di Lavaredo", "Tre Cime di Lavaredo", "Mountain range in the Dolomites", 0, "n"], ["Marmolada", "Marmolada", "Mountain in Northern Italy", 1, "n"], ["Pragser Wildsee", "Pragser Wildsee", "Lake in the Dolomites", 0, "n"], ["Seiser Alm", "Seiser Alm", "Alpine meadow in South Tyrol, Italy", 0, "n"]],
+  "@Puglia": [["Alberobello", "Alberobello", "Italian comune", 0, "o"], ["Castel del Monte", "Castel del Monte, Apulia", "Medieval castle in Andria, Apulia, Italy", 1, "c"], ["Basilica of Saint Nicholas", "Basilica of Saint Nicholas, Bari", "Church in Bari", 0, "r"], ["Ostuni", "Ostuni", "Italian comune", 0, "o"]],
+  "@Mallorca": [["Palma Cathedral", "Palma Cathedral", "Cathedral and minor basilica in Spain", 0, "r"], ["Serra de Tramuntana", "Serra de Tramuntana", "Mountain range in the northwest of Mallorca", 0, "n"], ["Drach Caves", "Cuevas del Drach", "Cave on Mallorca", 0, "n"], ["Bellver Castle", "Bellver Castle", "Castle in Mallorca", 0, "c"]],
+  "@Menorca": [["Naveta d'Es Tudons", "Naveta d'Es Tudons", "Cultural property in Ciutadella, Spain", 0, "c"], ["Ciutadella", "Ciutadella de Menorca", "Municipality of Menorca, Spain", 0, "o"], ["Cova d'en Xoroi", "Cova d'en Xoroi", "Cave in Alaior, Balearic Islands, Spain", 0, "n"]],
+  "@Ibiza": [["Es Vedrà", "Es Vedrà", "Rock island off the western coast of Ibiza", 0, "n"], ["Ibiza Cathedral", "Ibiza Cathedral", "Catholic Temple of the Balearic Islands, Spain", 0, "r"], ["Sa Caleta Phoenician Settlement", "Sa Caleta Phoenician Settlement", "Human settlement", 1, "c"], ["Ibiza Town", "Ibiza (city)", "Municipality and capital of Ibiza, Balearic Islands, Spain", 0, "oc"]],
+  "@Formentera": [["S'Espalmador", "S'Espalmador", "Island in Spain", 0, "n"], ["Cape Barbaria", "Cape Barbaria", "Headland of Spain", 0, "n"], ["Sant Francesc Xavier", "Sant Francesc Xavier", "Human settlement in Formentera, Spain", 0, "o"]],
+  "@Andalusia": [["Alhambra", "Alhambra", "Palace and fortress complex in Granada, Andalusia, Spain", 1, "c"], ["Mosque–Cathedral of Córdoba", "Mosque–Cathedral of Córdoba", "Cathedral (former mosque) in Cordoba, Spain", 1, "rc"], ["Doñana National Park", "Doñana National Park", "National park in Andalusia, Spain", 1, "n"], ["Ronda", "Ronda", "City in the Spanish province of Málaga", 0, "o"]],
+  "@Tenerife": [["Teide", "Teide", "Volcano on Tenerife in the Canary Islands", 0, "n"], ["Loro Parque", "Loro Parque", "Zoo in Tenerife, Canary Islands", 0, "n"], ["Los Gigantes", "Los Gigantes", "Human settlement", 0, "n"], ["San Cristóbal de La Laguna", "San Cristóbal de La Laguna", "Municipality in Tenerife", 1, "o"]],
+  "@Gran Canaria": [["Maspalomas Dunes", "Maspalomas Dunes", "Natural space in San Bartolomé de Tirajana, Spain", 0, "n"], ["Roque Nublo", "Roque Nublo", "Mountain", 0, "n"], ["Las Palmas Cathedral", "Las Palmas Cathedral", "Cathedral in Las Palmas, Canary Islands", 0, "r"], ["Museo Canario", "Museo Canario", "Museum in Las Palmas, Canary Islands, Spain (European Union)", 0, "u"]],
+  "@Lanzarote": [["Timanfaya National Park", "Timanfaya National Park", "National park in the Canary Islands, Spain", 0, "n"], ["Jameos del Agua", "Jameos del Agua", "Architectural structure", 0, "n"], ["Cueva de los Verdes", "Cueva de los Verdes", "Lava tube and tourist attraction in Haria, Lanzarote, Canary Islands, Spain", 0, "n"], ["César Manrique's works", "César Manrique", "Spanish artist, sculptor, architect and nature activist (1919–1992)", 0, "l"]],
+  "@Fuerteventura": [["Corralejo", "Corralejo", "Town in the Canary Islands, Spain", 0, "n"], ["Betancuria", "Betancuria", "Municipality of Spain", 0, "o"], ["Lobos Island", "Lobos Island", "Uninhabited volcanic island in the Canary Islands, Spain", 0, "n"]],
+  "@La Palma": [["Caldera de Taburiente National Park", "Caldera de Taburiente National Park", "National park in Spain", 0, "n"], ["Roque de los Muchachos Observatory", "Roque de los Muchachos Observatory", "Spanish astronomical observatory", 0, "l"], ["Cumbre Vieja", "Cumbre Vieja", "Volcano in La Palma, Spain", 0, "n"], ["Santa Cruz de La Palma", "Santa Cruz de La Palma", "Municipality of Spain", 0, "o"]],
+  "@Algarve": [["Benagil", "Benagil", "Beach in Lagoa, Algarve, Portugal", 0, "n"], ["Ponta da Piedade", "Ponta da Piedade", "Portuguese rock formation", 0, "n"], ["Ria Formosa", "Ria Formosa", "Lagoon in the Algarve, Portugal", 0, "n"], ["Silves Castle", "Castle of Silves", "Castle in Portugal", 0, "c"]],
+  "@São Miguel": [["Lagoa das Sete Cidades", "Lagoa das Sete Cidades", "Crater lake", 0, "n"], ["Furnas", "Furnas", "Civil parish in the municipality of Povoação, Azores, Portugal", 0, "n"], ["Lagoa do Fogo", "Lagoa do Fogo", "Crater lake, on the island of São Miguel", 0, "n"]],
+  "@Crete": [["Knossos", "Knossos", "Ancient Minoan through Roman administrative center and city", 1, "c"], ["Samaria Gorge", "Samaria Gorge", "National park in Crete, Greece", 0, "n"], ["Heraklion Archaeological Museum", "Heraklion Archaeological Museum", "Archaeological museum in Heraklion", 0, "u"], ["Elafonisi", "Elafonisi", "Island in Crete, Greece", 0, "n"]],
+  "@Santorini": [["Oia", "Oia, Greece", "Village in Thira, Greece", 0, "o"], ["Akrotiri", "Akrotiri (prehistoric city)", "Bronze Age settlement on the volcanic Greek island of Santorini (Thera)", 0, "c"], ["Nea Kameni", "Nea Kameni", "Island in the Santorini caldera", 0, "n"], ["Museum of Prehistoric Thera", "Museum of Prehistoric Thera", "Museum in Greece", 0, "u"]],
+  "@Mykonos": [["Delos", "Delos", "Island in Greece with famous Apollo sanctuary", 1, "c"], ["Paraportiani Church", "Church of Panagia Paraportiani", "Church building in Mykonos, South Aegean, Greece", 0, "r"], ["Mykonos windmills", "Mykonos windmills", "Feature on the Greek island", 0, "l"], ["Archaeological Museum of Mykonos", "Archaeological Museum of Mykonos", "Museum on Mykonos in Greece", 0, "u"]],
+  "@Rhodes": [["Palace of the Grand Master", "Palace of the Grand Master of the Knights of Rhodes", "Medieval fortress and palace of the Knights in the historic center of Rhodes, Greece", 0, "c"], ["Lindos", "Lindos", "Modern village on the island of Rhodes, Greece", 0, "oc"], ["Valley of the Butterflies", "Petaloudes", "Place in Greece", 0, "n"]],
+  "@Corfu": [["Achilleion", "Achilleion (Corfu)", "Palace on Corfu island, Greece", 0, "c"], ["Old Fortress", "Old Fortress, Corfu", "Fortress in Corfu, Greece", 0, "c"], ["Palaiokastritsa", "Palaiokastritsa", "Village in Corfu, Greece", 0, "n"], ["Pontikonisi", "Pontikonisi", "Islet of Pontikonisi, Corfu", 0, "n"]],
+  "@Zakynthos": [["Navagio Beach", "Navagio Beach", "Beach on Zakynthos, Greece", 0, "n"], ["National Marine Park of Zakynthos", "National Marine Park of Zakynthos", "Marine protected area in Ionian sea, Greece", 0, "n"], ["Marathonisi", "Marathonisi", "Greek island near Zakynthos", 0, "n"]],
+  "@Kos": [["Asklepieion", "Temple of Asclepius, Kos", "Asclepeion in Kos Municipality, Greece", 0, "c"], ["Tree of Hippocrates", "Tree of Hippocrates", "Remarkable tree", 0, "n"], ["Loggia Mosque", "Gazi Hasan Pasha Mosque, Loggia", "Historical mosque in Kos, Greece", 0, "r"], ["Kefalos", "Kefalos", "Town on the Greek island of Kos", 0, "no"]],
+  "@Naxos": [["Temple of Apollo", "Temple of Apollo (Naxos)", "Archaic temple with doorway still standing, Naxos, Greece", 0, "c"], ["Mount Zas", "Mount Zas", "Tallest mountain of Naxos island, Greece", 0, "n"], ["Temple of Sangri", "Temple of Sangri", "A temple of Demeter in Naxos, Greece", 0, "c"], ["Apeiranthos", "Apeiranthos", "Village in Naxos, Greece", 0, "o"]],
+  "@Kefalonia": [["Myrtos Beach", "Myrtos Beach", "Beach in Kefalonia, Greece", 0, "n"], ["Melissani Cave", "Melissani Cave", "Cave and cenote in Kefalonia, Greece", 0, "n"], ["Mount Ainos", "Mount Ainos", "Mountain of Kefalonia, Greece", 0, "n"], ["Fiskardo", "Fiskardo", "Village in Kefalonia, Greece", 0, "o"]],
+  "@Lesbos": [["Lesvos Petrified Forest", "Lesvos Petrified Forest", "Petrified wood forest found on the island of Lesbos, Greece", 0, "n"], ["Castle of Mytilene", "Castle of Mytilene", "Castle on Lesvos, Greece", 0, "c"], ["Molyvos", "Mithymna", "Modern village on the island Lesbos, Greece", 0, "o"]],
+  "@Hvar": [["Stari Grad Plain", "Stari Grad Plain", "Agricultural landscape on Hvar, Croatia", 1, "n"], ["Tvrdalj Castle", "Tvrdalj Castle", "Building in Stari Grad, Hvar, Croatia", 0, "c"], ["Pakleni Islands", "Pakleni Islands", "Hvar, south-west islands", 0, "n"], ["Hvar Cathedral", "Hvar Cathedral", "Church in Croatia", 0, "r"]],
+  "@Korčula": [["Korčula Cathedral", "Korčula Cathedral", "Church in Korčula, Croatia", 0, "r"], ["Korčula old town", "Korčula (town)", "Town and settlement in Dubrovnik-Neretva County, Croatia", 0, "o"], ["Vela Spila", "Vela Spila", "Cave and archaeological site in Croatia", 0, "c"]],
+  "@Brač": [["Zlatni Rat", "Zlatni Rat", "Beach", 0, "n"], ["Vidova gora", "Vidova gora", "Highest peak on Brač, Croatia", 0, "n"], ["Blaca hermitage", "Blaca hermitage", "Former hermitage on Brač, Croatia", 0, "r"]],
+  "@Krk": [["Krk Bridge", "Krk Bridge", "Deck arch bridge", 0, "l"], ["Vrbnik", "Vrbnik", "Municipality and settlement in Primorje-Gorski Kotar County, Croatia", 0, "o"], ["Krk Cathedral", "Krk Cathedral", "Cathedral in the town of Krk", 0, "r"], ["Baška", "Baška, Croatia", "Municipality and settlement in Primorje-Gorski Kotar County, Croatia", 0, "n"]],
+  "@Istria": [["Pula Arena", "Pula Arena", "Roman amphitheatre in Pula, Croatia", 0, "c"], ["Euphrasian Basilica", "Euphrasian Basilica", "Basilica in Poreč, Croatia", 1, "r"], ["Brijuni", "Brijuni", "Archipelago in Croatia", 0, "n"], ["Rovinj", "Rovinj", "Town and settlement in Istria County, Croatia", 0, "o"]],
+  "@Gozo": [["Ġgantija", "Ġgantija", "Megalithic temple complex from the Neolithic on the Mediterranean island of Gozo", 1, "c"], ["Cittadella", "Cittadella (Gozo)", "Citadel in Victoria, Gozo", 0, "oc"], ["Ramla Bay", "Ramla Bay", "Bay", 0, "n"], ["Inland Sea", "Inland Sea, Gozo", "Lagoon in Gozo formed because of a sinkhole", 0, "n"]],
+  "@Cappadocia": [["Göreme Historical National Park", "Göreme Historical National Park", "National park in Turkey", 1, "nc"], ["Derinkuyu underground city", "Derinkuyu underground city", "Ancient city in Turkey", 1, "c"], ["Uçhisar", "Uçhisar", "Municipality in Nevşehir Province, Turkey", 0, "oc"], ["Ihlara", "Ihlara", "Town in Aksaray, Turkey", 0, "n"]],
+  "@Transylvania": [["Bran Castle", "Bran Castle", "Medieval castle in Braşov county, Romania", 0, "c"], ["Corvin Castle", "Corvin Castle", "Castle in Hunedoara, Romania", 0, "c"], ["Sighișoara", "Sighișoara", "City in Mureș County, Romania", 0, "o"], ["Black Church", "Biserica Neagră", "Cathedral in Brașov, Transylvania, Romania", 0, "r"]],
+  "@Danube Delta": [["Letea Forest", "Letea Forest", "Natural reservation in Romania", 0, "n"], ["Danube Delta", "Danube Delta", "River delta in Eastern Europe located on the territory of Romania and Ukraine", 1, "n"], ["Sulina", "Sulina", "Town in Tulcea County, Romania", 0, "o"]],
+  "@Djerba": [["El Ghriba Synagogue", "El Ghriba Synagogue", "Tunisian Synagogue, located in Djerba", 0, "r"], ["Borj El Kebir", "Borj El Kebir", "Fort in Houmt Souk, Tunisia", 0, "c"], ["Djerbahood", "Djerbahood", "Street art in Tunisia", 0, "o"]],
+  "@Lamu": [["Lamu", "Lamu", "Town on Lamu Island, Kenya", 1, "o"], ["Lamu Fort", "Lamu Fort", "National Monument of Kenya", 0, "c"], ["Manda Island", "Manda Island", "Island of the Lamu Archipelago of Kenya", 0, "n"], ["Takwa", "Takwa", "Ruins of a town on Manda Island in Kenya", 0, "c"]],
+  "@Nosy Be": [["Lokobe National Park", "Lokobe National Park", "Nature reserve in northwestern Madagascar", 0, "n"], ["Nosy Komba", "Nosy Komba", "Island in Madagascar", 0, "n"], ["Nosy Tanikely National Park", "Nosy Tanikely National Park", "Park in Madagascar", 0, "n"]],
+  "@Socotra": [["Dragon blood trees", "Dracaena cinnabari", "Species of plant", 0, "n"], ["Hajhir Mountains", "Hajhir Mountains", "Mountain range situated on the island of Socotra, Yemen", 0, "n"], ["Hoq Cave", "Hoq Cave", "Cave of the island of Socotra (Yemen)", 0, "n"]],
+  "@Bali": [["Tanah Lot", "Tanah Lot", "Rock formation off the Indonesian island of Bali", 0, "r"], ["Uluwatu Temple", "Uluwatu Temple", "Balinese temple in Indonesia", 0, "r"], ["Mount Batur", "Mount Batur", "Volcano in Bali, Indonesia", 0, "n"], ["Besakih Temple", "Besakih Temple", "Major Hindu temple in Bali, in Indonesia", 0, "r"]],
+  "@Lombok": [["Mount Rinjani", "Mount Rinjani", "Active volcano in Lombok, Indonesia", 0, "n"], ["Gili Islands", "Gili Islands", "Island group in Indonesia", 0, "n"], ["Pura Lingsar", "Pura Lingsar", "Balinese temple in Indonesia", 0, "r"]],
+  "@Komodo": [["Komodo National Park", "Komodo National Park", "National park in Indonesia", 1, "n"], ["Padar", "Padar, Indonesia", "Island in West Manggarai Regency, East Nusa Tenggara Province, Indonesia", 0, "n"], ["Rinca", "Rinca", "Island in West Manggarai Regency, East Nusa Tenggara Province, Indonesia", 0, "n"], ["Kelimutu", "Kelimutu", "Volcano on the island of Flores in Indonesia", 0, "n"]],
+  "@Langkawi": [["Langkawi Sky Bridge", "Langkawi Sky Bridge", "Footbridge in Langkawi, Kedah, Malaysia", 0, "l"], ["Langkawi Cable Car", "Langkawi Cable Car", "Gondola lift in Langkawi Island, Kedah, Malaysia", 0, "l"]],
+  "@Sabah": [["Mount Kinabalu", "Mount Kinabalu", "Mountain in Malaysia", 0, "n"], ["Sepilok Orangutan Centre", "Sepilok Orangutan Rehabilitation Centre", "Wildlife sanctuary in Malaysia", 0, "n"], ["Danum Valley Conservation Area", "Danum Valley Conservation Area", "Protected area", 0, "n"], ["Sipadan", "Sipadan", "Island in Malaysia", 0, "n"]],
+  "@Koh Samui": [["Mu Ko Ang Thong National Park", "Mu Ko Ang Thong National Park", "National park of Thailand", 0, "n"], ["Wat Phra Yai", "Wat Phra Yai", "Buddhist temple on Ko Samui, Thailand", 0, "r"], ["Wat Plai Laem", "Wat Plai Laem", "Buddhist temple on Samui island, Surat Thani province, Thailand", 0, "r"]],
+  "@Koh Phangan": [["Full Moon Party", "Full Moon Party", "Beach Party in Thailand", 0, "l"], ["Than Sadet National Park", "Than Sadet–Ko Pha-ngan National Park", "National park of Thailand", 0, "n"], ["Mu Ko Ang Thong National Park", "Mu Ko Ang Thong National Park", "National park of Thailand", 0, "n"]],
+  "@Phú Quốc": [["Phú Quốc National Park", "Phú Quốc National Park", "National park in Vietnam", 0, "n"], ["Phú Quốc Prison", "Phú Quốc Prison", "US military prison and POW camp during Vietnam war", 0, "cu"], ["Grand World Phú Quốc", "Grand World Phú Quốc", "Water channel in Phú Quốc, Vietnam", 0, "l"]],
+  "@Palawan": [["Puerto Princesa Subterranean River National Park", "Puerto Princesa Subterranean River National Park", "National park in the Philippines", 1, "n"], ["El Nido", "El Nido, Palawan", "Municipality of the Philippines in the province of Palawan", 0, "n"], ["Coron", "Coron, Palawan", "Municipality of the Philippines in the province of Palawan", 0, "n"], ["Tubbataha Reef", "Tubbataha Reef", "Marine protected area in the Sulu Sea, Philippines", 1, "n"]],
+  "@Bohol": [["Chocolate Hills", "Chocolate Hills", "Geological formation in Bohol, Philippines", 0, "n"], ["Baclayon Church", "Baclayon Church", "Roman Catholic parish church in Baclayon, Bohol", 0, "r"], ["Panglao Island", "Panglao Island", "Island in Philippines", 0, "n"], ["Loboc River", "Loboc River", "River in the Bohol province of the Philippines", 0, "n"]],
+  "@Siargao": [["Cloud 9", "Cloud 9 (Siargao)", "Surf spot in Siargao, Philippines", 0, "n"], ["Del Carmen mangroves", "Del Carmen, Surigao del Norte", "Municipality of the Philippines in the province of Surigao del Norte", 0, "n"], ["Bucas Grande", "Bucas Grande", "Island in the Philippines", 0, "n"]],
+  "@Okinawa": [["Shuri Castle", "Shuri Castle", "Ryukyuan gusuku castle", 1, "c"], ["Okinawa Churaumi Aquarium", "Okinawa Churaumi Aquarium", "Aquarium in Okinawa, Japan", 0, "n"], ["Nakagusuku Castle", "Nakagusuku Castle", "Castle", 1, "c"], ["Peace Memorial Museum", "Okinawa Prefectural Peace Memorial Museum", "Museum and memorial monument in Japan", 0, "u"]],
+  "@Hokkaido": [["Shiretoko National Park", "Shiretoko National Park", "National park in Hokkaidō, Japan", 0, "n"], ["Daisetsuzan National Park", "Daisetsuzan National Park", "National park of Japan", 0, "n"], ["Lake Tōya", "Lake Tōya", "Crater lake in Hokkaido, Japan", 0, "n"], ["Goryōkaku", "Goryōkaku", "Fortress", 0, "c"]],
+  "@Jeju": [["Hallasan", "Hallasan", "Mountain in Jeju, South Korea", 0, "n"], ["Seongsan Ilchulbong", "Seongsan Ilchulbong", "South Korean protected area", 1, "n"], ["Manjanggul", "Manjanggul", "Lavea tube cave area in Jeju city, Jeju-do, South Korea", 0, "n"], ["Seongeup Folk Village", "Seongeup Folk Village", "Folk village in Seogwipo, South Korea", 0, "o"]],
+  "@Hainan": [["Yalong Bay", "Yalong Bay", "Bay in Sanya, Hainan, China", 0, "n"], ["Guanyin of Nanshan", "Guanyin of Nanshan", "Statue in Sanya, Hainan, China", 0, "r"], ["Wuzhi Mountain", "Wuzhi Mountain", "Mountain in Hainan, China", 0, "n"], ["Yanoda", "Yanoda", "Park in Baoting Li and Miao Autonomous County, Hainan, People's Republic of China", 0, "n"]],
+  "@Goa": [["Basilica of Bom Jesus", "Basilica of Bom Jesus", "Church in Velha Goa, India", 0, "r"], ["Fort Aguada", "Fort Aguada", "Seventeenth-century Portuguese fort in Goa", 0, "c"], ["Dudhsagar Falls", "Dudhsagar Falls", "Tiered waterfall located on the Mandovi River in the Indian state of Goa", 0, "n"], ["Shanta Durga Temple", "Shanta Durga Temple", "Hindu temple in Goa, India", 0, "r"]],
+  "@Andaman Islands": [["Cellular Jail", "Cellular Jail", "Colonial prison in India", 0, "cu"], ["Swaraj Island", "Havelock Island", "Island", 0, "n"], ["Radhanagar Beach", "Radhanagar Beach", "Beach on Havelock Island, India", 0, "n"], ["Ross Island", "Ross Island, South Andaman district", "Island in South Andaman Islands, India", 0, "cn"]],
+  "@Kerala": [["Kerala backwaters", "Kerala backwaters", "Water Bodies and Lagoons of Kerala, a southern state of India.", 0, "n"], ["Munnar", "Munnar", "Town in Idukki district, Kerala, India", 0, "n"], ["Periyar National Park", "Periyar National Park", "National park and wildlife sanctuary in Kerala, India", 1, "n"], ["Padmanabhaswamy Temple", "Padmanabhaswamy Temple", "Temple in Thiruvananthapuram, Kerala", 0, "r"]],
+  "@Tasmania": [["Port Arthur", "Port Arthur, Tasmania", "Small town and former convict settlement on the Tasman Peninsula, in Tasmania, Australia", 1, "c"], ["Cradle Mountain", "Cradle Mountain", "Mountain in Tasmania, Australia", 0, "n"], ["Museum of Old and New Art", "Museum of Old and New Art", "Art museum in Hobart, Tasmania, Australia", 0, "u"], ["Freycinet National Park", "Freycinet National Park", "National park in Tasmania, Australia", 0, "n"]],
+  "@Kangaroo Island": [["Flinders Chase National Park", "Flinders Chase National Park", "National park in Australia", 0, "n"], ["Kelly Hill Conservation Park", "Kelly Hill Conservation Park", "Protected area in South Australia", 0, "n"], ["Seal Bay Conservation Park", "Seal Bay Conservation Park", "Protected area in South Australia", 0, "n"], ["Cape Willoughby", "Cape Willoughby", "South Australia", 0, "l"]],
+  "@Maui": [["Haleakalā National Park", "Haleakalā National Park", "National park of the United States", 0, "n"], ["ʻĪao Valley", "Iao Valley", "Valley in the West Maui Mountains", 0, "n"], ["Hāna Highway", "Hāna Highway", "State highway on Maui, Hawaii, US", 0, "n"], ["Lahaina", "Lahaina, Hawaii", "Census designated place in West Maui, Maui County, Hawaii, United States", 0, "o"]],
+  "@Hawaii Big Island": [["Kīlauea", "Kīlauea", "Active volcano in Hawaii", 0, "n"], ["Mauna Kea", "Mauna Kea", "Hawaiian volcano", 0, "n"], ["ʻAkaka Falls State Park", "ʻAkaka Falls State Park", "State park in Hawaii, United States", 0, "n"], ["Puʻuhonua o Hōnaunau National Historical Park", "Puʻuhonua o Hōnaunau National Historical Park", "U.S. national park in Hawaiʻi", 0, "c"]],
+  "@Kauai": [["Nā Pali Coast State Park", "Nā Pali Coast State Park", "State park in Hawaii, United States", 0, "n"], ["Waimea Canyon State Park", "Waimea Canyon State Park", "Protected area of Kauai County, Hawaii, United States", 0, "n"], ["Hanalei Bay", "Hanalei Bay", "The largest bay on the north shore of Kauaʻi island in Hawaii", 0, "n"], ["Kīlauea Point National Wildlife Refuge", "Kīlauea Point National Wildlife Refuge", "National Wildlife Refuge on Kauaʻi Island, Hawaiʻi", 0, "n"]],
+  "@Florida Keys": [["Seven Mile Bridge", "Seven Mile Bridge", "Bridge in Florida, United States of America", 0, "l"], ["Ernest Hemingway House", "Ernest Hemingway House", "House and museum in Key West, Florida, USA", 0, "u"], ["Dry Tortugas National Park", "Dry Tortugas National Park", "64,657 acres in Florida (US) managed by the National Park Service", 0, "nc"], ["John Pennekamp Coral Reef State Park", "John Pennekamp Coral Reef State Park", "State park located on Key Largo, Florida, USA", 0, "n"]],
+  "@Martha's Vineyard": [["Gay Head Light", "Gay Head Light", "Lighthouse in Massachusetts, United States", 0, "l"], ["Edgartown Harbor Light", "Edgartown Harbor Light", "Lighthouse in Massachusetts, United States", 0, "l"], ["Martha's Vineyard Museum", "Martha's Vineyard Museum", "Archive organization in Edgartown, United States", 0, "u"]],
+  "@Vancouver Island": [["Butchart Gardens", "Butchart Gardens", "Floral display gardens and performing arts organization in Brentwood Bay", 0, "n"], ["Pacific Rim National Park Reserve", "Pacific Rim National Park Reserve", "National park of Canada located in British Columbia", 0, "n"], ["Royal British Columbia Museum", "Royal British Columbia Museum", "Museum in Victoria, British Columbia, Canada", 0, "u"], ["Strathcona Provincial Park", "Strathcona Provincial Park", "Provincial park in British Columbia, Canada", 0, "n"]],
+  "@Prince Edward Island": [["Green Gables", "Green Gables (Prince Edward Island)", "19th century farm in Prince Edward Island, Canada", 0, "u"], ["Prince Edward Island National Park", "Prince Edward Island National Park", "National park in Prince Edward Island, Canada", 0, "n"], ["Confederation Bridge", "Confederation Bridge", "Fixed link connecting Canadian province of Prince Edward Island with the mainland", 0, "l"], ["Province House", "Province House (Prince Edward Island)", "Seat of the Legislative Assembly of Prince Edward Island, Canada", 0, "l"]],
+  "@Newfoundland": [["Gros Morne National Park", "Gros Morne National Park", "National Park on the west coast of Newfoundland", 1, "n"], ["L'Anse aux Meadows", "L'Anse aux Meadows", "Archaeological site on the island of Newfoundland, Canada", 1, "c"], ["Signal Hill", "Signal Hill, St. John's", "Hill in St. John's, Canada", 0, "c"], ["Cape Spear", "Cape Spear", "Cape in Newfoundland and Labrador, Canada", 0, "n"]],
+  "@Cozumel": [["San Gervasio", "San Gervasio (Maya site)", "Archaeological Maya site on Cozumel in Mexico", 0, "c"], ["Cozumel Reefs National Park", "Arrecifes de Cozumel National Park", "Marine protected area in the Cozumel reef system off Mexico", 0, "n"]],
+  "@Roatán": [["Mesoamerican Barrier Reef System", "Mesoamerican Barrier Reef System", "Protected area in Mexico", 0, "n"], ["West Bay", "West Bay, Roatán", "Human settlement in Honduras", 0, "n"], ["Coxen Hole", "Coxen Hole", "City in Honduras", 0, "o"]],
+  "@Galápagos Islands": [["Galápagos National Park", "Galápagos National Park", "National park and UNESCO World Heritage Site in Ecuador", 1, "n"], ["Charles Darwin Foundation", "Charles Darwin Research Station", "Biological research institute in the Galapagos Islands, Ecuador", 0, "u"], ["Bartolomé Island", "Bartolomé Island", "Island in the Pacific Ocean", 0, "n"], ["Isabela Island", "Isabela Island (Galápagos)", "Largest of the Galápagos Islands", 0, "n"]],
+  "@Easter Island": [["Rapa Nui National Park", "Rapa Nui National Park", "Chilean national park, in Easter Island", 1, "cn"], ["Ahu Tongariki", "Ahu Tongariki", "Ahu on Easter Island", 0, "c"], ["Rano Raraku", "Rano Raraku", "Volcanic crater on Easter Island", 0, "cn"], ["Orongo", "Orongo", "Stone village and ceremonial center on Easter Island", 0, "c"]],
+  "@Patagonia": [["Perito Moreno Glacier", "Perito Moreno Glacier", "Glacier located in the Patagonian Andes", 0, "n"], ["Fitz Roy", "Fitz Roy", "Mountain on the border of Argentina and Chile", 0, "n"], ["Cueva de las Manos", "Cueva de las Manos", "Cave with cave paintings in Santa Cruz, Argentina", 1, "c"], ["Valdes Peninsula", "Valdés Peninsula", "Argentinian peninsula", 1, "n"]],
 });
 
 Object.assign(LANDSCAPES, {
@@ -6338,4 +6579,125 @@ Object.assign(LANDSCAPES, {
   "@Rio de Janeiro": [["Atlantic beaches", "b"], ["granite peaks", "m"], ["rainforest", "f"]],
   "@São Paulo": [["green hills", "g"], ["rainforest nearby", "f"]],
   "@Salvador": [["palm beaches", "b"], ["wide bay", "b"]],
+  "@Texel": [["wide beaches", "b"], ["dunes", "b"], ["green pastures", "g"], ["pine forest", "f"]],
+  "@Vlieland": [["wide beaches", "b"], ["dunes", "b"], ["pine forest", "f"], ["sand flats", "b"]],
+  "@Terschelling": [["wide beaches", "b"], ["dunes", "b"], ["salt marshes", "w"], ["pine forest", "f"]],
+  "@Ameland": [["wide beaches", "b"], ["dunes", "b"], ["green pastures", "g"], ["tidal mudflats", "b"]],
+  "@Sylt": [["long beaches", "b"], ["dunes", "b"], ["heathland", "g"], ["tidal mudflats", "b"]],
+  "@Rügen": [["chalk cliffs", "b"], ["Baltic beaches", "b"], ["beech forest", "f"]],
+  "@Borkum": [["long beaches", "b"], ["dunes", "b"], ["tidal mudflats", "b"]],
+  "@Norderney": [["long beaches", "b"], ["dunes", "b"], ["salt marshes", "w"]],
+  "@Heligoland": [["red sea cliffs", "b"], ["small beaches", "b"], ["green plateau", "g"]],
+  "@Usedom": [["Baltic beaches", "b"], ["beech forest", "f"], ["lakes", "w"]],
+  "@Black Forest": [["dark fir forest", "f"], ["green hills", "g"], ["lakes", "w"]],
+  "@Bavarian Alps": [["Alpine peaks", "m"], ["clear lakes", "w"], ["mountain meadows", "mg"], ["forest", "f"]],
+  "@Bornholm": [["rocky cliffs", "b"], ["sandy beaches", "b"], ["forest", "f"]],
+  "@Gotland": [["limestone coast", "b"], ["pebble beaches", "b"], ["pine forest", "f"]],
+  "@Öland": [["limestone plains", "g"], ["Baltic beaches", "b"], ["farmland", "g"]],
+  "@Saaremaa": [["Baltic coast", "b"], ["pine forest", "f"], ["juniper meadows", "g"]],
+  "@Hiiumaa": [["quiet beaches", "b"], ["pine forest", "f"], ["small islets", "b"]],
+  "@Curonian Spit": [["high sand dunes", "db"], ["Baltic beaches", "b"], ["pine forest", "f"], ["lagoon", "w"]],
+  "@Masurian Lakes": [["lakes", "w"], ["forest", "f"], ["low green hills", "g"]],
+  "@Tatra Mountains": [["rocky peaks", "m"], ["mountain lakes", "mw"], ["spruce forest", "f"]],
+  "@Lofoten": [["sharp peaks", "m"], ["fjords", "wm"], ["white beaches", "b"]],
+  "@Lapland": [["boreal forest", "f"], ["fells", "m"], ["lakes and rivers", "w"], ["bogs", "w"]],
+  "@Isle of Wight": [["chalk cliffs", "b"], ["sandy beaches", "b"], ["green hills", "g"]],
+  "@Isles of Scilly": [["white beaches", "b"], ["rocky islets", "b"], ["heathland", "g"]],
+  "@Cornwall": [["sea cliffs", "b"], ["sandy beaches", "b"], ["moorland", "g"]],
+  "@Lake District": [["lakes", "w"], ["green mountains", "m"], ["green valleys", "g"]],
+  "@Skye": [["jagged mountains", "m"], ["sea cliffs", "b"], ["moorland", "g"]],
+  "@Orkney": [["sea cliffs", "b"], ["green farmland", "g"], ["sandy bays", "b"]],
+  "@Shetland": [["sea cliffs", "b"], ["moorland", "g"], ["sea inlets", "b"]],
+  "@Outer Hebrides": [["white beaches", "b"], ["bogs", "w"], ["rocky hills", "m"]],
+  "@Scottish Highlands": [["rugged mountains", "m"], ["lochs", "w"], ["moorland", "g"]],
+  "@Anglesey": [["rocky coast", "b"], ["sandy beaches", "b"], ["green farmland", "g"]],
+  "@Ring of Kerry": [["green mountains", "m"], ["Atlantic coast", "b"], ["lakes", "w"]],
+  "@Ardennes": [["forest", "f"], ["river valleys", "wg"], ["rolling hills", "g"]],
+  "@Corsica": [["high mountains", "m"], ["Mediterranean beaches", "b"], ["red sea cliffs", "b"], ["pine forest", "f"]],
+  "@Île de Ré": [["sandy beaches", "b"], ["salt marshes", "w"], ["vineyards", "g"]],
+  "@Provence": [["lavender fields", "g"], ["limestone hills", "m"], ["vineyards", "g"], ["river gorges", "wm"]],
+  "@Brittany": [["rocky coast", "b"], ["sandy bays", "b"], ["green farmland", "g"]],
+  "@Normandy": [["chalk cliffs", "b"], ["long beaches", "b"], ["green pastures", "g"]],
+  "@Loire Valley": [["wide river", "w"], ["vineyards", "g"], ["forest", "f"]],
+  "@Sicily": [["active volcano", "m"], ["Mediterranean beaches", "b"], ["dry hills", "g"]],
+  "@Sardinia": [["turquoise bays", "b"], ["granite mountains", "m"], ["cork oak forest", "f"]],
+  "@Capri": [["limestone cliffs", "b"], ["rocky coves", "b"], ["lemon groves", "g"]],
+  "@Ischia": [["volcanic hills", "mg"], ["hot springs", "w"], ["sandy beaches", "b"]],
+  "@Elba": [["rocky bays", "b"], ["sandy beaches", "b"], ["green mountains", "m"]],
+  "@Aeolian Islands": [["volcanoes", "m"], ["black beaches", "b"], ["rocky coast", "b"]],
+  "@Tuscany": [["rolling hills", "g"], ["vineyards", "g"], ["sandy coast", "b"]],
+  "@Cinque Terre": [["sea cliffs", "b"], ["terraced vineyards", "g"], ["rocky coves", "b"]],
+  "@Amalfi Coast": [["steep sea cliffs", "b"], ["lemon terraces", "g"], ["mountains", "m"]],
+  "@Lake Garda": [["large lake", "w"], ["mountains", "m"], ["olive groves", "g"]],
+  "@Lake Como": [["deep lake", "w"], ["Alpine foothills", "m"], ["forest", "f"]],
+  "@Dolomites": [["pale rock peaks", "m"], ["mountain meadows", "mg"], ["lakes", "w"], ["forest", "f"]],
+  "@Puglia": [["long coast", "b"], ["olive groves", "g"], ["red farmland", "g"]],
+  "@Mallorca": [["Mediterranean beaches", "b"], ["limestone mountains", "m"], ["olive groves", "g"]],
+  "@Menorca": [["turquoise coves", "b"], ["green farmland", "g"], ["pine woods", "f"]],
+  "@Ibiza": [["sandy coves", "b"], ["pine-covered hills", "fg"], ["salt pans", "d"]],
+  "@Formentera": [["white beaches", "b"], ["salt lakes", "w"], ["pine woods", "f"]],
+  "@Andalusia": [["snow-capped mountains", "m"], ["olive groves", "g"], ["Atlantic beaches", "b"], ["wetlands", "w"]],
+  "@Tenerife": [["high volcano", "m"], ["black beaches", "b"], ["laurel forest", "f"]],
+  "@Gran Canaria": [["sand dunes", "db"], ["rugged mountains", "m"], ["sandy beaches", "b"]],
+  "@Lanzarote": [["lava fields", "m"], ["volcanoes", "m"], ["golden beaches", "b"]],
+  "@Fuerteventura": [["long beaches", "b"], ["sand dunes", "db"], ["dry volcanic hills", "md"]],
+  "@La Palma": [["deep volcanic crater", "m"], ["laurel forest", "f"], ["black beaches", "b"]],
+  "@Algarve": [["golden cliffs", "b"], ["Atlantic beaches", "b"], ["dry hills", "g"]],
+  "@São Miguel": [["crater lakes", "w"], ["green volcanoes", "m"], ["green pastures", "g"], ["sea cliffs", "b"]],
+  "@Crete": [["high mountains", "m"], ["sandy beaches", "b"], ["deep gorges", "m"], ["olive groves", "g"]],
+  "@Santorini": [["volcanic cliffs", "mb"], ["black and red beaches", "b"], ["dry vineyards", "g"]],
+  "@Mykonos": [["sandy beaches", "b"], ["dry rocky hills", "m"]],
+  "@Rhodes": [["long beaches", "b"], ["pine-covered hills", "fg"], ["rocky coves", "b"]],
+  "@Corfu": [["green hills", "g"], ["olive groves", "g"], ["sandy bays", "b"]],
+  "@Zakynthos": [["white sea cliffs", "b"], ["turtle beaches", "b"], ["olive groves", "g"]],
+  "@Kos": [["sandy beaches", "b"], ["green plains", "g"], ["mountain ridge", "m"]],
+  "@Naxos": [["long beaches", "b"], ["mountains", "m"], ["green valleys", "g"]],
+  "@Kefalonia": [["white beaches", "b"], ["green mountains", "m"], ["sea caves", "b"]],
+  "@Lesbos": [["olive groves", "g"], ["pine forest", "f"], ["quiet beaches", "b"]],
+  "@Hvar": [["rocky coves", "b"], ["lavender hills", "g"], ["small islets", "b"]],
+  "@Korčula": [["rocky coast", "b"], ["pine forest", "f"], ["vineyards", "g"]],
+  "@Brač": [["pebble beaches", "b"], ["limestone hills", "m"], ["olive groves", "g"]],
+  "@Krk": [["rocky coves", "b"], ["dry hills", "g"], ["pebble beaches", "b"]],
+  "@Istria": [["Adriatic coast", "b"], ["green hills", "g"], ["vineyards", "g"]],
+  "@Gozo": [["limestone cliffs", "b"], ["terraced fields", "g"], ["red sand beach", "b"]],
+  "@Cappadocia": [["rock pillars", "m"], ["dry valleys", "dg"], ["high plains", "d"]],
+  "@Transylvania": [["Carpathian mountains", "m"], ["forest", "f"], ["rolling hills", "g"]],
+  "@Danube Delta": [["river channels", "w"], ["reed marshes", "w"], ["sandy coast", "b"]],
+  "@Djerba": [["sandy beaches", "b"], ["palm groves", "f"], ["lagoon", "b"]],
+  "@Lamu": [["sand dunes", "db"], ["mangroves", "f"], ["coral reefs", "b"]],
+  "@Nosy Be": [["palm beaches", "b"], ["rainforest", "f"], ["volcanic lakes", "w"]],
+  "@Socotra": [["dragon blood trees", "f"], ["white dunes", "db"], ["limestone mountains", "m"]],
+  "@Bali": [["rice terraces", "g"], ["volcanoes", "m"], ["surf beaches", "b"], ["rainforest", "f"]],
+  "@Lombok": [["high volcano", "m"], ["white beaches", "b"], ["rice fields", "g"]],
+  "@Komodo": [["dry savanna hills", "dg"], ["pink beaches", "b"], ["coral reefs", "b"]],
+  "@Langkawi": [["rainforest", "f"], ["limestone hills", "m"], ["white beaches", "b"], ["mangroves", "f"]],
+  "@Sabah": [["rainforest", "f"], ["high granite peak", "m"], ["coral islands", "b"]],
+  "@Koh Samui": [["palm beaches", "b"], ["jungle hills", "fg"], ["waterfalls", "w"]],
+  "@Koh Phangan": [["palm beaches", "b"], ["jungle hills", "fg"]],
+  "@Phú Quốc": [["white beaches", "b"], ["jungle", "f"], ["low green mountains", "m"]],
+  "@Palawan": [["limestone cliffs", "mb"], ["lagoons", "b"], ["rainforest", "f"]],
+  "@Bohol": [["round green hills", "g"], ["white beaches", "b"], ["jungle river", "wf"]],
+  "@Siargao": [["surf beaches", "b"], ["palm forest", "f"], ["mangroves", "f"]],
+  "@Okinawa": [["coral reefs", "b"], ["white beaches", "b"], ["subtropical forest", "f"]],
+  "@Hokkaido": [["volcanoes", "m"], ["lakes", "w"], ["forest", "f"], ["flower fields", "g"]],
+  "@Jeju": [["high volcano", "m"], ["black rocky coast", "b"], ["green pastures", "g"]],
+  "@Hainan": [["palm beaches", "b"], ["rainforest", "f"], ["green mountains", "m"]],
+  "@Goa": [["palm beaches", "b"], ["rivers", "w"], ["jungle hills", "fg"]],
+  "@Andaman Islands": [["coral reefs", "b"], ["white beaches", "b"], ["rainforest", "f"]],
+  "@Kerala": [["tropical backwaters", "w"], ["tea hills", "g"], ["palm beaches", "b"], ["rainforest", "f"]],
+  "@Tasmania": [["rugged mountains", "m"], ["temperate rainforest", "f"], ["white beaches", "b"], ["lakes", "w"]],
+  "@Kangaroo Island": [["sea cliffs", "b"], ["eucalyptus forest", "f"], ["sandy bays", "b"]],
+  "@Maui": [["volcanoes", "m"], ["palm beaches", "b"], ["rainforest", "f"]],
+  "@Hawaii Big Island": [["active volcanoes", "m"], ["black beaches", "b"], ["rainforest", "f"], ["lava fields", "m"]],
+  "@Kauai": [["green sea cliffs", "b"], ["deep canyon", "m"], ["rainforest", "f"]],
+  "@Florida Keys": [["coral reefs", "b"], ["mangroves", "f"], ["turquoise shallows", "b"]],
+  "@Martha's Vineyard": [["sandy beaches", "b"], ["clay cliffs", "b"], ["oak woods", "f"]],
+  "@Vancouver Island": [["rainforest", "f"], ["high mountains", "m"], ["wild beaches", "b"]],
+  "@Prince Edward Island": [["red cliffs", "b"], ["sandy beaches", "b"], ["rolling farmland", "g"]],
+  "@Newfoundland": [["rocky coast", "b"], ["icebergs offshore"], ["boreal forest", "f"], ["bogs", "w"]],
+  "@Cozumel": [["coral reefs", "b"], ["white beaches", "b"], ["jungle", "f"]],
+  "@Roatán": [["coral reefs", "b"], ["white beaches", "b"], ["green hills", "g"]],
+  "@Galápagos Islands": [["volcanoes", "m"], ["lava coast", "b"], ["dry cactus scrub", "d"], ["white beaches", "b"]],
+  "@Easter Island": [["grassy volcanoes", "mg"], ["rocky coast", "b"], ["small beaches", "b"]],
+  "@Patagonia": [["glaciers", "m"], ["jagged peaks", "m"], ["windy steppe", "d"], ["lakes", "w"]],
 });

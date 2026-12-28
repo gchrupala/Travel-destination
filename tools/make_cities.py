@@ -4,7 +4,8 @@ landscapes for the ones in cities.txt.
 Usage: python3 make_cities.py DATA_FOLDER     (same downloads and packages as make_facts.py)
 
 A line in cities.txt is "country City: landscape #kinds|... ; Wikipedia article=Shown name #kinds|...".
-Put "(island)" after the name if the whole island is meant. Kinds, "=" and "*" work as in places.txt. Run this again after changing countries.js.
+A destination that is not a city is "country Name (kind, Town)/Other name/...: ",
+where the kind is shown in the app and the town is the one used for distance and weather. Kinds, "=" and "*" work as in places.txt. Run this again after changing countries.js.
 """
 import json, math, re, unicodedata, zipfile
 from make_facts import DATA, ROOT, weather
@@ -32,7 +33,7 @@ def main():
     where = lambda f: REGIONS.get(f'{f[8]}.{f[10]}', f[8].lower())
 
     chosen, used, extra = [], set(), {}      # (label, country, row, other names)
-    names, islands = {}, set()
+    names, kinds = {}, {}
     for f in rows:
         for n in {norm(f[1]), norm(f[2]), *map(norm, f[3].split(','))}:
             names.setdefault((where(f), n), []).append(f)
@@ -40,9 +41,21 @@ def main():
         head, sights = line.split(' ; ')
         head, views = head.split(': ')
         code, name = head.split(' ', 1)
-        if name.endswith(' (island)'):
-            name = name.removesuffix(' (island)')
-            islands.add(name)
+        special = re.fullmatch(r'(.+) \((\w+), (.+?)\)(?:/(.+))?', name)
+        if special:
+            name, kind, town, others = special.groups()
+            f = names.get((code, norm(town)), [None])[0]
+            if not f:
+                print('NO TOWN', code, name, town)
+                continue
+            kinds[name] = kind.capitalize()
+            chosen.append((name, code, f, others.split('/') if others else []))
+            taken.add(norm(name))
+            taken.update(map(norm, others.split('/') if others else []))
+            if norm(name) == norm(town):
+                used.add(f[0])
+            extra[name] = (views.split('|'), sights.split('|'))
+            continue
         f = names[code, norm(name)][0]
         if int(f[14]) < SMALLEST:
             print('small:', name, f[1], f[14])
@@ -69,19 +82,19 @@ def main():
 
     position = {name: (name, float(f[4]), float(f[5])) for name, _, f, _ in chosen}
     climate = weather(position)
-    known, lines = set(taken), []
+    known, lines = {norm(n) for n, *_ in chosen} | {norm(n) for n in countries.values()}, []
     for name, code, f, others in chosen:
         signs = ''.join(SIGNS[v - low] for v, low in [*((t, COLDEST) for t in climate[name][0]), *((d, 0) for d in climate[name][1])]) if name in climate else ''
         others = [n for n in others if norm(n) not in known]
         known.update(map(norm, others))
-        lines.append('|'.join([name, code + '~' * (name in islands), f'{float(f[4]):.2f}', f'{float(f[5]):.2f}', signs, ';'.join(others)]).rstrip('|'))
+        lines.append('|'.join([name, code + ('~' + kinds[name] if name in kinds else ''), f'{float(f[4]):.2f}', f'{float(f[5]):.2f}', signs, ';'.join(others)]).rstrip('|'))
     found = look_up(sorted({title(x) for _, sights in extra.values() for x in sights}))
     places = {'@' + n: [r for r in (place_row(x, found) for x in sights) if r] for n, (_, sights) in extra.items()}
     views = {'@' + n: [v.split(' #') for v in vs] for n, (vs, _) in extra.items()}
     table = lambda d: '{\n' + ',\n'.join(f'  {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}' for k, v in d.items()) + ',\n}'
     with open(f'{ROOT}/cities.js', 'w', encoding='utf8') as out:
         out.write('// Made by tools/make_cities.py. Do not edit by hand.\n'
-                  '// name|country, with ~ if it is an island|latitude|longitude|12 daytime highs and 12 counts of rainy days, one sign each|other names\n'
+                  '// name|country, then ~ and what it is if not a city|latitude|longitude|12 daytime highs and 12 counts of rainy days, one sign each|other names\n'
                   'const CITIES = `' + '\n'.join(lines) + '`;\n\n'
                   f'Object.assign(PLACES, {table(places)});\n\nObject.assign(LANDSCAPES, {table(views)});\n')
     print(len(lines), 'cities; no weather:', sum(n not in climate for n in position), '; fewest sights:', min(map(len, places.values())))

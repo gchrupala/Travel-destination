@@ -2,7 +2,7 @@ nl Amsterdam: canals #w|flat polders #g|North Sea dunes #b ; Rijksmuseum #u|Van 
 nl Rotterdam: river harbour #w|flat polders #g|North Sea beaches #b ; Erasmusbrug #l|Euromast #l|*Kinderdijk #l|Market Hall (Rotterdam)=Markthal #l
 nl The Hague: North Sea beaches #b|dunes #b|flat polders #g ; Mauritshuis #u|Binnenhof #c|Scheveningen #n|Peace Palace #l
 nl Utrecht: canals #w|wooded ridge #f|green meadows #g ; Dom Tower of Utrecht #rl|Rietveld Schröder House #l|De Haar Castle #c|Centraal Museum #u
-nl Schiermonnikoog (island): wide beaches #b|North Sea dunes #b|salt marshes #w|tidal mudflats #b ; Schiermonnikoog National Park #n|North Tower (lighthouse)=Noordertoren #l|*Wadden Sea #n|Mudflat hiking #n
+nl Schiermonnikoog (island, Schiermonnikoog)/Skiermûntseach: wide beaches #b|North Sea dunes #b|salt marshes #w|tidal mudflats #b ; Schiermonnikoog National Park #n|North Tower (lighthouse)=Noordertoren #l|*Wadden Sea #n|Mudflat hiking #n
 nl Maastricht: river valley #wg|limestone hills #g|green farmland #g ; Basilica of Saint Servatius #r|Bonnefantenmuseum #u|Vrijthof #o|Mount Saint Peter #n
 be Brussels: beech forest #f|city parks #g ; *Grand-Place #o|Atomium #l|Manneken Pis #l|Magritte Museum #u
 be Bruges: canals #w|flat polders #g|North Sea coast #b ; Belfry of Bruges #l|Church of Our Lady, Bruges #r|Groeningemuseum #u|Markt, Bruges=Markt #o
@@ -133,7 +133,7 @@ za Cape Town: flat-topped mountain #m|Atlantic beaches #b|vineyards #g ; Table M
 za Johannesburg: high grassland #d|rocky ridges #m ; Apartheid Museum #u|Constitution Hill, Johannesburg=Constitution Hill #cu|*Cradle of Humankind #cn|Soweto #o
 ke Nairobi: savanna #d|green highlands #mg|forest #f ; Nairobi National Park #n|Karen Blixen Museum, Kenya #u|Karura Forest #n|Giraffe Centre #n
 ke Mombasa: coral reefs #b|palm beaches #b|mangroves #f ; Fort Jesus #c|Shimba Hills National Reserve #n|Diani Beach #n|Mandhry Mosque #r
-tz Zanzibar: white beaches #b|coral reefs #b|palm groves #f ; Stone Town #o|House of Wonders #c|Jozani Chwaka Bay National Park #n|Old Fort of Zanzibar #c
+tz Zanzibar (island, Zanzibar): white beaches #b|coral reefs #b|palm groves #f ; Stone Town #o|House of Wonders #c|Jozani Chwaka Bay National Park #n|Old Fort of Zanzibar #c
 et Addis Ababa: green highlands #mg|eucalyptus forest #f ; National Museum of Ethiopia #u|Holy Trinity Cathedral, Addis Ababa=Holy Trinity Cathedral #r|Mount Entoto #n|Addis Mercato #o
 sn Dakar: Atlantic coast #b|small islands #b ; Gorée #oc|African Renaissance Monument #l|Museum of Black Civilisations #u|Lake Retba #n
 gh Accra: Atlantic beaches #b|grassy plains #d ; Black Star Gate #l|Jamestown/Usshertown, Accra=Jamestown #o|Kwame Nkrumah Memorial Park #l|National Museum of Ghana #u
@@ -152,7 +152,7 @@ cn Guilin: karst mountains #m|river Li #w|rice terraces #g ; Reed Flute Cave #n|
 tw Taipei: green mountains #m|hot springs #w|river plain #wg ; Taipei 101 #l|National Palace Museum #u|Longshan Temple (Taipei)=Longshan Temple #r|Yangmingshan #n
 th Bangkok: great river #w|canals #w|flat rice fields #g ; Grand Palace #cr|Wat Pho #r|Wat Arun #r|Chatuchak Weekend Market #o
 th Chiang Mai: forested mountains #mf|rice fields #g|waterfalls #w ; Wat Phra That Doi Suthep #r|Doi Inthanon National Park #n|Wat Chedi Luang #r|Chiang Mai Night Bazaar=Night Bazaar #o
-th Phuket: white beaches #b|islands #b|green hills #g ; Patong #n|Phuket Big Buddha #r|Phang Nga Bay #n|Wat Chalong #r
+th Phuket (island, Phuket): white beaches #b|islands #b|green hills #g ; Patong #n|Phuket Big Buddha #r|Phang Nga Bay #n|Wat Chalong #r
 vn Hanoi: city lakes #w|river plain #wg ; Hoàn Kiếm Lake #n|Temple of Literature, Hanoi=Temple of Literature #r|Imperial Citadel of Thăng Long #c|Old Quarter, Hanoi=Old Quarter #o
 vn Ho Chi Minh City: river #w|mangroves nearby #f ; War Remnants Museum #u|Independence Palace #l|Notre-Dame Cathedral Basilica of Saigon=Notre-Dame Cathedral #r|Củ Chi tunnels #c
 vn Hội An: sandy beaches #b|river #w|rice fields #g ; Hội An Ancient Town=Ancient Town #o|Mỹ Sơn Sanctuary=Mỹ Sơn #cr|Hội An Museum #nr|Chàm Islands #n
@@ -221,3 +221,124 @@ ar Ushuaia: snow-capped mountains #m|sea channel #b|beech forest #f ; Tierra del
 br Rio de Janeiro: Atlantic beaches #b|granite peaks #m|rainforest #f ; Christ the Redeemer (statue)=Christ the Redeemer #rl|Sugarloaf Mountain #n|Copacabana, Rio de Janeiro=Copacabana #n|Tijuca National Park #n
 br São Paulo: green hills #g|rainforest nearby #f ; São Paulo Museum of Art #u|Ibirapuera Park #n|São Paulo Cathedral #r|Pinacoteca do Estado de São Paulo=Pinacoteca #u
 br Salvador: palm beaches #b|wide bay #b ; Historic Center of Salvador=Pelourinho #o|Church of Nosso Senhor do Bonfim, Salvador=Bonfim Church #r|Elevador Lacerda #l|Barra Lighthouse #l
+nl Texel (island, Den Burg): wide beaches #b|dunes #b|green pastures #g|pine forest #f ; Duinen van Texel National Park #n|Ecomare #u|Eierland Lighthouse #l|*Wadden Sea #n
+nl Vlieland (island, Oost-Vlieland): wide beaches #b|dunes #b|pine forest #f|sand flats #b ; *Wadden Sea #n|Oost-Vlieland #o|Vuurduin #l|Mudflat hiking #n
+nl Terschelling (island, West-Terschelling): wide beaches #b|dunes #b|salt marshes #w|pine forest #f ; Brandaris #l|Mudflat hiking #n|Oerol Festival #l|*Wadden Sea #n
+nl Ameland (island, Hollum): wide beaches #b|dunes #b|green pastures #g|tidal mudflats #b ; Bornrif #l|Nes, Ameland=Nes #o|*Wadden Sea #n|Mudflat hiking #n
+de Sylt (island, Westerland): long beaches #b|dunes #b|heathland #g|tidal mudflats #b ; Rotes Kliff #n|List auf Sylt=List #n|Keitum #o|*Wadden Sea #n
+de Rügen (island, Bergen auf Rügen)/Rugen: chalk cliffs #b|Baltic beaches #b|beech forest #f ; Jasmund National Park #n|Cape Arkona #nl|Prora #cu|Granitz Hunting Lodge #c
+de Borkum (island, Borkum): long beaches #b|dunes #b|tidal mudflats #b ; *Wadden Sea #n|Borkumer Kleinbahn #l|Lower Saxon Wadden Sea National Park=Wadden Sea National Park #n|Mudflat hiking #n
+de Norderney (island, Norderney): long beaches #b|dunes #b|salt marshes #w ; Mudflat hiking #n|*Wadden Sea #n|Lower Saxon Wadden Sea National Park=Wadden Sea National Park #n
+de Heligoland (island, Helgoland)/Helgoland: red sea cliffs #b|small beaches #b|green plateau #g ; Lange Anna #n|Heligoland Lighthouse #l|Düne #n
+de Usedom (island, Heringsdorf): Baltic beaches #b|beech forest #f|lakes #w ; Heringsdorf Pier #l|Historical Technical Museum, Peenemünde=Peenemünde Museum #u|Usedom Island Nature Park #n
+de Black Forest (region, Freiburg)/Schwarzwald: dark fir forest #f|green hills #g|lakes #w ; Triberg Waterfalls #n|Freiburg Minster #r|Titisee #n|Feldberg (Black Forest)=Feldberg #n
+de Bavarian Alps (mountains, Garmisch-Partenkirchen): Alpine peaks #m|clear lakes #w|mountain meadows #mg|forest #f ; Neuschwanstein Castle #c|Zugspitze #n|Königssee #n|Linderhof Palace #c
+dk Bornholm (island, Rønne): rocky cliffs #b|sandy beaches #b|forest #f ; Hammershus #c|Østerlars Church #r|Dueodde #n|Christiansø #no
+se Gotland (island, Visby): limestone coast #b|pebble beaches #b|pine forest #f ; Visby #o|Fårö #n|Visby Cathedral #r|Gotland Museum #u
+se Öland (island, Borgholm)/Oland: limestone plains #g|Baltic beaches #b|farmland #g ; Borgholm Castle #c|Stora Alvaret #n|Solliden Palace #c|Eketorp #c
+ee Saaremaa (island, Kuressaare): Baltic coast #b|pine forest #f|juniper meadows #g ; Kuressaare Castle #c|Kaali crater #n|Angla #l|Vilsandi National Park #n
+ee Hiiumaa (island, Kärdla): quiet beaches #b|pine forest #f|small islets #b ; Kõpu Lighthouse #l|Tahkuna Lighthouse #l|Käina Bay #n
+lt Curonian Spit (peninsula, Nida)/Kuršių nerija/Neringa: high sand dunes #db|Baltic beaches #b|pine forest #f|lagoon #w ; Curonian Spit #n|Hill of Witches #l|Nida, Lithuania=Nida #no|Parnidis Dune #n
+pl Masurian Lakes (region, Giżycko)/Masuria: lakes #w|forest #f|low green hills #g ; Śniardwy #n|Wolf's Lair #c|Masurian Landscape Park #n|Święta Lipka #r
+pl Tatra Mountains (mountains, Zakopane)/Tatry: rocky peaks #m|mountain lakes #mw|spruce forest #f ; Morskie Oko #n|Giewont #n|Kasprowy Wierch #n|Tatra National Park, Poland=Tatra National Park #n
+no Lofoten (islands, Svolvær): sharp peaks #m|fjords #wm|white beaches #b ; Reine, Norway=Reine #no|Lofotr Viking Museum #u|Nusfjord #o|Trollfjord #n
+fi Lapland (region, Rovaniemi)/Lappi/Lapin: boreal forest #f|fells #m|lakes and rivers #w|bogs #w ; Santa Claus Village #l|Pallas-Yllästunturi National Park #n|Urho Kekkonen National Park #n|Lake Inari #n
+gb-eng Isle of Wight (island, Newport): chalk cliffs #b|sandy beaches #b|green hills #g ; The Needles #n|Osborne House #c|Carisbrooke Castle #c|Alum Bay #n
+gb-eng Isles of Scilly (islands, Hugh Town)/Scilly: white beaches #b|rocky islets #b|heathland #g ; Tresco Abbey Gardens #n|Star Castle, Isles of Scilly=Star Castle #c|St Mary's, Isles of Scilly=St Mary's #n
+gb-eng Cornwall (region, Truro): sea cliffs #b|sandy beaches #b|moorland #g ; Eden Project #n|St Michael's Mount #cn|Tintagel Castle #c|Land's End #n
+gb-eng Lake District (region, Keswick): lakes #w|green mountains #m|green valleys #g ; Windermere #n|Scafell Pike #n|Hill Top, Cumbria=Hill Top #u|Castlerigg stone circle #c
+gb-sct Skye (island, Portree)/Isle of Skye: jagged mountains #m|sea cliffs #b|moorland #g ; Cuillin #n|Old Man of Storr=The Storr #n|Dunvegan Castle #c|Quiraing #n
+gb-sct Orkney (islands, Kirkwall): sea cliffs #b|green farmland #g|sandy bays #b ; Skara Brae #c|Ring of Brodgar #c|St Magnus Cathedral #r|Old Man of Hoy #n
+gb-sct Shetland (islands, Lerwick): sea cliffs #b|moorland #g|sea inlets #b ; Jarlshof #c|Broch of Mousa=Mousa Broch #cn|Sumburgh Head #n|Shetland Museum #u
+gb-sct Outer Hebrides (islands, Stornoway): white beaches #b|bogs #w|rocky hills #m ; Callanish Stones #c|Luskentyre #n|Lews Castle #c|St Kilda, Scotland=St Kilda #n
+gb-sct Scottish Highlands (region, Inverness)/Highlands: rugged mountains #m|lochs #w|moorland #g ; Loch Ness #n|Ben Nevis #n|Glen Coe #n|Eilean Donan #c
+gb-wls Anglesey (island, Holyhead): rocky coast #b|sandy beaches #b|green farmland #g ; Beaumaris Castle #c|South Stack Lighthouse #l|Ynys Llanddwyn #n|Menai Suspension Bridge #l
+ie Ring of Kerry (coast, Killarney)/Kerry: green mountains #m|Atlantic coast #b|lakes #w ; Skellig Michael #nr|Killarney National Park #n|Muckross House #c|Staigue stone fort #c
+be Ardennes (region, La Roche-en-Ardenne)/Ardennen: forest #f|river valleys #wg|rolling hills #g ; Caves of Han-sur-Lesse #n|Bouillon Castle #c|High Fens #n|Durbuy #o
+fr Corsica (island, Ajaccio)/Corse: high mountains #m|Mediterranean beaches #b|red sea cliffs #b|pine forest #f ; Scandola Nature Reserve #n|Bonifacio, Corse-du-Sud=Bonifacio #o|Calanques de Piana #n|Maison Bonaparte #u
+fr Île de Ré (island, Saint-Martin-de-Ré)/Ile de Re: sandy beaches #b|salt marshes #w|vineyards #g ; Saint-Martin-de-Ré #oc|Ars-en-Ré #o|Île de Ré bridge #l
+fr Provence (region, Aix-en-Provence): lavender fields #g|limestone hills #m|vineyards #g|river gorges #wm ; Verdon Gorge #n|Palais des Papes #c|Pont du Gard #c|Mont Ventoux #n
+fr Brittany (region, Quimper)/Bretagne: rocky coast #b|sandy bays #b|green farmland #g ; Carnac stones #c|Saint-Malo #oc|Pointe du Raz #n|Quimper Cathedral #r
+fr Normandy (region, Caen)/Normandie: chalk cliffs #b|long beaches #b|green pastures #g ; Mont-Saint-Michel #roc|Étretat #n|Omaha Beach #n|Bayeux Tapestry #u
+fr Loire Valley (region, Tours)/Loire: wide river #w|vineyards #g|forest #f ; Château de Chambord #c|Château de Chenonceau #c|Château d'Amboise #c|Château de Villandry #c
+it Sicily (island, Palermo)/Sicilia: active volcano #m|Mediterranean beaches #b|dry hills #g ; Mount Etna #n|Valle dei Templi #c|Ancient theatre of Taormina #c|Palermo Cathedral #r
+it Sardinia (island, Cagliari)/Sardegna: turquoise bays #b|granite mountains #m|cork oak forest #f ; Su Nuraxi (Barumini)=Su Nuraxi #c|Costa Smeralda #n|Neptune's Grotto #n|Cagliari Cathedral #r
+it Capri (island, Capri): limestone cliffs #b|rocky coves #b|lemon groves #g ; Blue Grotto (Capri)=Blue Grotto #n|Faraglioni #n|Villa Jovis #c|Villa San Michele #u
+it Ischia (island, Ischia): volcanic hills #mg|hot springs #w|sandy beaches #b ; Aragonese Castle #c|Mount Epomeo #n|La Mortella #n
+it Elba (island, Portoferraio): rocky bays #b|sandy beaches #b|green mountains #m ; Mount Capanne #n|Porto Azzurro #o|Arcipelago Toscano National Park=Tuscan Archipelago National Park #n
+it Aeolian Islands (islands, Lipari)/Lipari: volcanoes #m|black beaches #b|rocky coast #b ; Stromboli #n|Vulcano #n|Salina, Sicily=Salina #n
+it Tuscany (region, Florence)/Toscana: rolling hills #g|vineyards #g|sandy coast #b ; Uffizi #u|Leaning Tower of Pisa #rl|San Gimignano #o|Siena Cathedral #r
+it Cinque Terre (coast, Monterosso al Mare): sea cliffs #b|terraced vineyards #g|rocky coves #b ; Cinque Terre National Park #n|Vernazza #o|Manarola #o|Riomaggiore #o
+it Amalfi Coast (coast, Amalfi)/Amalfi/Positano: steep sea cliffs #b|lemon terraces #g|mountains #m ; Amalfi Cathedral #r|Positano #o|Villa Rufolo #c|Ravello #o
+it Lake Garda (lake, Desenzano del Garda)/Garda/Lago di Garda: large lake #w|mountains #m|olive groves #g ; Scaligero Castle (Sirmione)=Scaligero Castle #c|Grottoes of Catullus #c|Monte Baldo #n|Vittoriale degli Italiani=Vittoriale #u
+it Lake Como (lake, Como)/Como/Lago di Como: deep lake #w|Alpine foothills #m|forest #f ; Bellagio, Lombardy=Bellagio #o|Villa Carlotta #cn|Como Cathedral #r|Villa del Balbianello #c
+it Dolomites (mountains, Cortina d'Ampezzo)/Dolomiti: pale rock peaks #m|mountain meadows #mg|lakes #w|forest #f ; Tre Cime di Lavaredo #n|Marmolada #n|Pragser Wildsee #n|Seiser Alm #n
+it Puglia (region, Bari)/Apulia: long coast #b|olive groves #g|red farmland #g ; Alberobello #o|Castel del Monte, Apulia=Castel del Monte #c|Basilica of Saint Nicholas, Bari=Basilica of Saint Nicholas #r|Ostuni #o
+es Mallorca (island, Palma)/Majorca: Mediterranean beaches #b|limestone mountains #m|olive groves #g ; Palma Cathedral #r|Serra de Tramuntana #n|Cuevas del Drach=Drach Caves #n|Bellver Castle #c
+es Menorca (island, Maó)/Minorca: turquoise coves #b|green farmland #g|pine woods #f ; Naveta d'Es Tudons #c|Ciutadella de Menorca=Ciutadella #o|Cova d'en Xoroi #n
+es Ibiza (island, Ibiza)/Eivissa: sandy coves #b|pine-covered hills #fg|salt pans #d ; Es Vedrà #n|Ibiza Cathedral #r|Sa Caleta Phoenician Settlement #c|Ibiza (city)=Ibiza Town #oc
+es Formentera (island, Sant Francesc de Formentera): white beaches #b|salt lakes #w|pine woods #f ; S'Espalmador #n|Cape Barbaria #n|Sant Francesc Xavier #o
+es Andalusia (region, Seville)/Andalucia/Andalucía: snow-capped mountains #m|olive groves #g|Atlantic beaches #b|wetlands #w ; Alhambra #c|Mosque–Cathedral of Córdoba #rc|Doñana National Park #n|Ronda #o
+ic Tenerife (island, Santa Cruz de Tenerife): high volcano #m|black beaches #b|laurel forest #f ; Teide #n|Loro Parque #n|Los Gigantes #n|San Cristóbal de La Laguna #o
+ic Gran Canaria (island, Las Palmas de Gran Canaria): sand dunes #db|rugged mountains #m|sandy beaches #b ; Maspalomas Dunes #n|Roque Nublo #n|Las Palmas Cathedral #r|Museo Canario #u
+ic Lanzarote (island, Arrecife): lava fields #m|volcanoes #m|golden beaches #b ; Timanfaya National Park #n|Jameos del Agua #n|Cueva de los Verdes #n|César Manrique=César Manrique's works #l
+ic Fuerteventura (island, Puerto del Rosario): long beaches #b|sand dunes #db|dry volcanic hills #md ; Corralejo #n|Betancuria #o|Lobos Island #n
+ic La Palma (island, Santa Cruz de la Palma): deep volcanic crater #m|laurel forest #f|black beaches #b ; Caldera de Taburiente National Park #n|Roque de los Muchachos Observatory #l|Cumbre Vieja #n|Santa Cruz de La Palma #o
+pt Algarve (coast, Faro): golden cliffs #b|Atlantic beaches #b|dry hills #g ; Benagil #n|Ponta da Piedade #n|Ria Formosa #n|Castle of Silves=Silves Castle #c
+pt-20 São Miguel (island, Ponta Delgada)/Sao Miguel: crater lakes #w|green volcanoes #m|green pastures #g|sea cliffs #b ; Lagoa das Sete Cidades #n|Furnas #n|Lagoa do Fogo #n
+gr Crete (island, Heraklion)/Kreta/Kriti: high mountains #m|sandy beaches #b|deep gorges #m|olive groves #g ; Knossos #c|Samaria Gorge #n|Heraklion Archaeological Museum #u|Elafonisi #n
+gr Santorini (island, Fira)/Thira/Thera: volcanic cliffs #mb|black and red beaches #b|dry vineyards #g ; Oia, Greece=Oia #o|Akrotiri (prehistoric city)=Akrotiri #c|Nea Kameni #n|Museum of Prehistoric Thera #u
+gr Mykonos (island, Mykonos): sandy beaches #b|dry rocky hills #m ; Delos #c|Church of Panagia Paraportiani=Paraportiani Church #r|Mykonos windmills #l|Archaeological Museum of Mykonos #u
+gr Rhodes (island, Rhodes)/Rodos: long beaches #b|pine-covered hills #fg|rocky coves #b ; Palace of the Grand Master of the Knights of Rhodes=Palace of the Grand Master #c|Lindos #oc|Petaloudes=Valley of the Butterflies #n
+gr Corfu (island, Corfu)/Korfu/Kerkyra: green hills #g|olive groves #g|sandy bays #b ; Achilleion (Corfu)=Achilleion #c|Old Fortress, Corfu=Old Fortress #c|Palaiokastritsa #n|Pontikonisi #n
+gr Zakynthos (island, Zakynthos)/Zante: white sea cliffs #b|turtle beaches #b|olive groves #g ; Navagio Beach #n|National Marine Park of Zakynthos #n|Marathonisi #n
+gr Kos (island, Kos): sandy beaches #b|green plains #g|mountain ridge #m ; Temple of Asclepius, Kos=Asklepieion #c|Tree of Hippocrates #n|Gazi Hasan Pasha Mosque, Loggia=Loggia Mosque #r|Kefalos #no
+gr Naxos (island, Naxos): long beaches #b|mountains #m|green valleys #g ; Temple of Apollo (Naxos) #c|Mount Zas #n|Temple of Sangri #c|Apeiranthos #o
+gr Kefalonia (island, Argostoli)/Cephalonia: white beaches #b|green mountains #m|sea caves #b ; Myrtos Beach #n|Melissani Cave #n|Mount Ainos #n|Fiskardo #o
+gr Lesbos (island, Mytilene)/Lesvos: olive groves #g|pine forest #f|quiet beaches #b ; Lesvos Petrified Forest #n|Castle of Mytilene #c|Mithymna=Molyvos #o
+hr Hvar (island, Hvar): rocky coves #b|lavender hills #g|small islets #b ; Stari Grad Plain #n|Tvrdalj Castle #c|Pakleni Islands #n|Hvar Cathedral #r
+hr Korčula (island, Korčula)/Korcula: rocky coast #b|pine forest #f|vineyards #g ; Korčula Cathedral #r|Korčula (town)=Korčula old town #o|Vela Spila #c
+hr Brač (island, Supetar)/Brac: pebble beaches #b|limestone hills #m|olive groves #g ; Zlatni Rat #n|Vidova gora #n|Blaca hermitage #r
+hr Krk (island, Krk): rocky coves #b|dry hills #g|pebble beaches #b ; Krk Bridge #l|Vrbnik #o|Krk Cathedral #r|Baška, Croatia=Baška #n
+hr Istria (peninsula, Pula)/Istra: Adriatic coast #b|green hills #g|vineyards #g ; Pula Arena #c|Euphrasian Basilica #r|Brijuni #n|Rovinj #o
+mt Gozo (island, Victoria): limestone cliffs #b|terraced fields #g|red sand beach #b ; Ġgantija #c|Cittadella (Gozo)=Cittadella #oc|Ramla Bay #n|Inland Sea, Gozo=Inland Sea #n
+tr Cappadocia (region, Nevşehir)/Kapadokya: rock pillars #m|dry valleys #dg|high plains #d ; Göreme Historical National Park #nc|Derinkuyu underground city #c|Uçhisar #oc|Ihlara #n
+ro Transylvania (region, Cluj-Napoca)/Transilvania: Carpathian mountains #m|forest #f|rolling hills #g ; Bran Castle #c|Corvin Castle #c|Sighișoara #o|Biserica Neagră=Black Church #r
+ro Danube Delta (wetlands, Tulcea): river channels #w|reed marshes #w|sandy coast #b ; Letea Forest #n|Danube Delta #n|Sulina #o
+tn Djerba (island, Houmt Souk): sandy beaches #b|palm groves #f|lagoon #b ; El Ghriba Synagogue #r|Borj El Kebir #c|Djerbahood #o
+ke Lamu (island, Lamu): sand dunes #db|mangroves #f|coral reefs #b ; Lamu #o|Lamu Fort #c|Manda Island #n|Takwa #c
+mg Nosy Be (island, Andoany): palm beaches #b|rainforest #f|volcanic lakes #w ; Lokobe National Park #n|Nosy Komba #n|Nosy Tanikely National Park #n
+ye Socotra (island, Hadibu)/Soqotra: dragon blood trees #f|white dunes #db|limestone mountains #m ; Dracaena cinnabari=Dragon blood trees #n|Hajhir Mountains #n|Hoq Cave #n
+id Bali (island, Denpasar): rice terraces #g|volcanoes #m|surf beaches #b|rainforest #f ; Tanah Lot #r|Uluwatu Temple #r|Mount Batur #n|Besakih Temple #r
+id Lombok (island, Mataram): high volcano #m|white beaches #b|rice fields #g ; Mount Rinjani #n|Gili Islands #n|Pura Lingsar #r
+id Komodo (island, Labuan Bajo)/Flores: dry savanna hills #dg|pink beaches #b|coral reefs #b ; Komodo National Park #n|Padar, Indonesia #n|Rinca #n|Kelimutu #n
+my Langkawi (island, Kuah): rainforest #f|limestone hills #m|white beaches #b|mangroves #f ; Langkawi Sky Bridge #l|Langkawi Cable Car #l
+my Sabah (region, Kota Kinabalu)/Borneo: rainforest #f|high granite peak #m|coral islands #b ; Mount Kinabalu #n|Sepilok Orangutan Rehabilitation Centre=Sepilok Orangutan Centre #n|Danum Valley Conservation Area #n|Sipadan #n
+th Koh Samui (island, Ko Samui)/Ko Samui: palm beaches #b|jungle hills #fg|waterfalls #w ; Mu Ko Ang Thong National Park #n|Wat Phra Yai #r|Wat Plai Laem #r
+th Koh Phangan (island, Ko Pha-ngan)/Ko Pha Ngan: palm beaches #b|jungle hills #fg ; Full Moon Party #l|Than Sadet–Ko Pha-ngan National Park=Than Sadet National Park #n|Mu Ko Ang Thong National Park #n
+vn Phú Quốc (island, Phú Quốc)/Phu Quoc: white beaches #b|jungle #f|low green mountains #m ; Phú Quốc National Park #n|Phú Quốc Prison #cu|Grand World Phú Quốc #l
+ph Palawan (island, Puerto Princesa): limestone cliffs #mb|lagoons #b|rainforest #f ; Puerto Princesa Subterranean River National Park #n|El Nido, Palawan=El Nido #n|Coron, Palawan=Coron #n|Tubbataha Reef #n
+ph Bohol (island, Tagbilaran): round green hills #g|white beaches #b|jungle river #wf ; Chocolate Hills #n|Baclayon Church #r|Panglao Island #n|Loboc River #n
+ph Siargao (island, Dapa): surf beaches #b|palm forest #f|mangroves #f ; Cloud 9 (Siargao)=Cloud 9 #n|Del Carmen, Surigao del Norte=Del Carmen mangroves #n|Bucas Grande #n
+jp Okinawa (island, Naha): coral reefs #b|white beaches #b|subtropical forest #f ; Shuri Castle #c|Okinawa Churaumi Aquarium #n|Nakagusuku Castle #c|Okinawa Prefectural Peace Memorial Museum=Peace Memorial Museum #u
+jp Hokkaido (island, Sapporo): volcanoes #m|lakes #w|forest #f|flower fields #g ; Shiretoko National Park #n|Daisetsuzan National Park #n|Lake Tōya #n|Goryōkaku #c
+kr Jeju (island, Jeju City)/Jeju Island: high volcano #m|black rocky coast #b|green pastures #g ; Hallasan #n|Seongsan Ilchulbong #n|Manjanggul #n|Seongeup Folk Village #o
+cn Hainan (island, Sanya): palm beaches #b|rainforest #f|green mountains #m ; Yalong Bay #n|Guanyin of Nanshan #r|Wuzhi Mountain #n|Yanoda #n
+in Goa (region, Panaji): palm beaches #b|rivers #w|jungle hills #fg ; Basilica of Bom Jesus #r|Fort Aguada #c|Dudhsagar Falls #n|Shanta Durga Temple #r
+in Andaman Islands (islands, Port Blair)/Andaman: coral reefs #b|white beaches #b|rainforest #f ; Cellular Jail #cu|Havelock Island=Swaraj Island #n|Radhanagar Beach #n|Ross Island, South Andaman district=Ross Island #cn
+in Kerala (region, Thiruvananthapuram): tropical backwaters #w|tea hills #g|palm beaches #b|rainforest #f ; Kerala backwaters #n|Munnar #n|Periyar National Park #n|Padmanabhaswamy Temple #r
+au Tasmania (island, Hobart): rugged mountains #m|temperate rainforest #f|white beaches #b|lakes #w ; Port Arthur, Tasmania=Port Arthur #c|Cradle Mountain #n|Museum of Old and New Art #u|Freycinet National Park #n
+au Kangaroo Island (island, Kingscote): sea cliffs #b|eucalyptus forest #f|sandy bays #b ; Flinders Chase National Park #n|Kelly Hill Conservation Park #n|Seal Bay Conservation Park #n|Cape Willoughby #l
+us Maui (island, Kahului): volcanoes #m|palm beaches #b|rainforest #f ; Haleakalā National Park #n|Iao Valley=ʻĪao Valley #n|Hāna Highway #n|Lahaina, Hawaii=Lahaina #o
+us Hawaii Big Island (island, Hilo)/Big Island: active volcanoes #m|black beaches #b|rainforest #f|lava fields #m ; Kīlauea #n|Mauna Kea #n|ʻAkaka Falls State Park #n|Puʻuhonua o Hōnaunau National Historical Park #c
+us Kauai (island, Lihue): green sea cliffs #b|deep canyon #m|rainforest #f ; Nā Pali Coast State Park #n|Waimea Canyon State Park #n|Hanalei Bay #n|Kīlauea Point National Wildlife Refuge #n
+us Florida Keys (islands, Key West): coral reefs #b|mangroves #f|turquoise shallows #b ; Seven Mile Bridge #l|Ernest Hemingway House #u|Dry Tortugas National Park #nc|John Pennekamp Coral Reef State Park #n
+us Martha's Vineyard (island, Edgartown): sandy beaches #b|clay cliffs #b|oak woods #f ; Gay Head Light #l|Edgartown Harbor Light #l|Martha's Vineyard Museum #u
+ca Vancouver Island (island, Victoria): rainforest #f|high mountains #m|wild beaches #b ; Butchart Gardens #n|Pacific Rim National Park Reserve #n|Royal British Columbia Museum #u|Strathcona Provincial Park #n
+ca Prince Edward Island (island, Charlottetown): red cliffs #b|sandy beaches #b|rolling farmland #g ; Green Gables (Prince Edward Island)=Green Gables #u|Prince Edward Island National Park #n|Confederation Bridge #l|Province House (Prince Edward Island)=Province House #l
+ca Newfoundland (island, St. John's): rocky coast #b|icebergs offshore|boreal forest #f|bogs #w ; Gros Morne National Park #n|L'Anse aux Meadows #c|Signal Hill, St. John's=Signal Hill #c|Cape Spear #n
+mx Cozumel (island, Cozumel): coral reefs #b|white beaches #b|jungle #f ; San Gervasio (Maya site)=San Gervasio #c|Arrecifes de Cozumel National Park=Cozumel Reefs National Park #n
+hn Roatán (island, Coxen Hole)/Roatan: coral reefs #b|white beaches #b|green hills #g ; Mesoamerican Barrier Reef System #n|West Bay, Roatán=West Bay #n|Coxen Hole #o
+ec Galápagos Islands (islands, Puerto Ayora)/Galapagos: volcanoes #m|lava coast #b|dry cactus scrub #d|white beaches #b ; Galápagos National Park #n|Charles Darwin Research Station=Charles Darwin Foundation #u|Bartolomé Island #n|Isabela Island (Galápagos)=Isabela Island #n
+cl Easter Island (island, Hanga Roa)/Rapa Nui: grassy volcanoes #mg|rocky coast #b|small beaches #b ; Rapa Nui National Park #cn|Ahu Tongariki #c|Rano Raraku #cn|Orongo #c
+ar Patagonia (region, El Calafate): glaciers #m|jagged peaks #m|windy steppe #d|lakes #w ; Perito Moreno Glacier #n|Fitz Roy #n|Cueva de las Manos #c|Valdés Peninsula=Valdes Peninsula #n

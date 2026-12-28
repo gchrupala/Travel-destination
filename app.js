@@ -42,8 +42,8 @@ for (const lang of navigator.languages || []) try {
 // A city's code is "@" and its name. Its facts, places and landscapes are stored under that code.
 const SIGNS = Array.from({ length: 92 }, (_, i) => String.fromCharCode(35 + i)).filter(s => !'\\`|$'.includes(s)).join('');
 const cities = CITIES.split('\n').map(line => {
-  const [name, land, lat, lon, signs = '', others = ''] = line.split('|'), country = land.replace('~', ''), code = `@${name}`, n = [...signs].map(s => SIGNS.indexOf(s));
-  FACTS[code] = { city: name, country, island: land !== country, at: [+lat, +lon], high: signs && n.slice(0, 12).map(t => t - 40), rain: n.slice(12) };
+  const [name, place, lat, lon, signs = '', others = ''] = line.split('|'), [country, kind] = place.split('~'), code = `@${name}`, n = [...signs].map(s => SIGNS.indexOf(s));
+  FACTS[code] = { city: name, country, kind, at: [+lat, +lon], high: signs && n.slice(0, 12).map(t => t - 40), rain: n.slice(12) };
   return { name, code, country, keys: [name, ...others.split(';').filter(Boolean)].map(norm) };
 });
 for (const { code, keys } of cities) for (const k of keys) if (!codes.has(k)) codes.set(k, code);
@@ -129,7 +129,7 @@ const FACT = [
       ] };
     }
     return { short: 'scenery', kinds: LANDSCAPES[code].map(([, kinds]) => kinds), panel: () => [
-      el('strong', { textContent: countryOf(code) === code || FACTS[code].island ? 'Main landscapes' : `Landscapes in and around ${nameOf(code)}` }),
+      el('strong', { textContent: countryOf(code) === code || FACTS[code].kind ? 'Main landscapes' : `Landscapes in and around ${nameOf(code)}` }),
       el('ul', { className: 'views' }, ...LANDSCAPES[code].map(([text, kinds]) => el('li', { textContent: text, className: state.advise && isLiked(3, kinds) ? 'liked' : '' }))),
     ] };
   },
@@ -156,7 +156,7 @@ function factFor(row, c) {
   return !FACT[c] ? null : code ? FACT[c](code) : { long: 'There is no information for this name.' };
 }
 
-const landLabel = code => FACTS[code].island ? `Island in ${nameOf(countryOf(code))}` : FACTS[code].city.includes(', ') ? '' : NAMES.get(countryOf(code));   // "Valencia, Venezuela" already says it
+const landLabel = code => FACTS[code].kind ? `${FACTS[code].kind} in ${nameOf(countryOf(code))}` : FACTS[code].city.includes(', ') ? '' : NAMES.get(countryOf(code));   // "Valencia, Venezuela" already says it
 
 /* ---------- suggested scores ---------- */
 // What people can say they like, per category. The letters are the kinds in places.js.
@@ -395,7 +395,7 @@ function paint() {
   $('show').disabled = !ready();
   $('show').textContent = state.rows.some(r => r.out) ? 'Show the next one' : 'Show the winner';
   $('status').textContent = note
-    || (!named().length ? 'Start by writing the name of a country or city.'
+    || (!named().length ? 'Start by writing the name of a country, city or island.'
       : !inPlay().length ? 'Everything is crossed off. Add another or put one back.'
       : left ? `${left} ${left === 1 ? 'box' : 'boxes'} left to fill in`
       : 'Everything is filled in.');

@@ -17,7 +17,7 @@ Choose where you travel from and in which month, and the app shows the distance,
 
 Beauty shows each country's main landscapes and special places suggests a few sights. Edit `tools/landscapes.txt` and `tools/places.txt`, then run `tools/make_places.py` to rebuild `places.js`; it checks every place on Wikidata (CC0).
 
-Cities over 100,000 people, and the popular ones in `tools/cities.txt`, are in `cities.js`, made by `tools/make_cities.py` from the same data. Only those in `cities.txt` have landscapes and special places.
+Cities over 100,000 people, and the popular ones in `tools/cities.txt`, are in `cities.js`, made by `tools/make_cities.py` from the same data. Only those in `cities.txt` have landscapes and special places. That file also has islands and regions, such as `nl Texel (island, Den Burg)`; the town in brackets is used for distance and weather.
 
 Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Fonts: Josefin Sans and Figtree (OFL). All are included, with their licences; the flag files have a fixed width and height added.
 

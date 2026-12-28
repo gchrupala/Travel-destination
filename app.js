@@ -39,7 +39,16 @@ for (const lang of navigator.languages || []) try {
     if (n && !codes.has(n)) codes.set(n, code);
   }
 } catch { /* language not supported */ }
-const flagOf = name => codes.get(norm(name));
+// A city's code is "@" and its name. Its facts, places and landscapes are stored under that code.
+const SIGNS = Array.from({ length: 92 }, (_, i) => String.fromCharCode(35 + i)).filter(s => !'\\`|$'.includes(s)).join('');
+const cities = CITIES.split('\n').map(line => {
+  const [name, country, lat, lon, signs = '', others = ''] = line.split('|'), code = `@${name}`, n = [...signs].map(s => SIGNS.indexOf(s));
+  FACTS[code] = { city: name, country, at: [+lat, +lon], high: signs && n.slice(0, 12).map(t => t - 40), rain: n.slice(12) };
+  return { name, code, country, keys: [name, ...others.split(';').filter(Boolean)].map(norm) };
+});
+for (const { code, keys } of cities) for (const k of keys) if (!codes.has(k)) codes.set(k, code);
+const codeOf = name => codes.get(norm(name));
+const countryOf = code => FACTS[code]?.country ?? code;
 
 /* ---------- state ---------- */
 const newRow = () => ({ name: '', scores: CATEGORIES.map(() => null), out: false });
@@ -65,7 +74,7 @@ const ready = () => inPlay().length > 0 && inPlay().every(isFull);
 /* ---------- facts about distance, cost and weather ---------- */
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const NAMES = new Map(COUNTRIES);
-const nameOf = code => (/^(Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Azores|United |US |British |DR |.*(Islands|Republic|Territory|Region)$)/.test(NAMES.get(code)) ? 'the ' : '') + NAMES.get(code);
+const nameOf = code => (/^(Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Azores|United |US |British |DR |.*(Islands|Republic|Territory|Region)$)/.test(NAMES.get(code)) ? 'the ' : '') + (NAMES.get(code) ?? FACTS[code].city);
 
 function kilometres([lat1, lon1], [lat2, lon2]) {
   const r = Math.PI / 180;
@@ -79,18 +88,23 @@ const FACT = [
   function distance(code) {
     if (!state.home) return { need: 'home' };
     if (code === state.home) return { long: 'This is where you’re travelling from.' };
-    const from = FACTS[state.home], to = FACTS[code], km = kilometres(from.at, to.at), short = `${km.toLocaleString('en')} km`;
+    const from = FACTS[state.home], to = FACTS[code], km = kilometres(from.at, to.at);
+    if (!km) return { long: `This is where you’re travelling from.` };
+    const short = `${km.toLocaleString('en')} km`;
     return { value: km, short, long: `${short} from ${from.city} to ${to.city}, in a straight line.` };
   },
   function cost(code) {
     if (!state.home) return { need: 'home' };
     if (code === state.home) return { long: 'This is where you’re travelling from.' };
-    const here = FACTS[state.home].price, there = FACTS[code].price;
-    if (!there || !here) return { long: `The World Bank has no recent prices for ${nameOf(there ? state.home : code)}.` };
+    const country = countryOf(code), isCity = country !== code;
+    if (country === state.home) return { value: 0, short: 'same', long: `${nameOf(code)} is in the country you’re travelling from, and there are no separate prices for cities.` };
+    const here = FACTS[state.home].price, there = FACTS[country].price;
+    if (!there || !here) return { long: `The World Bank has no recent prices for ${nameOf(there ? state.home : country)}.` };
     const year = ['2025', '2024', '2021'].find(y => y in here && y in there);
     if (!year) return { long: 'There are no prices from the same year to compare.' };
     const percent = Math.round((there[year] / here[year] - 1) * 100), home = nameOf(state.home);
-    const whole = FACTS[code].priceOf ? ` This is the figure for all of ${nameOf(FACTS[code].priceOf)}.` : '';
+    const area = FACTS[country].priceOf ?? (isCity && country);
+    const whole = area ? ` This is the figure for all of ${nameOf(area)}.${isCity ? ' Big cities are often more expensive.' : ''}` : '';
     return {
       value: percent, short: percent === 0 ? 'same' : `${percent > 0 ? '+' : '−'}${Math.abs(percent)}%`,
       extra: year === '2025' ? '' : `in ${year}`,
@@ -106,13 +120,28 @@ const FACT = [
     return { value: high[m], rain: rain[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
   },
   function beauty(code) {
+    if (!LANDSCAPES[code]) {
+      const country = countryOf(code);
+      return { short: '', panel: () => [
+        el('strong', { textContent: `Main landscapes of ${nameOf(country)}` }),
+        el('ul', { className: 'views' }, ...LANDSCAPES[country].map(([text]) => el('li', { textContent: text }))),
+        el('div', { className: 'advice', textContent: `We have no separate list for ${nameOf(code)}.` }),
+      ] };
+    }
     return { short: 'scenery', kinds: LANDSCAPES[code].map(([, kinds]) => kinds), panel: () => [
-      el('strong', { textContent: 'Main landscapes' }),
+      el('strong', { textContent: countryOf(code) === code ? 'Main landscapes' : 'Landscapes in and around the city' }),
       el('ul', { className: 'views' }, ...LANDSCAPES[code].map(([text, kinds]) => el('li', { textContent: text, className: state.advise && isLiked(3, kinds) ? 'liked' : '' }))),
     ] };
   },
   function special(code) {
     const places = PLACES[code];
+    if (!places) {
+      const search = `${FACTS[code].city.split(',')[0]} ${NAMES.get(countryOf(code))}`;
+      return { short: '', panel: () => [
+        el('strong', { textContent: `We have no ideas for ${nameOf(code)} yet.` }),
+        el('a', { href: `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(search)}`, target: '_blank', rel: 'noopener', textContent: 'Look it up on Wikipedia' }),
+      ] };
+    }
     return { short: `${places.length} ${places.length === 1 ? 'idea' : 'ideas'}`, kinds: places.map(p => p[4]), panel: () => [
       el('strong', { textContent: 'Some places to see' }),
       el('ul', { className: 'places' }, ...places.map(([name, page, about, heritage, kinds]) => el('li', { className: state.advise && isLiked(4, kinds) ? 'liked' : '' },
@@ -123,9 +152,11 @@ const FACT = [
   },
 ];
 function factFor(row, c) {
-  const code = flagOf(row.name);
+  const code = codeOf(row.name);
   return !FACT[c] ? null : code ? FACT[c](code) : { long: 'There is no information for this name.' };
 }
+
+const landLabel = code => FACTS[code].city.includes(', ') ? '' : NAMES.get(countryOf(code));   // "Valencia, Venezuela" already says it
 
 /* ---------- suggested scores ---------- */
 // What people can say they like, per category. The letters are the kinds in places.js.
@@ -218,6 +249,7 @@ function factPanel(row, c) {
     select.onchange = () => { pick(); drawAsk(); };
     return el('div', { className: 'facts' }, el('label', { htmlFor: 'ask-setting', textContent: fact.need === 'home' ? 'Where are you travelling from?' : 'When are you travelling?' }), select);
   }
+  if (fact.panel && !fact.kinds) return el('div', { className: 'facts' }, ...fact.panel());
   if (fact.panel) {
     const taste = adviceFor(row, c), panel = el('div', { className: 'facts' }, ...fact.panel());
     if (taste) panel.append(adviceLine(taste));
@@ -242,7 +274,7 @@ function factPanel(row, c) {
 }
 
 /* ---------- the table ---------- */
-const COLUMNS = ['Country', ...CATEGORIES, 'Total'];
+const COLUMNS = ['Destination', ...CATEGORIES, 'Total'];
 $('head').append(...COLUMNS.map((name, i) => {
   const b = button(name, () => sortBy(i));
   if (CATEGORIES[i - 1]) b.insertAdjacentHTML('afterbegin', icon(i - 1));
@@ -281,14 +313,15 @@ function sortBy(column, reversed = sorted?.column === column && !sorted.reversed
 function build() {
   views.clear();
   $('rows').replaceChildren(...state.rows.map(row => {
-    const input = el('input', { placeholder: 'Country name', size: 1, autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country name', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
+    const input = el('input', { placeholder: 'Country or city', size: 1, autocomplete: 'off', spellcheck: false, role: 'combobox', 'aria-label': 'Country or city', 'aria-controls': 'suggest', 'aria-expanded': 'false' });
     input.value = row.name;
     input.oninput = () => { row.name = input.value; note = ''; sorted = null; save(); paint(); suggest(row, input); };
     input.onkeydown = e => nameKeys(e, row, input);
     input.onblur = closeSuggest;
     const side = button('×', () => row.out ? putBack(row) : removeRow(row));
     const flag = el('div', { className: 'flagbox' });
-    const label = el('div', { className: 'name' }, input);
+    const where = el('span', { className: 'where' });
+    const label = el('div', { className: 'name' }, input, where);
     const country = el('div', { className: 'country', role: 'rowheader' }, flag, label, side);
     country.onclick = e => { if (e.target !== side) input.focus(); };
     const scores = CATEGORIES.map((cat, c) => {
@@ -299,7 +332,7 @@ function build() {
     });
     const tot = el('div', { className: 'total', role: 'cell', 'data-l': 'Total' }, el('span', { className: 'n' }));
     const root = el('div', { className: 'row', role: 'row' }, country, ...scores, tot, el('div', { className: 'shine', role: 'presentation' }));
-    views.set(row, { root, input, side, country, flag, label, scores, tot });
+    views.set(row, { root, input, side, country, flag, label, where, scores, tot });
     return root;
   }));
   paint();
@@ -307,7 +340,7 @@ function build() {
 
 function paint() {
   for (const [row, v] of views) {
-    const name = row.name.trim(), code = flagOf(name);
+    const name = row.name.trim(), code = codeOf(name), land = code && countryOf(code);
     v.root.className = 'row';
     v.root.classList.toggle('named', !!name);
     v.root.classList.toggle('flag', !!code);
@@ -317,7 +350,8 @@ function paint() {
     v.root.classList.toggle('lose', locked && !best);
     v.label.classList.toggle('long', row.name.length > 12);
     v.label.classList.toggle('longest', row.name.length > 17);
-    v.flag.style.backgroundImage = code ? `url(flags/${code}.svg)` : '';
+    v.flag.style.backgroundImage = code ? `url(flags/${land}.svg)` : '';
+    v.where.textContent = code && land !== code ? landLabel(code) : '';
     v.input.disabled = locked || row.out;
     v.side.textContent = row.out ? 'Put back' : '×';
     v.side.setAttribute('aria-label', `${row.out ? 'Put back' : 'Remove'} ${name || 'empty row'}`);
@@ -331,7 +365,7 @@ function paint() {
       b.style.setProperty('--s', row.scores[c] ?? 0);
       b.classList.toggle('high', row.scores[c] >= 4);
       b.disabled = locked || row.out;
-      b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}${advice ? `, suggested ${advice[0]}` : ''}`);
+      b.setAttribute('aria-label', `${name || 'Empty row'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}${advice ? `, suggested ${advice[0]}` : ''}`);
     });
     v.tot.firstChild.textContent = name && isFull(row) ? total(row) : '';
   }
@@ -361,8 +395,8 @@ function paint() {
   $('show').disabled = !ready();
   $('show').textContent = state.rows.some(r => r.out) ? 'Show the next one' : 'Show the winner';
   $('status').textContent = note
-    || (!named().length ? 'Start by writing a country name.'
-      : !inPlay().length ? 'Every country is crossed off. Add another or put one back.'
+    || (!named().length ? 'Start by writing the name of a country or city.'
+      : !inPlay().length ? 'Everything is crossed off. Add another or put one back.'
       : left ? `${left} ${left === 1 ? 'box' : 'boxes'} left to fill in`
       : 'Everything is filled in.');
 }
@@ -381,20 +415,24 @@ function removeRow(row) {
 }
 function putBack(row) { row.out = false; note = ''; save(); paint(); }
 
-/* ---------- country name suggestions ---------- */
+/* ---------- name suggestions ---------- */
 let options = [], picked = -1, suggestFor = null;
 function suggest(row, input) {
   const q = norm(input.value);
   const hits = q ? COUNTRIES.filter(([, n]) => ` ${norm(n)}`.includes(` ${q}`)) : [];
   // names that start with what was typed come first
   hits.sort((a, b) => norm(b[1]).startsWith(q) - norm(a[1]).startsWith(q));
-  options = hits.slice(0, 6);
+  // then cities, the popular and big ones first; other names, such as Den Haag, need three letters
+  const found = q.length < 2 ? [] : cities.filter(t => t.keys.some((k, i) => (i === 0 || q.length > 2) && k.startsWith(q)))
+    .sort((a, b) => b.keys[0].startsWith(q) - a.keys[0].startsWith(q));
+  const room = Math.max(3, 7 - hits.length);
+  options = [...hits.slice(0, found.length ? 4 : 6), ...found.slice(0, room).map(t => [t.country, t.name, landLabel(t.code)])];
   picked = -1;
   if (!options.length || (options.length === 1 && norm(options[0][1]) === q)) return closeSuggest();
   suggestFor = { row, input };
-  $('suggest').replaceChildren(...options.map(([code, name], i) =>
+  $('suggest').replaceChildren(...options.map(([code, name, land], i) =>
     el('li', { id: `option-${i}`, role: 'option', onmousedown: e => { e.preventDefault(); choose(i); } },
-      el('img', { src: `flags/${code}.svg`, alt: '' }), name)));
+      el('img', { src: `flags/${code}.svg`, alt: '' }), el('span', {}, name, land ? el('small', { textContent: land }) : ''))));
   const box = input.closest('.country').getBoundingClientRect();
   Object.assign($('suggest').style, { left: `${box.left + scrollX}px`, top: `${box.bottom + scrollY}px`, width: `${box.width}px` });
   $('suggest').hidden = false;
@@ -522,7 +560,7 @@ function reveal() {
 function showResult() {
   paint();
   const no = 'No, I don’t like this one';
-  $('result-intro').textContent = winner ? 'And your country is…' : 'It’s a tie! Which one will it be?';
+  $('result-intro').textContent = winner ? `And your ${{ '@': 'city', undefined: 'destination' }[codeOf(winner.name)?.replace(/^@.*/, '@')] ?? 'country'} is…` : 'It’s a tie! Which one will it be?';
   $('result-name').textContent = winner ? `${winner.name.trim().toUpperCase()}!!!` : '';
   $('result-name').hidden = !winner;
   $('result-buttons').replaceChildren(...(winner

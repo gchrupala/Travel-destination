@@ -51,27 +51,36 @@ def label(title):
     return re.sub(r' \([^)]*\)$', '', title).split(', ')[0]
 
 
+def title(item):
+    return re.split('=| #', item.lstrip('*'))[0]
+
+
+def place_row(item, found):
+    t, p = title(item), found.get(title(item))
+    if not p:
+        return None
+    text, _, kinds = item.partition(' #')
+    heritage = p['heritage'] or item[0] == '*' or re.search('(?<!tentative )world heritage', p['about'], re.I)
+    return [text.partition('=')[2] or label(t), t, short(p['about']), int(bool(heritage)), kinds]
+
+
 if __name__ == '__main__':
     places, landscapes = read('places.txt'), read('landscapes.txt')
-    found = look_up(sorted({re.split('=| #', t.lstrip('*'))[0] for ts in places.values() for t in ts}))
+    found = look_up(sorted({title(t) for ts in places.values() for t in ts}))
     out = []
     for code, titles in places.items():
         rows = []
         for item in titles:
-            item, _, kinds = item.partition(' #')
-            star, item = item.startswith('*'), item.lstrip('*')
-            t, _, shown = item.partition('=')
-            p = found.get(t)
-            if not p:
-                print('NOT FOUND', code, t)
+            row = place_row(item, found)
+            if not row:
+                print('NOT FOUND', code, item)
                 continue
+            p = found[row[1]]
             if ('es' if code == 'ic' else code.split('-')[0]) not in p['in']:
-                print('COUNTRY?', code, '|', t, '|', p['in'], '|', p['about'])
+                print('COUNTRY?', code, '|', row[1], '|', p['in'], '|', p['about'])
             if not p['about'] or 'disambiguation' in p['about']:
-                print('DESCRIPTION?', code, '|', t, '|', p['about'])
-            about = short(p['about'])
-            heritage = p['heritage'] or star or re.search('(?<!tentative )world heritage', p['about'], re.I)
-            rows.append([shown or label(t), t, about, int(bool(heritage)), kinds])
+                print('DESCRIPTION?', code, '|', row[1], '|', p['about'])
+            rows.append(row)
         out.append(f'  {json.dumps(code)}: {json.dumps(rows, ensure_ascii=False)}')
     views = [f'  {json.dumps(c)}: {json.dumps([x.split(' #') for x in v], ensure_ascii=False)}' for c, v in landscapes.items()]
     with open(f'{HERE}/../places.js', 'w', encoding='utf8') as f:

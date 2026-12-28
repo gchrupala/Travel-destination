@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Travel destination chooser",
   "short_name": "Where to go?",
-  "description": "List countries, score them together from 1 to 5, and see which one wins.",
+  "description": "List countries or cities, score them together from 1 to 5, and see which one wins.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

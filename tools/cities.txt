@@ -1,0 +1,222 @@
+nl Amsterdam: canals #w|flat polders #g|North Sea dunes #b ; Rijksmuseum #u|Van Gogh Museum #u|Anne Frank House #u|*Canals of Amsterdam #o
+nl Rotterdam: river harbour #w|flat polders #g|North Sea beaches #b ; Erasmusbrug #l|Euromast #l|*Kinderdijk #l|Market Hall (Rotterdam)=Markthal #l
+nl The Hague: North Sea beaches #b|dunes #b|flat polders #g ; Mauritshuis #u|Binnenhof #c|Scheveningen #n|Peace Palace #l
+nl Utrecht: canals #w|wooded ridge #f|green meadows #g ; Dom Tower of Utrecht #rl|Rietveld Schröder House #l|De Haar Castle #c|Centraal Museum #u
+nl Maastricht: river valley #wg|limestone hills #g|green farmland #g ; Basilica of Saint Servatius #r|Bonnefantenmuseum #u|Vrijthof #o|Mount Saint Peter #n
+be Brussels: beech forest #f|city parks #g ; *Grand-Place #o|Atomium #l|Manneken Pis #l|Magritte Museum #u
+be Bruges: canals #w|flat polders #g|North Sea coast #b ; Belfry of Bruges #l|Church of Our Lady, Bruges #r|Groeningemuseum #u|Markt, Bruges=Markt #o
+be Ghent: rivers and canals #w|flat farmland #g ; Gravensteen #c|Saint Bavo's Cathedral, Ghent=Saint Bavo's Cathedral #r|Graslei #o|Belfry of Ghent #l
+be Antwerp: wide river #w|flat polders #g ; Cathedral of Our Lady (Antwerp) #r|*Plantin–Moretus Museum #u|Antwerpen-Centraal railway station=Central Station #l|Rubenshuis #u
+fr Paris: river Seine #w|city parks #g|forests of Fontainebleau #f ; Eiffel Tower #l|Louvre #u|Notre-Dame de Paris #r|Sacré-Cœur, Paris #r
+fr Nice: Mediterranean coast #b|Alpine foothills #m|pebble beaches #b ; Promenade des Anglais #n|Nice Cathedral #r|Musée Matisse (Nice)=Matisse Museum #u|Castle of Nice=Castle Hill #n
+fr Lyon: two rivers #w|green hills #g|vineyards #g ; Basilica of Notre-Dame de Fourvière #r|Vieux Lyon #o|Musée des Confluences #u|Parc de la Tête d'or #n
+fr Marseille: rocky inlets #b|Mediterranean coast #b|limestone hills #m ; Calanques National Park #n|Notre-Dame de la Garde #r|Château d'If #c|Museum of European and Mediterranean Civilisations #u
+fr Bordeaux: vineyards #g|wide river #w|Atlantic dunes #b ; Place de la Bourse, Bordeaux=Place de la Bourse #o|Cité du Vin #u|Dune of Pilat #n|Bordeaux Cathedral #r
+fr Strasbourg: canals #w|vineyards #g|Vosges mountains #m ; Strasbourg Cathedral #r|Petite France, Strasbourg=Petite France #o|Palais Rohan, Strasbourg #cu|Strasbourg Museum of Modern and Contemporary Art #u
+fr Toulouse: river Garonne #w|rolling farmland #g ; Basilica of Saint-Sernin, Toulouse #r|Cité de l'espace #u|Canal du Midi #n|Capitole de Toulouse #l
+fr Avignon: river Rhône #w|vineyards #g|limestone hills #m ; Palais des Papes #c|Pont Saint-Bénézet #c|Pont du Gard #c|Avignon Cathedral #r
+gb-eng London: river Thames #w|city parks #g ; Tower of London #c|British Museum #u|Westminster Abbey #r|Tower Bridge #l
+gb-eng Oxford: rivers and meadows #wg|green hills #g ; Bodleian Library #l|Ashmolean Museum #u|Christ Church, Oxford=Christ Church #r|Radcliffe Camera #l
+gb-eng Bath: green hills #g|river valley #wg ; Roman Baths (Bath) #cu|Bath Abbey #r|Royal Crescent #o|Pulteney Bridge #l
+gb-eng Liverpool: river estuary #w|sandy coast #b ; Royal Albert Dock, Liverpool=Royal Albert Dock #l|Liverpool Cathedral #r|The Beatles Story #u|Walker Art Gallery #u
+gb-eng Manchester: Peak District hills #mg|canals #w ; John Rylands Research Institute and Library=John Rylands Library #l|Science and Industry Museum #u|Manchester Cathedral #r|National Football Museum #u
+gb-eng York: river plains #wg|heather moorland #g ; York Minster #r|The Shambles #o|National Railway Museum #u|York city walls #c
+gb-eng Brighton: pebble beaches #b|chalk hills #g|chalk cliffs #b ; Royal Pavilion #c|Brighton Palace Pier #l|Seven Sisters, East Sussex=Seven Sisters #n|The Lanes #o
+gb-sct Edinburgh: rocky hills #m|green hills #g|sea inlet #b ; Edinburgh Castle #c|Arthur's Seat #n|Royal Mile #o|National Museum of Scotland #u
+gb-sct Glasgow: river Clyde #w|green hills #g|lochs #w ; Kelvingrove Art Gallery and Museum #u|Glasgow Cathedral #r|Glasgow Necropolis #c|Loch Lomond #n
+gb-wls Cardiff: coastal bay #b|green valleys #g ; Cardiff Castle #c|National Museum Cardiff #u|Cardiff Bay #n|Caerphilly Castle #c
+gb-nir Belfast: sea inlet #b|green hills #g ; Titanic Belfast #u|Belfast Castle #c|Ulster Museum #u|Cavehill #n
+ie Dublin: sandy bay #b|green mountains #m|river Liffey #w ; Trinity College Dublin #l|Guinness Storehouse #u|Dublin Castle #c|Phoenix Park #n
+ie Galway: Atlantic coast #b|limestone hills #m|lakes #w ; Cliffs of Moher #n|Spanish Arch #c|Cathedral of Our Lady Assumed into Heaven and St Nicholas, Galway=Galway Cathedral #r|Connemara #n
+de Berlin: rivers and lakes #w|city parks #g|pine forest #f ; Brandenburg Gate #l|*Museum Island #u|East Side Gallery #l|Reichstag building #l
+de Munich: Alps nearby #m|lakes #w|river Isar #w ; Marienplatz #o|Nymphenburg Palace #c|Deutsches Museum #u|Englischer Garten #n
+de Hamburg: river harbour #w|city lakes #w ; Miniatur Wunderland #u|Elbphilharmonie #l|*Speicherstadt #l|St. Michael's Church, Hamburg #r
+de Cologne: river Rhine #w|flat farmland #g ; Cologne Cathedral #r|Museum Ludwig #u|Romano-Germanic Museum #u|Hohenzollern Bridge #l
+de Dresden: river valley #wg|sandstone mountains nearby #m ; Frauenkirche, Dresden=Frauenkirche #r|Zwinger (Dresden) #cu|Semperoper #l|Saxon Switzerland #n
+de Heidelberg: river valley #wg|wooded hills #fg ; Heidelberg Castle #c|Old Bridge (Heidelberg) #l|Heidelberg University #l|Church of the Holy Spirit, Heidelberg #r
+de Nuremberg: pine forest #f|green valleys #g ; Nuremberg Castle #c|Germanisches Nationalmuseum #u|Albrecht Dürer's House #u|St. Sebaldus Church, Nuremberg=St. Sebaldus Church #r
+de Leipzig: lakes #w|riverside forest #f ; St. Thomas Church, Leipzig=St. Thomas Church #r|Monument to the Battle of the Nations #l|Leipzig Zoological Garden #n|Museum der bildenden Künste #u
+de Frankfurt: river Main #w|forested hills #fg ; Römer #o|Städel #u|Frankfurt Cathedral #r|Palmengarten #n
+at Vienna: river Danube #w|vineyards #g|Vienna Woods #f ; Schönbrunn Palace #c|St. Stephen's Cathedral, Vienna=St. Stephen's Cathedral #r|Kunsthistorisches Museum #u|Hofburg #c
+at Salzburg: Alpine peaks #m|lakes #w|river Salzach #w ; Hohensalzburg Fortress #c|Mirabell Palace #c|Mozart's birthplace #u|Salzburg Cathedral #r
+at Innsbruck: Alpine peaks #m|river valley #wg|mountain meadows #mg ; Goldenes Dachl #o|Ambras Castle #c|Bergisel Ski Jump #l|Nordkette #n
+at Graz: river Mur #w|wooded hills #fg|vineyards #g ; Schlossberg (Graz) #cn|Kunsthaus Graz #u|Eggenberg Palace, Graz=Eggenberg Palace #c|Graz Cathedral #r
+ch Zurich: lake #w|Alps nearby #m|wooded hills #fg ; Grossmünster #r|Kunsthaus Zürich #u|Uetliberg #n|Swiss National Museum #u
+ch Geneva: Lake Geneva #w|Alpine peaks #m|vineyards #g ; Jet d'Eau #l|St. Pierre Cathedral #r|Palace of Nations #l|Musée d'Art et d'Histoire (Geneva)=Museum of Art and History #u
+ch Lucerne: Lake Lucerne #w|Alpine peaks #m ; Kapellbrücke #ol|Pilatus (mountain)=Pilatus #n|Lion Monument #l|Swiss Museum of Transport #u
+ch Bern: river Aare #w|Alps in view #m|green hills #g ; Zytglogge #o|Bern Minster #r|Zentrum Paul Klee #u|Federal Palace of Switzerland #l
+ch Basel: river Rhine #w|wooded hills #fg ; Kunstmuseum Basel #u|Basel Minster #r|Zoo Basel #n|Museum Tinguely #u
+it Rome: seven hills #g|river Tiber #w|volcanic lakes #w ; Colosseum #c|Vatican Museums #u|Pantheon, Rome=Pantheon #rc|Trevi Fountain #l
+it Venice: lagoon #b|canals #w|sandy islands #b ; St Mark's Basilica #r|Doge's Palace #c|Rialto Bridge #l|Murano #no
+it Florence: river Arno #w|rolling Tuscan hills #g|vineyards #g ; Uffizi #u|Florence Cathedral #r|Ponte Vecchio #l|Palazzo Vecchio #c
+it Milan: farmland plains #g|lakes nearby #w ; Milan Cathedral #r|Santa Maria delle Grazie, Milan=Santa Maria delle Grazie #r|Sforza Castle #c|Galleria Vittorio Emanuele II #l
+it Naples: volcano #m|Mediterranean bay #b|islands #b ; Pompeii #c|Mount Vesuvius #n|National Archaeological Museum, Naples=National Archaeological Museum #u|Castel dell'Ovo #c
+it Turin: Alps in view #m|river Po #w|green hills #g ; Mole Antonelliana #lu|Museo Egizio #u|Royal Palace of Turin #c|Basilica of Superga #r
+it Bologna: green hills #g|farmland plains #g ; Two Towers, Bologna=Two Towers #c|San Petronio, Bologna=San Petronio #r|Piazza Maggiore #o|Archiginnasio of Bologna #l
+it Verona: river Adige #w|vineyards #g|Lake Garda nearby #w ; Verona Arena #c|Castelvecchio (Verona) #cu|Piazza delle Erbe, Verona=Piazza delle Erbe #o|Verona Cathedral #r
+it Pisa: river Arno #w|flat coast #b|green hills #g ; Leaning Tower of Pisa #rl|Pisa Cathedral #r|Piazza dei Cavalieri, Pisa=Piazza dei Cavalieri #o|Camposanto Monumentale=Camposanto #r
+it Palermo: Mediterranean bay #b|limestone mountains #m|sandy beaches #b ; Palermo Cathedral #r|Cappella Palatina #r|Teatro Massimo #l|Mondello #n
+it Genoa: rocky coast #b|steep green hills #g ; Aquarium of Genoa #n|Genoa Cathedral #r|Lighthouse of Genoa #l|Portofino #no
+it Siena: rolling Tuscan hills #g|vineyards #g ; Piazza del Campo #o|Siena Cathedral #r|Torre del Mangia #l|Palazzo Pubblico #c
+es Barcelona: Mediterranean beaches #b|green hills #g|rocky mountains nearby #m ; Sagrada Família #rl|Park Güell #l|Casa Batlló #l|Museu Picasso #u
+es Madrid: high plains #d|mountains nearby #m|city parks #g ; Museo del Prado #u|Royal Palace of Madrid #c|Plaza Mayor, Madrid=Plaza Mayor #o
+es Seville: wide river #w|olive groves #g|wetlands nearby #w ; Seville Cathedral #r|Alcázar of Seville #c|Plaza de España, Seville=Plaza de España #l|Triana, Seville=Triana #o
+es Granada: snow-capped mountains #m|dry hills #g ; Alhambra #c|Albaicín #o|Granada Cathedral #r|Sierra Nevada (Spain)=Sierra Nevada #n
+es Valencia: sandy beaches #b|orange groves #g|lagoon #w ; City of Arts and Sciences #lu|Lonja de la Seda #c|Valencia Cathedral #r|Albufera Natural Park #n
+es Bilbao: green mountains #m|Atlantic cliffs #b|river estuary #w ; Guggenheim Museum Bilbao #ul|Vizcaya Bridge #l|Bilbao Cathedral #r|Gaztelugatxe #nr
+es San Sebastián: sandy bay #b|green hills #g|Atlantic cliffs #b ; Beach of La Concha #n|Santa Clara Island (San Sebastián)=Santa Clara Island #n|San Telmo Museoa #u|The Comb of the Wind #l
+es Málaga: Mediterranean beaches #b|dry mountains #m ; Alcazaba of Málaga #c|Museo Picasso Málaga #u|Málaga Cathedral #r|Caminito del Rey #n
+es Córdoba: wide river #w|olive groves #g|wooded hills #fg ; Mosque–Cathedral of Córdoba #rc|Roman bridge of Córdoba #c|Alcázar de los Reyes Cristianos #c|Madinat al-Zahra #c
+es Palma: Mediterranean beaches #b|limestone mountains #m|rocky coves #b ; Palma Cathedral #r|Bellver Castle #c|Royal Palace of La Almudaina #c|Serra de Tramuntana #n
+es Toledo: river gorge #wm|dry plains #d ; Alcázar of Toledo #cu|Toledo Cathedral #r|El Greco Museum, Toledo=El Greco Museum #u|Synagogue of El Tránsito #r
+es Santiago de Compostela: green hills #g|oak forest #f ; Santiago de Compostela Cathedral #r|Camino de Santiago #n|Monte do Gozo #n|City of Culture of Galicia #u
+pt Lisbon: wide river mouth #w|Atlantic beaches #b|green hills #g ; Belém Tower #c|Jerónimos Monastery #r|São Jorge Castle #c|Alfama #o
+pt Porto: river Douro #w|Atlantic beaches #b|vineyards nearby #g ; Dom Luís I Bridge #l|Clérigos Church #r|Livraria Lello #l|Porto Cathedral #r
+pt Coimbra: river valley #wg|wooded hills #fg ; University of Coimbra #l|Old Cathedral of Coimbra #r|Conímbriga #c|Portugal dos Pequenitos #l
+gr Athens: rocky hills #m|coast nearby #b|dry mountains #m ; Acropolis of Athens #c|Acropolis Museum #u|Ancient Agora of Athens #c|Plaka #o
+gr Thessaloniki: Aegean coast #b|wooded hills #fg ; White Tower of Thessaloniki #c|Arch of Galerius and Rotunda=Rotunda and Arch of Galerius #rc|Archaeological Museum of Thessaloniki #u|Hagia Sophia, Thessaloniki=Hagia Sophia #r
+hr Dubrovnik: Adriatic coast #b|rocky mountains #m|islands #b ; Walls of Dubrovnik #oc|Lokrum #n|Rector's Palace, Dubrovnik=Rector's Palace #cu|Dubrovnik Cathedral #r
+hr Split: Adriatic coast #b|limestone mountains #m|islands #b ; Diocletian's Palace #c|Marjan, Split=Marjan #n|Cathedral of Saint Domnius #r|Ivan Meštrović Gallery #u
+hr Zagreb: wooded mountain #mf|river plain #wg ; Zagreb Cathedral #r|St. Mark's Church, Zagreb=St. Mark's Church #r|Museum of Broken Relationships #u|Medvednica #n
+si Ljubljana: green hills #g|Alps nearby #m|river Ljubljanica #w ; Ljubljana Castle #c|Triple Bridge #l|Dragon Bridge (Ljubljana)=Dragon Bridge #l|Tivoli City Park #n
+hu Budapest: river Danube #w|green hills #g|hot springs #w ; Hungarian Parliament Building #l|Buda Castle #c|Széchenyi thermal bath #l|Fisherman's Bastion #cl
+cz Prague: river Vltava #w|green hills #g ; Prague Castle #c|Charles Bridge #ol|Prague astronomical clock #l|Old Town Square #o
+cz Brno: vineyards #g|wooded hills #fg|limestone caves nearby #m ; Villa Tugendhat #l|Špilberk Castle #c|Cathedral of St. Peter and Paul, Brno=Cathedral of St. Peter and Paul #r|Moravian Karst #n
+sk Bratislava: river Danube #w|vineyards #g|wooded hills #fg ; Bratislava Castle #c|Devín Castle #c|St Martin's Cathedral, Bratislava=St Martin's Cathedral #r|Most SNP #l
+pl Kraków: river Vistula #w|limestone hills #g|mountains nearby #m ; Wawel Castle #c|Wieliczka Salt Mine #l|Main Square, Kraków=Main Square #o
+pl Warsaw: river Vistula #w|flat farmland #g|pine forest #f ; Royal Castle, Warsaw=Royal Castle #c|Łazienki Park #n|Warsaw Rising Museum #u|Palace of Culture and Science #l
+pl Gdańsk: Baltic beaches #b|wooded hills #fg ; St. Mary's Church, Gdańsk=St. Mary's Church #r|European Solidarity Centre #u|Museum of the Second World War #u|Malbork Castle #c
+pl Wrocław: rivers and islands #w|flat farmland #g ; Centennial Hall (Wrocław)=Centennial Hall #l|Wrocław Cathedral #r|Racławice Panorama #u|Market Square, Wrocław=Market Square #o
+lt Vilnius: wooded hills #fg|rivers #w|lakes nearby #w ; Vilnius Old Town #o|Trakai Island Castle #c|Vilnius Cathedral #r
+lt Kaunas: two rivers #w|wooded valleys #fg ; Kaunas Castle #c|Pažaislis Monastery #r|Žmuidzinavičius Museum=Devils' Museum #u|Ninth Fort #cu
+lt Klaipėda: Baltic beaches #b|lagoon #w|dunes and pine forest #bf ; Curonian Spit #n|Nida, Lithuania=Nida #no|Palanga Amber Museum #u|Klaipėda Castle #c
+lv Riga: river Daugava #w|Baltic beaches #b|pine forest #f ; House of the Blackheads (Riga) #ol|St. Peter's Church, Riga=St. Peter's Church #r|Freedom Monument #l|Art Nouveau architecture in Riga #o
+ee Tallinn: Baltic coast #b|pine forest #f|bogs nearby #w ; Tallinn Old Town #o|Alexander Nevsky Cathedral, Tallinn=Alexander Nevsky Cathedral #r|Kadriorg Palace #cu|Seaplane Harbour #u
+fi Helsinki: rocky islands #b|Baltic coast #b|forest #f ; Suomenlinna #c|Helsinki Cathedral #r|Temppeliaukio Church #r|Ateneum #u
+fi Rovaniemi: boreal forest #f|great rivers #w|Lapland fells nearby #m ; Santa Claus Village #l|Arktikum #u|Arctic Circle #n
+se Stockholm: islands #b|lakes #w|forest #f ; Vasa Museum #u|Gamla Stan #o|Skansen #u|Stockholm Palace #c
+se Gothenburg: rocky islands #b|river harbour #w ; Liseberg #l|Gothenburg Museum of Art #u|Slottsskogen #n|New Älvsborg #c
+no Oslo: fjord #w|forested hills #fg|islands #b ; Frogner Park=Vigeland Park #l|Oslo Opera House #l|Fram Museum #u|Akershus Fortress #c
+no Bergen: fjords #wm|green mountains #m|rocky islands #b ; Bryggen #o|Fløibanen #l|Bergenhus Fortress #c|Fantoft Stave Church #r
+no Tromsø: high mountains #m|fjords #wm|Arctic islands #b ; Arctic Cathedral #r|Polaria #n|Tromsø University Museum #u|Tromsø Bridge #l
+dk Copenhagen: Baltic coast #b|sandy beaches #b|flat farmland #g ; Tivoli Gardens #l|Nyhavn #o|The Little Mermaid (statue)=The Little Mermaid #l|Rosenborg Castle #c
+dk Aarhus: sandy bay #b|beech forest #f|green hills #g ; ARoS Aarhus Kunstmuseum #u|Den Gamle By #u|Aarhus Cathedral #r|Moesgaard Museum #u
+is Reykjavík: rocky coast #b|lava fields #m|hot springs #w ; Hallgrímskirkja #r|Harpa (concert hall)=Harpa #l|Perlan #lu|Blue Lagoon (geothermal spa)=Blue Lagoon #n
+ro Bucharest: city lakes #w|flat farmland #g ; Palace of the Parliament #l|Dimitrie Gusti National Village Museum=Village Museum #u|Romanian Athenaeum #l|Stavropoleos Monastery #r
+ro Brașov: Carpathian mountains #m|forest #f ; Biserica Neagră=Black Church #r|Bran Castle #c|Râșnov Fortress #c
+bg Sofia: green mountain #m|high plain #g ; Saint Alexander Nevsky Cathedral, Sofia=Alexander Nevsky Cathedral #r|Boyana Church #r|Vitosha #n|National Historical Museum, Bulgaria=National Historical Museum #u
+rs Belgrade: two great rivers #w|low green hills #g ; Belgrade Fortress #c|Church of Saint Sava #r|Nikola Tesla Museum #u|Skadarlija #o
+ba Sarajevo: steep mountains #m|river valley #wg ; Baščaršija #o|Latin Bridge #l|Gazi Husrev-beg Mosque #r|Sarajevo Tunnel=Tunnel of Hope #u
+ba Mostar: green river #w|rocky mountains #m ; Stari Most #ol|Kravica (waterfall)=Kravica #n|Blagaj Tekke=Blagaj #rn|Počitelj #oc
+me Kotor: Fjord-like bay #bw|steep mountains #m ; Kotor Cathedral=Cathedral of Saint Tryphon #r|Our Lady of the Rocks #rn|Lovćen #n|Perast #o
+al Tirana: green mountains #m|city park and lake #w ; Skanderbeg Square #o|Et'hem Bey Mosque #r|National History Museum (Albania)=National History Museum #u|Dajti #n
+mt Valletta: limestone coast #b|harbour #b ; St John's Co-Cathedral #r|Grandmaster's Palace, Valletta=Grandmaster's Palace #c|Fort Saint Elmo #cu|Upper Barrakka Gardens #n
+ua Kyiv: river Dnipro #w|green hills #g|forest #f ; Saint Sophia Cathedral, Kyiv=Saint Sophia Cathedral #r|Kyiv Pechersk Lavra #r|Golden Gate, Kyiv=Golden Gate #c|Andriivskyi Descent #o
+ua Lviv: green hills #g|forest #f ; Market Square (Lviv)=Rynok Square #o|Lviv Theatre of Opera and Ballet=Opera House #l|Lviv High Castle=High Castle #cn|Lychakiv Cemetery #c
+ru Moscow: river Moskva #w|birch forest #f ; Red Square #ol|Kremlin #c|Saint Basil's Cathedral #r|Tretyakov Gallery #u
+ru Saint Petersburg: rivers and canals #w|Baltic coast #b ; Hermitage Museum #u|Church of the Savior on Blood #r|Peterhof Palace #c|Peter and Paul Fortress #c
+tr Istanbul: Bosphorus strait #b|islands #b|green hills #g ; Hagia Sophia #r|Topkapı Palace #cu|Blue Mosque, Istanbul=Blue Mosque #r|Grand Bazaar, Istanbul=Grand Bazaar #o
+tr Antalya: Mediterranean beaches #b|high mountains #m|waterfalls #w ; Hadrian's Gate #c|Düden Waterfalls #n|Aspendos #c|Antalya Museum #u
+ge Tbilisi: river gorge #wm|dry hills #g|hot springs #w ; Narikala #c|Holy Trinity Cathedral of Tbilisi #r|Bridge of Peace #l|Old Tbilisi #o
+am Yerevan: snow-capped mountain in view #m|river gorge #wm ; Matenadaran #u|Yerevan Cascade #l|Erebuni Fortress #c|Garni Temple #rc
+az Baku: Caspian coast #b|semi-desert #d|mud volcanoes #m ; Old City (Baku)=Old City #o|Flame Towers #l|Maiden Tower (Baku)=Maiden Tower #c|Heydar Aliyev Center #l
+cy Limassol: Mediterranean beaches #b|mountain vineyards #mg ; Limassol Castle #c|Kourion #c|Kolossi Castle #c|Amathus #c
+eg Cairo: river Nile #w|desert #d ; Giza pyramid complex #c|Egyptian Museum #u|Khan el-Khalili #o|Muhammad Ali Mosque #r
+eg Luxor: river Nile #w|desert mountains #md ; Karnak #cr|Valley of the Kings #c|Luxor Temple #c|Luxor Museum #u
+eg Alexandria: Mediterranean coast #b|lagoon #w ; Bibliotheca Alexandrina #lu|Citadel of Qaitbay #c|Catacombs of Kom El Shoqafa #c|Pompey's Pillar #c
+ma Marrakesh: palm groves #f|snow-capped mountains #m|dry plains #d ; Jemaa el-Fnaa #o|Majorelle Garden #n|Kutubiyya Mosque #r|El Badi Palace #c
+ma Fez: green hills #g|olive groves #g ; Fes el Bali #o|University of al-Qarawiyyin #r|Bou Inania Madrasa #r|Chouara Tannery #o
+ma Casablanca: Atlantic beaches #b|flat farmland #g ; Hassan II Mosque #r|Casablanca Cathedral #r|Museum of Moroccan Judaism #u
+tn Tunis: Mediterranean coast #b|lagoon #w|green hills #g ; Medina of Tunis #o|Carthage #c|Bardo National Museum (Tunis)=Bardo National Museum #u|Sidi Bou Said #o
+za Cape Town: flat-topped mountain #m|Atlantic beaches #b|vineyards #g ; Table Mountain #n|Robben Island #cu|Kirstenbosch National Botanical Garden #n|Boulders Beach #n
+za Johannesburg: high grassland #d|rocky ridges #m ; Apartheid Museum #u|Constitution Hill, Johannesburg=Constitution Hill #cu|*Cradle of Humankind #cn|Soweto #o
+ke Nairobi: savanna #d|green highlands #mg|forest #f ; Nairobi National Park #n|Karen Blixen Museum, Kenya #u|Karura Forest #n|Giraffe Centre #n
+ke Mombasa: coral reefs #b|palm beaches #b|mangroves #f ; Fort Jesus #c|Shimba Hills National Reserve #n|Diani Beach #n|Mandhry Mosque #r
+tz Zanzibar: white beaches #b|coral reefs #b|palm groves #f ; Stone Town #o|House of Wonders #c|Jozani Chwaka Bay National Park #n|Old Fort of Zanzibar #c
+et Addis Ababa: green highlands #mg|eucalyptus forest #f ; National Museum of Ethiopia #u|Holy Trinity Cathedral, Addis Ababa=Holy Trinity Cathedral #r|Mount Entoto #n|Addis Mercato #o
+sn Dakar: Atlantic coast #b|small islands #b ; Gorée #oc|African Renaissance Monument #l|Museum of Black Civilisations #u|Lake Retba #n
+gh Accra: Atlantic beaches #b|grassy plains #d ; Black Star Gate #l|Jamestown/Usshertown, Accra=Jamestown #o|Kwame Nkrumah Memorial Park #l|National Museum of Ghana #u
+jp Tokyo: Pacific bay #b|city parks #g|mountains nearby #m ; Sensō-ji #r|Meiji Shrine #r|Tokyo Skytree #l|Tokyo National Museum #u
+jp Kyoto: wooded hills #fg|bamboo groves #f|river Kamo #w ; Fushimi Inari-taisha #r|Kinkaku-ji #r|Nijō Castle #c|Gion #o
+jp Osaka: sea bay #b|mountains nearby #m ; Osaka Castle #c|Dōtonbori #l|Shitennō-ji #r|Osaka Aquarium Kaiyukan #n
+jp Hiroshima: river delta #w|green mountains #m|Inland Sea islands #b ; Hiroshima Peace Memorial #l|Itsukushima Shrine #r|Hiroshima Peace Memorial Museum #u|Hiroshima Castle #c
+jp Sapporo: snowy mountains #m|forest #f ; Odori Park #n|Sapporo Beer Museum #u|Hokkaidō Shrine #r|Sapporo Clock Tower #l
+kr Seoul: rocky mountains #m|river Han #w ; Gyeongbokgung #c|Bukchon Hanok Village #o|National Museum of Korea #u
+kr Busan: sandy beaches #b|green mountains #m ; Haeundae Beach #n|Beomeosa #r|Gamcheon Culture Village #o|Haedong Yonggungsa #r
+cn Beijing: dry mountains #m|flat plains #g ; Forbidden City #c|Great Wall of China #c|Temple of Heaven #r|Summer Palace #cn
+cn Shanghai: great river #w|flat delta #w ; The Bund #o|Yu Garden #n|Oriental Pearl Tower #l|Shanghai Museum #u
+cn Xi'an: dry plains #d|high mountains nearby #m ; Terracotta Army #cu|Giant Wild Goose Pagoda #r|Fortifications of Xi'an=City walls #c|Great Mosque of Xi'an #r
+cn Chengdu: river plain #wg|bamboo forest #f|high mountains nearby #m ; Chengdu Research Base of Giant Panda Breeding #n|Leshan Giant Buddha #r|Mount Qingcheng #nr
+cn Guilin: karst mountains #m|river Li #w|rice terraces #g ; Reed Flute Cave #n|Elephant Trunk Hill #n|Li River #n|Longsheng Rice Terraces #n
+tw Taipei: green mountains #m|hot springs #w|river plain #wg ; Taipei 101 #l|National Palace Museum #u|Longshan Temple (Taipei)=Longshan Temple #r|Yangmingshan #n
+th Bangkok: great river #w|canals #w|flat rice fields #g ; Grand Palace #cr|Wat Pho #r|Wat Arun #r|Chatuchak Weekend Market #o
+th Chiang Mai: forested mountains #mf|rice fields #g|waterfalls #w ; Wat Phra That Doi Suthep #r|Doi Inthanon National Park #n|Wat Chedi Luang #r|Chiang Mai Night Bazaar=Night Bazaar #o
+th Phuket: white beaches #b|islands #b|green hills #g ; Patong #n|Phuket Big Buddha #r|Phang Nga Bay #n|Wat Chalong #r
+vn Hanoi: city lakes #w|river plain #wg ; Hoàn Kiếm Lake #n|Temple of Literature, Hanoi=Temple of Literature #r|Imperial Citadel of Thăng Long #c|Old Quarter, Hanoi=Old Quarter #o
+vn Ho Chi Minh City: river #w|mangroves nearby #f ; War Remnants Museum #u|Independence Palace #l|Notre-Dame Cathedral Basilica of Saigon=Notre-Dame Cathedral #r|Củ Chi tunnels #c
+vn Hội An: sandy beaches #b|river #w|rice fields #g ; Hội An Ancient Town=Ancient Town #o|Mỹ Sơn Sanctuary=Mỹ Sơn #cr|Hội An Museum #nr|Chàm Islands #n
+kh Siem Reap: jungle #f|great lake #w|rice fields #g ; Angkor Wat #rc|Bayon #rc|Ta Prohm #c|Tonle Sap #n
+la Luang Prabang: great river #w|green mountains #m|waterfalls #w ; Wat Xieng Thong #r|Kuang Si Falls #n|Mount Phou Si #nr|Royal Palace, Luang Prabang=Royal Palace #cu
+my Kuala Lumpur: green hills #g|rainforest #f|limestone caves nearby #m ; Petronas Towers #l|Batu Caves #rn|Islamic Arts Museum Malaysia #u|Jamek Mosque #r
+my George Town: palm beaches #b|rainforest hills #fg ; Kek Lok Si #r|Penang Hill #n|Cheong Fatt Tze Mansion #c|Penang National Park #n
+id Yogyakarta: active volcano #m|rice fields #g|black beaches #b ; Borobudur #rc|Prambanan #rc|Kraton Ngayogyakarta Hadiningrat=Sultan's Palace #c|Mount Merapi #n
+id Jakarta: shallow bay #b|small islands #b ; National Monument (Indonesia)=National Monument #l|Istiqlal Mosque, Jakarta=Istiqlal Mosque #r|Kota Tua Jakarta=Old Town #o|National Museum of Indonesia #u
+id Ubud: rice terraces #g|jungle #f|river gorges #wm ; Ubud Monkey Forest #nr|Goa Gajah #rc|Tegallalang=Tegallalang rice terraces #n|Neka Art Museum #u
+ph Manila: wide bay #b|lakes nearby #w ; Intramuros #oc|San Agustin Church (Manila)=San Agustin Church #r|Rizal Park #n|National Museum of Fine Arts (Manila)=National Museum of Fine Arts #u
+in Delhi: river plain #wg|rocky ridge #m ; Red Fort #c|Qutb Minar #c|Humayun's tomb=Humayun's Tomb #c|Lotus Temple #r
+in Mumbai: Arabian Sea coast #b|forested hills #fg ; Gateway of India #l|Elephanta Caves #rc|Chhatrapati Shivaji Terminus #l|Haji Ali Dargah #r
+in Jaipur: dry hills #d|semi-desert #d ; Amber Fort #c|Hawa Mahal #c|Jantar Mantar, Jaipur=Jantar Mantar #c|City Palace, Jaipur=City Palace #cu
+in Agra: river plain #wg|flat farmland #g ; Taj Mahal #c|Agra Fort #c|Fatehpur Sikri #c
+in Varanasi: river Ganges #w|flat farmland #g ; Kashi Vishwanath Temple #r|Sarnath #r|Dashashwamedh Ghat #r|Ramnagar Fort #c
+in Kochi: tropical backwaters #w|palm beaches #b ; Fort Kochi #o|Mattancherry Palace #cu|Paradesi Synagogue #r|Santa Cruz Cathedral Basilica, Kochi=Santa Cruz Basilica #r
+np Kathmandu: green valley #g|Himalayan peaks in view #m ; Boudha Stupa #r|Swayambhunath #r|Pashupatinath Temple #r|Kathmandu Durbar Square #oc
+lk Kandy: green hills #g|city lake #w|tea hills #g ; Temple of the Tooth #r|Royal Botanic Gardens, Peradeniya=Royal Botanic Gardens #n|Kandy Lake #n|Pinnawala Elephant Orphanage #n
+uz Samarkand: dry plains #d|mountains nearby #m ; Registan #rc|Gur-e-Amir #c|Bibi-Khanym Mosque #r|Shah-i-Zinda #rc
+uz Bukhara: desert plains #d|oasis #d ; Po-i-Kalyan #r|Ark of Bukhara #c|Samanid Mausoleum #c|Chor Minor #r
+kz Almaty: snow-capped mountains #m|spruce forest #f|steppe #d ; Ascension Cathedral, Almaty=Ascension Cathedral #r|Big Almaty Lake #n|Medeu #l|Central State Museum of Kazakhstan #u
+ir Isfahan: dry mountains #m|desert plains #d ; Naqsh-e Jahan Square #o|Shah Mosque (Isfahan)=Shah Mosque #r|Si-o-se-pol #l|Chehel Sotoun #c
+il Jerusalem: rocky hills #m|desert nearby #d ; Church of the Holy Sepulchre #r|Israel Museum #u|Mount of Olives #nr|Yad Vashem #u
+il Tel Aviv: Mediterranean beaches #b|flat coast #b ; White City, Tel Aviv=White City #o|Jaffa #o|Tel Aviv Museum of Art #u|Carmel Market #o
+jo Amman: rocky hills #m|desert nearby #d ; Amman Citadel #c|Roman Theatre (Amman)=Roman Theatre #c|Jordan Museum #u|King Abdullah I Mosque #r
+lb Beirut: Mediterranean coast #b|high mountains nearby #m ; National Museum of Beirut #u|Raouché #n|Mohammad Al-Amin Mosque #r|Sursock Museum #u
+ae Dubai: desert dunes #d|Gulf beaches #b ; Burj Khalifa #l|Museum of the Future #ul|Al Bastakiya #o|Palm Jumeirah #l
+ae Abu Dhabi: mangroves #f|Gulf beaches #b|desert dunes #d ; Sheikh Zayed Grand Mosque #r|Louvre Abu Dhabi #ul|Qasr Al Hosn #c|Yas Island #l
+au Sydney: ocean beaches #b|harbour #b|eucalyptus forest #f ; Sydney Opera House #l|Sydney Harbour Bridge #l|Bondi Beach #n|Royal Botanic Garden, Sydney=Royal Botanic Garden #n
+au Melbourne: wide bay #b|vineyards nearby #g|river Yarra #w ; National Gallery of Victoria #u|Royal Botanic Gardens Victoria #n|Royal Exhibition Building #l|Flinders Street railway station=Flinders Street Station #l
+au Brisbane: wide river #w|sandy islands #b|forested hills #fg ; Story Bridge #l|Lone Pine Koala Sanctuary #n|Queensland Art Gallery #u|K'gari #n
+au Perth: ocean beaches #b|wide river #w|dry woodland #f ; Kings Park, Western Australia=Kings Park #n|Rottnest Island #n|Fremantle Prison #c|Art Gallery of Western Australia #u
+au Cairns: coral reefs #b|rainforest #f|green mountains #m ; Great Barrier Reef #n|Daintree Rainforest #n|Kuranda Scenic Railway #ln|Green Island (Queensland)=Green Island #n
+nz Auckland: volcanic hills #mg|harbours #b|islands #b ; Sky Tower (Auckland)=Sky Tower #l|Auckland War Memorial Museum #u|Rangitoto Island #n|Waiheke Island #n
+nz Wellington: windy harbour #b|green hills #g ; Te Papa #u|Wellington Cable Car #l|Zealandia (wildlife sanctuary)=Zealandia #n|Mount Victoria (Wellington hill)=Mount Victoria #n
+nz Queenstown: alpine lake #mw|sharp peaks #m|river gorges #wm ; Milford Sound #n|Lake Wakatipu #n|The Remarkables #n|TSS Earnslaw #l
+us New York City: river harbour #w|city parks #g|Atlantic beaches #b ; Statue of Liberty #l|Empire State Building #l|Metropolitan Museum of Art #u|Central Park #n
+us San Francisco: steep hills #g|ocean bay #b|redwood forest nearby #f ; Golden Gate Bridge #l|Alcatraz Island #cn|Chinatown, San Francisco=Chinatown #o|Muir Woods National Monument #n
+us Los Angeles: Pacific beaches #b|dry mountains #m ; Hollywood Sign #l|Getty Center #u|Santa Monica Pier #l|Griffith Observatory #lu
+us Las Vegas: desert #d|red rock canyons #m ; Las Vegas Strip #l|Hoover Dam #l|Red Rock Canyon National Conservation Area #n|Neon Museum #u
+us Chicago: great lake #w|flat prairie #g ; Willis Tower #l|Art Institute of Chicago #u|Millennium Park #l|Field Museum of Natural History #u
+us Boston: Atlantic harbour #b|city parks #g ; Freedom Trail #o|Museum of Fine Arts, Boston=Museum of Fine Arts #u|Boston Public Garden #n|USS Constitution #u
+us New Orleans: great river #w|swamps #fw ; French Quarter #o|St. Louis Cathedral (New Orleans)=St. Louis Cathedral #r|The National WWII Museum #u|Garden District, New Orleans=Garden District #o
+us Miami: palm beaches #b|mangroves #f|wetlands #w ; Everglades National Park #n|Vizcaya Museum and Gardens #cu|Miami Beach Architectural District=Art Deco District #o|Little Havana #o
+us Seattle: sea inlet #b|snow-capped mountains #m|evergreen forest #f ; Space Needle #l|Pike Place Market #o|Mount Rainier #n|Museum of Pop Culture #u
+us Honolulu: palm beaches #b|green volcanic ridges #m|coral reefs #b ; Waikīkī #n|Diamond Head, Hawaii=Diamond Head #n|Pearl Harbor National Memorial #u|ʻIolani Palace #c
+ca Toronto: great lake #w|wooded ravines #f ; CN Tower #l|Royal Ontario Museum #u|Toronto Islands #n|Casa Loma #c
+ca Vancouver: snow-capped mountains #m|sea inlets #b|rainforest #f ; Stanley Park #n|Capilano Suspension Bridge #nl|Museum of Anthropology at UBC #u|Grouse Mountain #n
+ca Montreal: great river #w|wooded hill #fg ; Notre-Dame Basilica (Montreal)=Notre-Dame Basilica #r|Old Montreal #o|Mount Royal #n|Montreal Museum of Fine Arts #u
+ca Quebec City: great river #w|forest #f|waterfall #w ; Old Quebec #o|Château Frontenac #l|Montmorency Falls #n|Citadelle of Quebec #c
+mx Mexico City: volcanoes in view #m|high valley #g|old canals #w ; Teotihuacan #c|Frida Kahlo Museum #u|National Museum of Anthropology (Mexico)=National Museum of Anthropology #u|Mexico City Metropolitan Cathedral #r
+mx Cancún: white beaches #b|coral reefs #b|jungle #f ; Chichen Itza #c|Isla Mujeres #n|Tulum #c|Xcaret Park #n
+mx Oaxaca: dry mountains #m|high valley #g ; Monte Albán #c|Church of Santo Domingo de Guzmán=Santo Domingo Church #r|Hierve el Agua #n|Mitla #c
+cu Havana: Caribbean-style beaches #b|sea harbour #b ; Old Havana #o|Malecón, Havana=Malecón #l|Castillo de los Tres Reyes Del Morro #c|National Capitol of Cuba=El Capitolio #l
+co Cartagena: Caribbean beaches #b|coral islands #b|mangroves #f ; Castillo San Felipe de Barajas #c|Cartagena Cathedral, Colombia=Cartagena Cathedral #r|Rosario Islands #n
+co Bogotá: green mountains #m|high plateau #m ; Monserrate #nr|Gold Museum, Bogotá=Gold Museum #u|La Candelaria, Bogotá=La Candelaria #o|Museo Botero #u
+co Medellín: green mountains #m|deep valley #g ; Botero Plaza #l|Museum of Antioquia #u|El Peñón de Guatapé #n|Botanical Garden of Medellín=Botanical Garden #n
+pe Cusco: Andes peaks #m|high valleys #g ; Machu Picchu #cn|Sacsayhuamán #c|Cusco Cathedral #r|Coricancha #cr
+pe Lima: Pacific cliffs #b|coastal desert #d ; Larco Museum #u|Huaca Pucllana #c|Basilica and Convent of San Francisco, Lima=San Francisco Monastery #r|Plaza Mayor, Lima=Plaza Mayor #o
+ec Quito: high volcanoes #m|green valleys #g|cloud forest nearby #f ; Historic Center of Quito=Historic Centre #o|Basilica and Convent of San Francisco, Quito=San Francisco Church #r|Cotopaxi #n|TelefériQo #ln
+bo La Paz: snow-capped mountains #m|deep canyon #m|high plateau #m ; Mi Teleférico #l|Valle de la Luna (Bolivia)=Valle de la Luna #n|Tiwanaku #c|Basilica of San Francisco, La Paz=San Francisco Basilica #r
+cl Santiago: snow-capped mountains #m|vineyards #g|dry hills #g ; San Cristóbal Hill #n|La Moneda Palace #c|Museo Chileno de Arte Precolombino #u|Santiago Metropolitan Cathedral #r
+ar Buenos Aires: wide river mouth #w|flat grassland #dg ; Teatro Colón #l|La Boca #o|La Recoleta Cemetery #c|Museo Nacional de Bellas Artes (Buenos Aires)=National Museum of Fine Arts #u
+ar Ushuaia: snow-capped mountains #m|sea channel #b|beech forest #f ; Tierra del Fuego National Park #n|Beagle Channel #n|Martial Mountains #n|Les Eclaireurs Lighthouse #l
+br Rio de Janeiro: Atlantic beaches #b|granite peaks #m|rainforest #f ; Christ the Redeemer (statue)=Christ the Redeemer #rl|Sugarloaf Mountain #n|Copacabana, Rio de Janeiro=Copacabana #n|Tijuca National Park #n
+br São Paulo: green hills #g|rainforest nearby #f ; São Paulo Museum of Art #u|Ibirapuera Park #n|São Paulo Cathedral #r|Pinacoteca do Estado de São Paulo=Pinacoteca #u
+br Salvador: palm beaches #b|wide bay #b ; Historic Center of Salvador=Pelourinho #o|Church of Nosso Senhor do Bonfim, Salvador=Bonfim Church #r|Elevador Lacerda #l|Barra Lighthouse #l

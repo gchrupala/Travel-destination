@@ -1,6 +1,6 @@
 # Travel destination chooser
 
-List countries, score each from 1 to 5 on distance, cost, weather, beauty and special places, and the highest total wins.
+List countries or cities, score each from 1 to 5 on distance, cost, weather, beauty and special places, and the highest total wins.
 
 Open `index.html` in a browser. There is nothing to install or build.
 
@@ -16,6 +16,8 @@ Click a column heading to sort by it (highest first; click again to reverse). On
 Choose where you travel from and in which month, and the app shows the distance, the price level compared with home and the usual weather. These facts are in `facts.js`, made by `tools/make_facts.py` from GeoNames (CC BY 4.0), World Bank (CC BY 4.0) and CRU TS 4.10 (ODbL) data; `facts.js` is therefore available under the ODbL.
 
 Beauty shows each country's main landscapes and special places suggests a few sights. Edit `tools/landscapes.txt` and `tools/places.txt`, then run `tools/make_places.py` to rebuild `places.js`; it checks every place on Wikidata (CC0).
+
+Cities over 100,000 people, and the popular ones in `tools/cities.txt`, are in `cities.js`, made by `tools/make_cities.py` from the same data. Only those in `cities.txt` have landscapes and special places.
 
 Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Fonts: Josefin Sans and Figtree (OFL). All are included, with their licences; the flag files have a fixed width and height added.
 

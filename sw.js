@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it opens without internet.
 importScripts('countries.js');
-const CACHE = 'travel-destination-9';
+const CACHE = 'travel-destination-10';
 const CORE = ['./', 'style.css', 'countries.js', 'facts.js', 'places.js', 'cities.js', 'app.js', 'manifest.webmanifest', 'icons/192.png',
   'fonts/josefin-sans-latin-wght-normal.woff2', 'fonts/josefin-sans-latin-ext-wght-normal.woff2',
   'fonts/figtree-latin-wght-normal.woff2', 'fonts/figtree-latin-ext-wght-normal.woff2'];

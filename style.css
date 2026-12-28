@@ -153,7 +153,7 @@ main{padding:22px var(--side) 30px}
 #result>*{position:relative}
 @keyframes up{from{transform:translateY(100%)}}
 #result p{margin:0;font-size:20px;font-weight:600}
-#result h2{margin:4px 0 12px;font:700 clamp(40px,8.6vw,104px)/.95 var(--title);letter-spacing:-.02em;overflow-wrap:break-word;outline:0;animation:pop .6s .4s ease-out backwards}
+#result h2{margin:4px 0 12px;font:700 min(clamp(40px,8.6vw,104px),(100vw - 32px)/var(--wide,1))/.95 var(--title);letter-spacing:-.02em;overflow-wrap:break-word;outline:0;animation:pop .6s .4s ease-out backwards}
 @keyframes pop{from{opacity:0;transform:scale(.6)}70%{transform:scale(1.05)}}
 #result div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 #result button.gold{background:var(--ink);color:var(--white)}

@@ -2,6 +2,7 @@ nl Amsterdam: canals #w|flat polders #g|North Sea dunes #b ; Rijksmuseum #u|Van 
 nl Rotterdam: river harbour #w|flat polders #g|North Sea beaches #b ; Erasmusbrug #l|Euromast #l|*Kinderdijk #l|Market Hall (Rotterdam)=Markthal #l
 nl The Hague: North Sea beaches #b|dunes #b|flat polders #g ; Mauritshuis #u|Binnenhof #c|Scheveningen #n|Peace Palace #l
 nl Utrecht: canals #w|wooded ridge #f|green meadows #g ; Dom Tower of Utrecht #rl|Rietveld Schröder House #l|De Haar Castle #c|Centraal Museum #u
+nl Schiermonnikoog (island): wide beaches #b|North Sea dunes #b|salt marshes #w|tidal mudflats #b ; Schiermonnikoog National Park #n|North Tower (lighthouse)=Noordertoren #l|*Wadden Sea #n|Mudflat hiking #n
 nl Maastricht: river valley #wg|limestone hills #g|green farmland #g ; Basilica of Saint Servatius #r|Bonnefantenmuseum #u|Vrijthof #o|Mount Saint Peter #n
 be Brussels: beech forest #f|city parks #g ; *Grand-Place #o|Atomium #l|Manneken Pis #l|Magritte Museum #u
 be Bruges: canals #w|flat polders #g|North Sea coast #b ; Belfry of Bruges #l|Church of Our Lady, Bruges #r|Groeningemuseum #u|Markt, Bruges=Markt #o

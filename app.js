@@ -42,8 +42,8 @@ for (const lang of navigator.languages || []) try {
 // A city's code is "@" and its name. Its facts, places and landscapes are stored under that code.
 const SIGNS = Array.from({ length: 92 }, (_, i) => String.fromCharCode(35 + i)).filter(s => !'\\`|$'.includes(s)).join('');
 const cities = CITIES.split('\n').map(line => {
-  const [name, country, lat, lon, signs = '', others = ''] = line.split('|'), code = `@${name}`, n = [...signs].map(s => SIGNS.indexOf(s));
-  FACTS[code] = { city: name, country, at: [+lat, +lon], high: signs && n.slice(0, 12).map(t => t - 40), rain: n.slice(12) };
+  const [name, land, lat, lon, signs = '', others = ''] = line.split('|'), country = land.replace('~', ''), code = `@${name}`, n = [...signs].map(s => SIGNS.indexOf(s));
+  FACTS[code] = { city: name, country, island: land !== country, at: [+lat, +lon], high: signs && n.slice(0, 12).map(t => t - 40), rain: n.slice(12) };
   return { name, code, country, keys: [name, ...others.split(';').filter(Boolean)].map(norm) };
 });
 for (const { code, keys } of cities) for (const k of keys) if (!codes.has(k)) codes.set(k, code);
@@ -97,14 +97,14 @@ const FACT = [
     if (!state.home) return { need: 'home' };
     if (code === state.home) return { long: 'This is where you’re travelling from.' };
     const country = countryOf(code), isCity = country !== code;
-    if (country === state.home) return { value: 0, short: 'same', long: `${nameOf(code)} is in the country you’re travelling from, and there are no separate prices for cities.` };
+    if (country === state.home) return { value: 0, short: 'same', long: `${nameOf(code)} is in the country you’re travelling from, and there are no separate prices for places within a country.` };
     const here = FACTS[state.home].price, there = FACTS[country].price;
     if (!there || !here) return { long: `The World Bank has no recent prices for ${nameOf(there ? state.home : country)}.` };
     const year = ['2025', '2024', '2021'].find(y => y in here && y in there);
     if (!year) return { long: 'There are no prices from the same year to compare.' };
     const percent = Math.round((there[year] / here[year] - 1) * 100), home = nameOf(state.home);
     const area = FACTS[country].priceOf ?? (isCity && country);
-    const whole = area ? ` This is the figure for all of ${nameOf(area)}.${isCity ? ' Big cities are often more expensive.' : ''}` : '';
+    const whole = area ? ` This is the figure for all of ${nameOf(area)}.${isCity ? ' Prices can differ within a country.' : ''}` : '';
     return {
       value: percent, short: percent === 0 ? 'same' : `${percent > 0 ? '+' : '−'}${Math.abs(percent)}%`,
       extra: year === '2025' ? '' : `in ${year}`,
@@ -129,7 +129,7 @@ const FACT = [
       ] };
     }
     return { short: 'scenery', kinds: LANDSCAPES[code].map(([, kinds]) => kinds), panel: () => [
-      el('strong', { textContent: countryOf(code) === code ? 'Main landscapes' : 'Landscapes in and around the city' }),
+      el('strong', { textContent: countryOf(code) === code || FACTS[code].island ? 'Main landscapes' : `Landscapes in and around ${nameOf(code)}` }),
       el('ul', { className: 'views' }, ...LANDSCAPES[code].map(([text, kinds]) => el('li', { textContent: text, className: state.advise && isLiked(3, kinds) ? 'liked' : '' }))),
     ] };
   },
@@ -156,7 +156,7 @@ function factFor(row, c) {
   return !FACT[c] ? null : code ? FACT[c](code) : { long: 'There is no information for this name.' };
 }
 
-const landLabel = code => FACTS[code].city.includes(', ') ? '' : NAMES.get(countryOf(code));   // "Valencia, Venezuela" already says it
+const landLabel = code => FACTS[code].island ? `Island in ${nameOf(countryOf(code))}` : FACTS[code].city.includes(', ') ? '' : NAMES.get(countryOf(code));   // "Valencia, Venezuela" already says it
 
 /* ---------- suggested scores ---------- */
 // What people can say they like, per category. The letters are the kinds in places.js.
@@ -560,8 +560,10 @@ function reveal() {
 function showResult() {
   paint();
   const no = 'No, I don’t like this one';
-  $('result-intro').textContent = winner ? `And your ${{ '@': 'city', undefined: 'destination' }[codeOf(winner.name)?.replace(/^@.*/, '@')] ?? 'country'} is…` : 'It’s a tie! Which one will it be?';
+  $('result-intro').textContent = winner ? `And your ${NAMES.has(codeOf(winner.name)) ? 'country' : 'destination'} is…` : 'It’s a tie! Which one will it be?';
   $('result-name').textContent = winner ? `${winner.name.trim().toUpperCase()}!!!` : '';
+  // rough width of the longest word in letter heights, so that it always fits on one line
+  if (winner) $('result-name').style.setProperty('--wide', Math.max(...winner.name.trim().split(/[\s-]+/).map(w => w.length)) * .7 + .9);
   $('result-name').hidden = !winner;
   $('result-buttons').replaceChildren(...(winner
     ? [button('Yes, let’s go!', accept, 'gold'), button(no, reject)]

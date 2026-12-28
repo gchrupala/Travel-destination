@@ -1,257 +1,257 @@
-af: Band-e Amir National Park|Minaret of Jam|Herat Citadel|Bamyan
-ax: Kastelholm Castle|Pommern (ship)
-al: *Berat|*Gjirokastër|Butrint|Albanian Riviera
-dz: Casbah of Algiers|Tassili n'Ajjer|Timgad|Djémila
-as: National Park of American Samoa|Ofu-Olosega|Rainmaker Mountain
-ad: Madriu-Perafita-Claror Valley|Vallnord|Casa de la Vall|Sant Joan de Caselles
-ao: Kalandula Falls|Mussulo|Fortress of São Miguel|Iona National Park
-ai: Prickly Pear Cays|Sandy Ground, Anguilla|Scrub Island, Anguilla
-ag: Nelson's Dockyard|Shirley Heights|Codrington Lagoon|Devil's Bridge (Antigua and Barbuda)
-ar: *Iguazu Falls|*Perito Moreno Glacier|La Recoleta Cemetery|Quebrada de Humahuaca
-am: Lake Sevan|Garni Temple|*Geghard|Tatev Monastery
-aw: Eagle Beach|Arikok National Park|California Lighthouse|Oranjestad
-sh-ac: Green Mountain|Georgetown, Ascension Island
-au: Great Barrier Reef|Sydney Opera House|*Uluru|Great Ocean Road
-at: *Schönbrunn Palace|*Hallstatt|Hohensalzburg Fortress|Grossglockner High Alpine Road
-az: Old City (Baku)|Gobustan State Historical and Cultural Reserve|Yanar Dagh|Shaki, Azerbaijan
-pt-20: Lagoa das Sete Cidades|*Mount Pico|Furnas|*Angra do Heroísmo
-bs: Exuma|Lucayan National Park|Dean's Blue Hole|Andros, The Bahamas
-bh: Qal'at al-Bahrain|Bahrain National Museum|Tree of Life (Bahrain)|Al Fateh Grand Mosque
-bd: *Sundarbans|Cox's Bazar Beach|Lalbagh Fort|*Sixty Dome Mosque
-bb: Bridgetown|Harrison's Cave|Bathsheba, Barbados|Carlisle Bay, Barbados
-es-pv: Guggenheim Museum Bilbao|Gaztelugatxe|Beach of La Concha|Vizcaya Bridge
-by: Mir Castle Complex|Nesvizh Castle|Belovezhskaya Pushcha National Park|Brest Fortress
-be: Grand-Place|*Bruges|Gravensteen|Atomium
-bz: Great Blue Hole|*Caracol|Belize Barrier Reef|Actun Tunichil Muknal
-bj: Ganvie|Royal Palaces of Abomey|Pendjari National Park|Ouidah
-bm: Horseshoe Bay, Bermuda|*St. George's, Bermuda|Crystal Cave, Bermuda|Royal Naval Dockyard, Bermuda
-bt: Paro Taktsang|Punakha Dzong|Dochula Pass|Buddha Dordenma statue
-bo: Salar de Uyuni|Lake Titicaca|Tiwanaku|Madidi National Park
-bq-bo: Bonaire National Marine Park|Washington Slagbaai National Park|Klein Bonaire
-ba: *Stari Most|Baščaršija|Kravica (waterfall)|Jajce
-bw: Okavango Delta|Chobe National Park|Tsodilo|Makgadikgadi Pan
-br: *Christ the Redeemer (statue)|*Iguazu Falls|Lençóis Maranhenses National Park|Historic Center of Salvador
-vg: The Baths|Anegada|Jost Van Dyke|Norman Island
-bn: Omar Ali Saifuddien Mosque|Kampong Ayer|Ulu Temburong National Park|Istana Nurul Iman
-bg: Rila Monastery|Nesebar|Saint Alexander Nevsky Cathedral, Sofia|Plovdiv
-bf: Ruins of Loropéni|Grand Mosque of Bobo-Dioulasso|Arli National Park|W National Park
-bi: Rusizi National Park|Kibira National Park|Lake Tanganyika|Ruvubu National Park
-kh: Angkor Wat|*Bayon|Royal Palace of Cambodia|Koh Rong
-cm: Mount Cameroon|Waza National Park|Kribi|Foumban
-ca: Niagara Falls|*Banff National Park|Old Quebec|CN Tower
-ic: *Teide|Timanfaya National Park|Maspalomas Dunes|Garajonay National Park
-cv: Pico do Fogo|Cidade Velha|Santa Maria, Cape Verde|Santo Antão, Cape Verde
-es-ct: Sagrada Família|Montserrat (mountain)|Park Güell|Costa Brava
-ky: Seven Mile Beach, Grand Cayman|Stingray City, Grand Cayman|Cayman Turtle Centre|Little Cayman
-cf: *Dzanga-Sangha Special Reserve|Boali|Manovo-Gounda St. Floris National Park
-td: Ennedi Plateau|Lakes of Ounianga|Zakouma National Park|Lake Chad
-cl: Torres del Paine National Park|*Easter Island|Atacama Desert|*Valparaíso
-cn: *Great Wall of China|Forbidden City|*Terracotta Army|*Zhangjiajie National Forest Park
-cx: Christmas Island National Park|Flying Fish Cove
-cc: North Keeling|Direction Island, Cocos (Keeling) Islands|Home Island
-co: *Cartagena, Colombia|Cocora Valley|Tayrona National Natural Park|Salt Cathedral of Zipaquirá
-km: Mount Karthala|Mohéli National Park|Moroni, Comoros
-ck: Aitutaki|Muri Lagoon|Te Rua Manga|Rarotonga
-cr: Arenal Volcano|Monteverde Cloud Forest Reserve|Manuel Antonio National Park|Tortuguero National Park
-hr: Plitvice Lakes National Park|*Walls of Dubrovnik|Diocletian's Palace|Pula Arena
-cu: Old Havana|Viñales Valley|*Trinidad, Cuba|Varadero
-cw: *Willemstad|Queen Emma Bridge|Christoffelpark|Hato Caves
-cy: *Kourion|Tombs of the Kings (Paphos)|Kyrenia Castle|Troodos Mountains
-cz: *Charles Bridge|*Prague Castle|*Český Krumlov|Karlštejn
-dk: Tivoli Gardens|Nyhavn|Kronborg|Møns Klint
-dj: Lake Assal (Djibouti)|Lake Abbe|Day Forest National Park|Moucha Island
-dm: *Boiling Lake|Morne Trois Pitons National Park|Trafalgar, Dominica|Scotts Head, Dominica
-do: Ciudad Colonial (Santo Domingo)|Punta Cana|Los Haitises National Park|Saona Island
-cd: Virunga National Park|Mount Nyiragongo|Lola ya Bonobo|Inga Falls
-tl: Atauro|Jaco Island|Cristo Rei of Dili|Tatamailau
-ec: Galápagos Islands|Historic Center of Quito|Cotopaxi|*Cuenca, Ecuador
-eg: *Giza pyramid complex|Karnak|*Valley of the Kings|Abu Simbel
-sv: Joya de Cerén|Santa Ana Volcano|Coatepeque Caldera|Suchitoto
-gb-eng: Stonehenge|Tower of London|Lake District|*Roman Baths (Bath)
-gq: St. Elizabeth's Cathedral, Malabo|Pico Basilé|Monte Alén National Park|Annobón
-er: *Asmara|Dahlak Archipelago|Massawa|Qohaito
-ee: Tallinn Old Town|Lahemaa National Park|Saaremaa|Kuressaare Castle
-sz: Hlane Royal National Park|Mlilwane Wildlife Sanctuary|Sibebe|Malolotja National Park
-et: Rock-Hewn Churches, Lalibela|Simien Mountains National Park|Danakil Depression|Fasil Ghebbi
-fk: Volunteer Point|Stanley, Falkland Islands|Sea Lion Island|West Point Island
-fo: Gásadalur|Mykines, Mykines|Sørvágsvatn|Tórshavn
-fj: Mamanuca Islands|Yasawa Islands|*Levuka|Sigatoka Sand Dunes
-fi: Suomenlinna|Santa Claus Village|Temppeliaukio Church|Olavinlinna
-fr: *Eiffel Tower|*Mont-Saint-Michel|Palace of Versailles|Pont du Gard
-gf: Salvation Islands|Guiana Space Centre|Kaw-Roura Marshland Nature Reserve|Devil's Island
-pf: Bora Bora|Moʼorea=Moorea|Taputapuatea marae|Rangiroa
-ga: Loango National Park|*Lopé National Park|Ivindo National Park|Pongara National Park
-es-ga: Santiago de Compostela Cathedral|As Catedrais beach|Tower of Hercules|Cíes Islands
-gm: Kunta Kinteh Island|*Senegambian stone circles|Abuko Nature Reserve|Arch 22
-ge: Old Tbilisi|Gergeti Trinity Church|Svaneti|Vardzia
-de: Brandenburg Gate|Neuschwanstein Castle|Cologne Cathedral|Miniatur Wunderland
-gh: Cape Coast Castle|Kakum National Park|Mole National Park|Elmina Castle
-gi: Rock of Gibraltar|St. Michael's Cave|Europa Point|Great Siege Tunnels
-gr: Acropolis of Athens|Santorini|Meteora|*Delphi
-gl: Ilulissat Icefjord|Northeast Greenland National Park|Disko Island|Hvalsey Church
-gd: Carriacou|Molinere Underwater Sculpture Park|Fort George, Grenada
-gp: La Grande Soufrière|Guadeloupe National Park|Îles des Saintes|Carbet Falls
-gu: Two Lovers Point|Tumon, Guam|War in the Pacific National Historical Park|Fort Nuestra Señora de la Soledad
-gt: *Tikal|Antigua Guatemala|Lake Atitlán|Semuc Champey
-gg: Castle Cornet|Sark|Herm|Little Chapel
-gn: Mount Nimba Strict Nature Reserve|Fouta Djallon|Îles de Los|Grand Mosque of Conakry
-gw: Bijagós Islands|Orango National Park|Cacheu|Fortaleza de São José da Amura
-gy: Kaieteur Falls|Iwokrama Forest|St. George's Cathedral, Georgetown|Shell Beach, Guyana
-ht: Citadelle Laferrière|Sans-Souci Palace|Labadee|Bassin-Bleu
-hn: Copán|Roatán|Pico Bonito National Park|Lake Yojoa
-hk: Victoria Peak|The Big Buddha (Hong Kong)=Tian Tan Buddha|Star Ferry|Wong Tai Sin Temple (Hong Kong)
-hu: *Hungarian Parliament Building|Széchenyi thermal bath|Lake Balaton|*Fisherman's Bastion
-is: Blue Lagoon (geothermal spa)|Gullfoss|Jökulsárlón|Þingvellir
-in: Taj Mahal|Amber Fort|Varanasi|Kerala backwaters
-id: Borobudur|Bali|Komodo National Park|Mount Bromo
-ir: Persepolis|Naqsh-e Jahan Square|Nasir-ol-Molk Mosque|Golestan Palace
-iq: *Ziggurat of Ur|*Babylon|Imam Husayn Shrine|Hatra
-ie: Cliffs of Moher|Skellig Michael|Book of Kells|Rock of Cashel
-im: Laxey Wheel|Castle Rushen|Calf of Man|Snaefell Mountain Railway
-il: Caesarea Maritima|Masada|*Baháʼí World Centre|Dead Sea
-it: *Colosseum|Venice|*Pompeii|*Leaning Tower of Pisa
-ci: Basilica of Our Lady of Peace|Taï National Park|Grand-Bassam|Comoé National Park
-jm: Dunn's River Falls|*Blue Mountains (Jamaica)|Bob Marley Museum|Negril
-jp: Mount Fuji|Fushimi Inari-taisha|Hiroshima Peace Memorial|Himeji Castle
-je: Mont Orgueil|Jersey Zoo|Elizabeth Castle|La Hougue Bie
-jo: Petra|Wadi Rum|Jerash|Dead Sea
-kz: Charyn Canyon|Big Almaty Lake|Mausoleum of Khoja Ahmed Yasawi|Baiterek (monument)
-ke: Maasai Mara|*Mount Kenya|Lamu|Amboseli National Park
-ki: Phoenix Islands Protected Area|Kiritimati|Tarawa|Abaiang
-xk: Visoki Dečani|Gračanica Monastery|Prizren Fortress|Rugova Canyon
-iq-kr: Citadel of Erbil|Lalish|Amedi|Rawandiz
-kw: Kuwait Towers|Failaka Island|Grand Mosque of Kuwait|Souq Al-Mubarakiya
-kg: Issyk-Kul|Ala-Too Square|Song-Köl|Burana Tower
-la: Luang Prabang|Kuang Si Falls|Pha That Luang|*Vat Phou
-lv: *House of the Blackheads (Riga)|Gauja National Park|Rundāle Palace|Jūrmala
-lb: Baalbek|Jeita Grotto|Byblos|Cedars of God
-ls: Maletsunyane Falls|Thaba Bosiu|Sehlabathebe National Park|Katse Dam
-lr: Sapo National Park|Providence Island, Liberia|Robertsport|Lake Piso
-ly: Leptis Magna|*Sabratha|Ghadames|Cyrene, Libya
-li: Vaduz Castle|Gutenberg Castle|Malbun|Kunstmuseum Liechtenstein
-lt: Trakai Island Castle|Hill of Crosses|Curonian Spit|Vilnius Old Town
-lu: *Bock (Luxembourg)|Vianden Castle|Little Switzerland (Luxembourg)=Mullerthal, Little Switzerland|Notre-Dame Cathedral, Luxembourg
-mo: Ruins of Saint Paul's|Senado Square|A-Ma Temple|Macau Tower
-mg: Avenue of the Baobabs|*Tsingy de Bemaraha National Park|Nosy Be|Isalo National Park
-pt-30: Laurisilva of Madeira|Cabo Girão|Pico Ruivo|Porto Santo Island
-mw: *Lake Malawi|Mulanje Massif|Liwonde National Park|Nyika National Park
-my: Petronas Towers|Batu Caves|Kinabalu Park|George Town, Penang
-mv: Malé Friday Mosque|Baa Atoll|Maafushi (Kaafu Atoll)|Hulhumalé
-ml: *Great Mosque of Djenné|Timbuktu|Bandiagara Escarpment|Tomb of Askia
-mt: Valletta|Mdina|Ħal Saflieni Hypogeum|Comino
-mh: Bikini Atoll|Laura, Marshall Islands|Arno Atoll|Mili Atoll
-mq: *Mount Pelée|Balata Garden|Saint-Pierre, Martinique|Diamond Rock
-mr: Banc d'Arguin National Park|*Chinguetti|Richat Structure|*Ouadane
-mu: Le Morne Brabant|Chamarel|Black River Gorges National Park|Sir Seewoosagur Ramgoolam Botanical Garden
-yt: Mamoudzou|Mayotte Marine Natural Park|Mtsamboro
-mx: Chichen Itza|Teotihuacan|Palenque|Frida Kahlo Museum
-fm: Nan Madol|Chuuk Lagoon|Yap|Kosrae
-md: Old Orhei|Mileștii Mici (winery)|Soroca Fort|Cricova (winery)
-mc: Monte Carlo Casino|Oceanographic Museum of Monaco|Prince's Palace of Monaco|Jardin Exotique de Monaco
-mn: Gobi Desert|Lake Khövsgöl|*Erdene Zuu Monastery|Equestrian statue of Genghis Khan
-me: *Kotor|*Durmitor|Ostrog Monastery|Sveti Stefan
-ms: Soufrière Hills|Montserrat Volcano Observatory
-ma: *Jemaa el-Fnaa|Hassan II Mosque|Chefchaouen|Aït Benhaddou
-mz: Island of Mozambique|Bazaruto Archipelago|Gorongosa National Park|Maputo National Park
-mm: Bagan|Shwedagon Pagoda|Inle Lake|Kyaiktiyo Pagoda
-na: Sossusvlei|Etosha National Park|Fish River Canyon|Skeleton Coast
-nr: Buada Lagoon|Command Ridge|Anibare Bay
-np: *Mount Everest|Boudha Stupa|Chitwan National Park|Pashupatinath Temple
-nl: Rijksmuseum|*Kinderdijk|Keukenhof|Canals of Amsterdam
-nc: Voh|Isle of Pines (island)|Jean-Marie Tjibaou Cultural Centre|New Caledonian barrier reef
-nz: *Milford Sound|Hobbiton Movie Set|Tongariro National Park|Waitomo Glowworm Cave
-ni: Ometepe|Granada, Nicaragua|León Cathedral, Nicaragua|Masaya Volcano
-ne: *Aïr Mountains|*Agadez Mosque|W National Park|Ténéré
-ng: Zuma Rock|Yankari Game Reserve|Osun-Osogbo|Olumo Rock
-nu: Mutalau|Hakupu|Alofi
-nf: *Kingston, Norfolk Island|Norfolk Island National Park|Phillip Island (Norfolk Island)
-kp: Mount Kumgang|Juche Tower|Mount Paektu|Kumsusan Palace of the Sun
-mk: *Lake Ohrid|Matka Canyon|*Church of St. John at Kaneo|Skopje Fortress
-gb-nir: Giant's Causeway|Titanic Belfast|Carrick-a-Rede Rope Bridge|Derry city walls
-mp: Mañagaha|Banzai Cliff|House of Taga|Mount Tapochau
-no: Geirangerfjord|Preikestolen|Bryggen|Lofoten
-om: Sultan Qaboos Grand Mosque|Nizwa Fort|Jebel Akhdar (Oman)|Sharqiya Sands
-pk: Badshahi Mosque|Hunza Valley|Mohenjo-daro|Lahore Fort
-pw: *Rock Islands|*Jellyfish Lake|Babeldaob|Peleliu
-ps: Church of the Nativity|Cave of the Patriarchs|Tell es-Sultan|Mar Saba
-pa: Panama Canal|Casco Viejo, Panama|San Blas Islands|Bocas del Toro Archipelago
-pg: Kokoda Track|Mount Wilhelm|Kuk Swamp|Sepik
-py: Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue|Itaipu Dam|National Pantheon of the Heroes|Ypacaraí Lake
-pe: Machu Picchu|Nazca lines|Vinicunca|Colca Canyon
-ph: Chocolate Hills|Banaue Rice Terraces|Boracay|Puerto Princesa Subterranean River National Park
-pn: Henderson Island (Pitcairn Islands)|Adamstown, Pitcairn Islands|Bounty Bay
-pl: *Wawel Castle|Wieliczka Salt Mine|Malbork Castle|Morskie Oko
-pt: Belém Tower|*Pena Palace|*Dom Luís I Bridge|Algarve
-pr: Old San Juan|El Yunque National Forest|Castillo San Felipe del Morro|Vieques, Puerto Rico
-qa: Museum of Islamic Art, Doha|Souq Waqif|Zubarah|Khor Al Adaid
-cg: Odzala-Kokoua National Park|Nouabalé-Ndoki National Park|Conkouati-Douli National Park
-re: *Piton de la Fournaise|*Mafate|*Piton des Neiges|*Cilaos
-ro: Bran Castle|Churches of Moldavia|Peleș Castle|Transfăgărășan
-ru: Red Square|*Hermitage Museum|Lake Baikal|*Saint Basil's Cathedral
-rw: *Volcanoes National Park|Nyungwe Forest|Kigali Genocide Memorial|Akagera National Park
-bl: Gustavia|Saint-Jean, Saint Barthélemy|Fort Karl
-sh-hl: Longwood House|Jacob's Ladder (Saint Helena)|Diana's Peak|Jamestown, Saint Helena
-kn: Brimstone Hill Fortress National Park|Nevis Peak|St. Kitts Scenic Railway|Basseterre
-lc: Pitons (Saint Lucia)|Pigeon Island (Saint Lucia)|Marigot Bay|Sulphur Springs, Saint Lucia
-mf: Fort Louis (Saint Martin)|Pic Paradis|Marigot, Saint Martin
-pm: Île-aux-Marins|Saint-Pierre, Saint Pierre and Miquelon|Miquelon-Langlade
-vc: Tobago Cays|La Soufrière (Saint Vincent)|Mustique|Bequia
-ws: Savaiʻi|Robert Louis Stevenson Museum|Lalomanu|Alofaaga Blowholes
-sm: *Guaita|*Monte Titano|*Palazzo Pubblico (San Marino)|*Basilica di San Marino
-st: Pico Cão Grande|*Parque Natural Obô de São Tomé|Príncipe|São Sebastião Museum
-sa: Hegra|*Diriyah|Al Masmak Palace|Al-Balad, Jeddah
-gb-sct: *Edinburgh Castle|Loch Ness|Isle of Skye|Skara Brae
-sn: Gorée|Lake Retba|African Renaissance Monument|Niokolo-Koba National Park
-rs: Belgrade Fortress|Church of Saint Sava|Studenica Monastery|Đavolja Varoš
-sc: Vallée de Mai|Anse Source d'Argent|Aldabra|Morne Seychellois
-sl: Outamba-Kilimi National Park|Bunce Island|Tiwai Island|Banana Islands
-sg: Gardens by the Bay|Marina Bay Sands|Singapore Botanic Gardens|Sentosa
-bq-se: The Quill (volcano)|Fort Oranje (Sint Eustatius)
-sx: Maho Beach|Fort Amsterdam (Sint Maarten)|Philipsburg, Sint Maarten
-sk: Spiš Castle|Bratislava Castle|High Tatras|Bojnice Castle
-si: Lake Bled|Postojna Cave|Predjama Castle|Škocjan Caves
-sb: East Rennell|Marovo Lagoon|Tetepare Island|Tenaru Falls
-so: Laas Geel|Arba'a Rukun Mosque|Mogadishu|Berbera
-za: *Table Mountain|Kruger National Park|Robben Island|Blyde River Canyon Nature Reserve
-kr: Gyeongbokgung|*Jeju Island|*Bulguksa|Bukchon Hanok Village
-ss: Boma National Park|Nimule National Park|Sudd|Bandingilo National Park
-es: Alhambra|Sagrada Família|Mosque–Cathedral of Córdoba|*Museo del Prado
-lk: Sigiriya|*Temple of the Tooth|Yala National Park|*Galle Fort
-sd: Meroë|Jebel Barkal|Dinder National Park|*Pyramids of Meroë
-sr: Central Suriname Nature Reserve|Saint Peter and Paul Cathedral, Paramaribo|Brownsberg Nature Park|Fort Zeelandia (Paramaribo)
-sj: Svalbard Global Seed Vault|Pyramiden|Ny-Ålesund|Beerenberg
-se: Vasa Museum|Gamla Stan|Icehotel (Jukkasjärvi)|*Visby
-ch: Matterhorn|Chillon Castle|Jungfraujoch|Kapellbrücke
-sy: *Umayyad Mosque|Krak des Chevaliers|Palmyra|*Citadel of Aleppo
-tw: Taipei 101|Taroko National Park|Sun Moon Lake|National Palace Museum
-tj: Iskanderkul|M41 highway=Pamir Highway|Karakul (Tajikistan)|Fann Mountains
-tz: Mount Kilimanjaro|Serengeti National Park|Stone Town|Ngorongoro Conservation Area
-th: Grand Palace|Ayutthaya Historical Park|Phi Phi Islands|Wat Rong Khun
-tg: Koutammakou|Togoville|Kpalimé|Fazao Malfakassa National Park
-tk: Fakaofo|Nukunonu|Atafu
-to: Haʻamonga ʻa Maui|Vavaʻu|Royal Palace, Tonga|ʻEua
-tt: Maracas Bay|Buccoo Reef|Caroni Swamp|Pitch Lake
-sh-ta: Edinburgh of the Seven Seas|Queen Mary's Peak|Gough Island
-tn: *Carthage|Amphitheatre of El Jem|Sidi Bou Said|Medina of Tunis
-tr: Hagia Sophia|*Cappadocia|*Pamukkale|Ephesus
-tm: Darvaza gas crater|Merv|Konye-Urgench|Nisa, Turkmenistan
-tc: Providenciales|Grand Turk Island|Conch Bar Caves|Middle Caicos
-tv: Funafuti Conservation Area|Funafala|Nanumea
-ug: Bwindi Impenetrable National Park|Murchison Falls|Rwenzori Mountains National Park|Queen Elizabeth National Park
-ua: Saint Sophia Cathedral, Kyiv|Kyiv Pechersk Lavra|*Lviv|Potemkin Stairs
-ae: Burj Khalifa|Sheikh Zayed Grand Mosque|Louvre Abu Dhabi|Jebel Jais
-gb: Stonehenge|Tower of London|*Edinburgh Castle|Giant's Causeway
-us: *Grand Canyon|Statue of Liberty|Yellowstone National Park|Golden Gate Bridge
-uy: *Colonia del Sacramento|Punta del Este|Cabo Polonio|Palacio Salvo
-vi: Virgin Islands National Park|Buck Island Reef National Monument|Magens Bay|Christiansted National Historic Site
-uz: *Registan|Itchan Kala|*Po-i-Kalyan|*Shah-i-Zinda
-vu: Mount Yasur|Espiritu Santo|SS President Coolidge|Efate
-va: *St. Peter's Basilica|*Sistine Chapel|*Vatican Museums|*Gardens of Vatican City
-ve: *Angel Falls|*Mount Roraima|Los Roques Archipelago|Médanos de Coro National Park
-vn: Hạ Long Bay|Hội An Ancient Town|Phong Nha–Kẻ Bàng National Park|*Imperial City of Huế
-gb-wls: *Conwy Castle|Snowdon|*Caernarfon Castle|Portmeirion
-wf: Lake Lalolalo|Talietumu|Cathedral of Our Lady of the Assumption, Mata-Utu
-eh: Laayoune|Dakhla, Western Sahara|Smara
-ye: Socotra|Old City of Sana'a|Shibam|Dar al-Hajar
-zm: Victoria Falls|South Luangwa National Park|Lower Zambezi National Park|Lake Kariba
-zw: Victoria Falls|Great Zimbabwe|Hwange National Park|Matobo National Park
+af: Band-e Amir National Park #n|Minaret of Jam #rc|Herat Citadel #c|Bamyan #rc
+ax: Kastelholm Castle #c|Pommern (ship) #u
+al: *Berat #oc|*Gjirokastër #oc|Butrint #oc|Albanian Riviera #n
+dz: Casbah of Algiers #oc|Tassili n'Ajjer #nc|Timgad #c|Djémila #c
+as: National Park of American Samoa #n|Ofu-Olosega #n|Rainmaker Mountain #n
+ad: Madriu-Perafita-Claror Valley #n|Vallnord #n|Casa de la Vall #c|Sant Joan de Caselles #r
+ao: Kalandula Falls #n|Mussulo #n|Fortress of São Miguel #c|Iona National Park #n
+ai: Prickly Pear Cays #n|Sandy Ground, Anguilla #no|Scrub Island, Anguilla #n
+ag: Nelson's Dockyard #c|Shirley Heights #nc|Codrington Lagoon #n|Devil's Bridge (Antigua and Barbuda) #n
+ar: *Iguazu Falls #n|*Perito Moreno Glacier #n|La Recoleta Cemetery #c|Quebrada de Humahuaca #n
+am: Lake Sevan #n|Garni Temple #rc|*Geghard #r|Tatev Monastery #r
+aw: Eagle Beach #n|Arikok National Park #n|California Lighthouse #l|Oranjestad #o
+sh-ac: Green Mountain #n|Georgetown, Ascension Island #o
+au: Great Barrier Reef #n|Sydney Opera House #l|*Uluru #n|Great Ocean Road #n
+at: *Schönbrunn Palace #c|*Hallstatt #o|Hohensalzburg Fortress #c|Grossglockner High Alpine Road #n
+az: Old City (Baku) #o|Gobustan State Historical and Cultural Reserve #nc|Yanar Dagh #n|Shaki, Azerbaijan #o
+pt-20: Lagoa das Sete Cidades #n|*Mount Pico #n|Furnas #n|*Angra do Heroísmo #o
+bs: Exuma #n|Lucayan National Park #n|Dean's Blue Hole #n|Andros, The Bahamas #n
+bh: Qal'at al-Bahrain #c|Bahrain National Museum #u|Tree of Life (Bahrain) #n|Al Fateh Grand Mosque #r
+bd: *Sundarbans #n|Cox's Bazar Beach #n|Lalbagh Fort #c|*Sixty Dome Mosque #r
+bb: Bridgetown #o|Harrison's Cave #n|Bathsheba, Barbados #no|Carlisle Bay, Barbados #n
+es-pv: Guggenheim Museum Bilbao #ul|Gaztelugatxe #nr|Beach of La Concha #n|Vizcaya Bridge #l
+by: Mir Castle Complex #c|Nesvizh Castle #c|Belovezhskaya Pushcha National Park #n|Brest Fortress #c
+be: Grand-Place #o|*Bruges #o|Gravensteen #c|Atomium #l
+bz: Great Blue Hole #n|*Caracol #c|Belize Barrier Reef #n|Actun Tunichil Muknal #n
+bj: Ganvie #o|Royal Palaces of Abomey #c|Pendjari National Park #n|Ouidah #or
+bm: Horseshoe Bay, Bermuda #n|*St. George's, Bermuda #o|Crystal Cave, Bermuda #n|Royal Naval Dockyard, Bermuda #c
+bt: Paro Taktsang #nr|Punakha Dzong #rc|Dochula Pass #n|Buddha Dordenma statue #r
+bo: Salar de Uyuni #n|Lake Titicaca #n|Tiwanaku #c|Madidi National Park #n
+bq-bo: Bonaire National Marine Park #n|Washington Slagbaai National Park #n|Klein Bonaire #n
+ba: *Stari Most #ol|Baščaršija #o|Kravica (waterfall) #n|Jajce #o
+bw: Okavango Delta #n|Chobe National Park #n|Tsodilo #nc|Makgadikgadi Pan #n
+br: *Christ the Redeemer (statue) #rl|*Iguazu Falls #n|Lençóis Maranhenses National Park #n|Historic Center of Salvador #o
+vg: The Baths #n|Anegada #n|Jost Van Dyke #n|Norman Island #n
+bn: Omar Ali Saifuddien Mosque #r|Kampong Ayer #o|Ulu Temburong National Park #n|Istana Nurul Iman #c
+bg: Rila Monastery #r|Nesebar #o|Saint Alexander Nevsky Cathedral, Sofia #r|Plovdiv #o
+bf: Ruins of Loropéni #c|Grand Mosque of Bobo-Dioulasso #r|Arli National Park #n|W National Park #n
+bi: Rusizi National Park #n|Kibira National Park #n|Lake Tanganyika #n|Ruvubu National Park #n
+kh: Angkor Wat #rc|*Bayon #rc|Royal Palace of Cambodia #c|Koh Rong #n
+cm: Mount Cameroon #n|Waza National Park #n|Kribi #no|Foumban #oc
+ca: Niagara Falls #n|*Banff National Park #n|Old Quebec #o|CN Tower #l
+ic: *Teide #n|Timanfaya National Park #n|Maspalomas Dunes #n|Garajonay National Park #n
+cv: Pico do Fogo #n|Cidade Velha #o|Santa Maria, Cape Verde #no|Santo Antão, Cape Verde #n
+es-ct: Sagrada Família #rl|Montserrat (mountain) #n|Park Güell #l|Costa Brava #n
+ky: Seven Mile Beach, Grand Cayman #n|Stingray City, Grand Cayman #n|Cayman Turtle Centre #n|Little Cayman #n
+cf: *Dzanga-Sangha Special Reserve #n|Boali #n|Manovo-Gounda St. Floris National Park #n
+td: Ennedi Plateau #n|Lakes of Ounianga #n|Zakouma National Park #n|Lake Chad #n
+cl: Torres del Paine National Park #n|*Easter Island #nc|Atacama Desert #n|*Valparaíso #o
+cn: *Great Wall of China #c|Forbidden City #c|*Terracotta Army #cu|*Zhangjiajie National Forest Park #n
+cx: Christmas Island National Park #n|Flying Fish Cove #no
+cc: North Keeling #n|Direction Island, Cocos (Keeling) Islands #n|Home Island #no
+co: *Cartagena, Colombia #o|Cocora Valley #n|Tayrona National Natural Park #n|Salt Cathedral of Zipaquirá #r
+km: Mount Karthala #n|Mohéli National Park #n|Moroni, Comoros #o
+ck: Aitutaki #n|Muri Lagoon #n|Te Rua Manga #n|Rarotonga #n
+cr: Arenal Volcano #n|Monteverde Cloud Forest Reserve #n|Manuel Antonio National Park #n|Tortuguero National Park #n
+hr: Plitvice Lakes National Park #n|*Walls of Dubrovnik #oc|Diocletian's Palace #c|Pula Arena #c
+cu: Old Havana #o|Viñales Valley #n|*Trinidad, Cuba #o|Varadero #n
+cw: *Willemstad #o|Queen Emma Bridge #l|Christoffelpark #n|Hato Caves #n
+cy: *Kourion #c|Tombs of the Kings (Paphos) #c|Kyrenia Castle #c|Troodos Mountains #n
+cz: *Charles Bridge #ol|*Prague Castle #c|*Český Krumlov #o|Karlštejn #c
+dk: Tivoli Gardens #l|Nyhavn #o|Kronborg #c|Møns Klint #n
+dj: Lake Assal (Djibouti) #n|Lake Abbe #n|Day Forest National Park #n|Moucha Island #n
+dm: *Boiling Lake #n|Morne Trois Pitons National Park #n|Trafalgar, Dominica #no|Scotts Head, Dominica #no
+do: Ciudad Colonial (Santo Domingo) #o|Punta Cana #n|Los Haitises National Park #n|Saona Island #n
+cd: Virunga National Park #n|Mount Nyiragongo #n|Lola ya Bonobo #n|Inga Falls #n
+tl: Atauro #n|Jaco Island #n|Cristo Rei of Dili #rl|Tatamailau #n
+ec: Galápagos Islands #n|Historic Center of Quito #o|Cotopaxi #n|*Cuenca, Ecuador #o
+eg: *Giza pyramid complex #c|Karnak #rc|*Valley of the Kings #c|Abu Simbel #c
+sv: Joya de Cerén #c|Santa Ana Volcano #n|Coatepeque Caldera #n|Suchitoto #o
+gb-eng: Stonehenge #c|Tower of London #c|Lake District #n|*Roman Baths (Bath) #cu
+gq: St. Elizabeth's Cathedral, Malabo #r|Pico Basilé #n|Monte Alén National Park #n|Annobón #n
+er: *Asmara #o|Dahlak Archipelago #n|Massawa #o|Qohaito #c
+ee: Tallinn Old Town #o|Lahemaa National Park #n|Saaremaa #n|Kuressaare Castle #c
+sz: Hlane Royal National Park #n|Mlilwane Wildlife Sanctuary #n|Sibebe #n|Malolotja National Park #n
+et: Rock-Hewn Churches, Lalibela #rc|Simien Mountains National Park #n|Danakil Depression #n|Fasil Ghebbi #c
+fk: Volunteer Point #n|Stanley, Falkland Islands #o|Sea Lion Island #n|West Point Island #n
+fo: Gásadalur #no|Mykines, Mykines #no|Sørvágsvatn #n|Tórshavn #o
+fj: Mamanuca Islands #n|Yasawa Islands #n|*Levuka #o|Sigatoka Sand Dunes #n
+fi: Suomenlinna #c|Santa Claus Village #l|Temppeliaukio Church #r|Olavinlinna #c
+fr: *Eiffel Tower #l|*Mont-Saint-Michel #roc|Palace of Versailles #cu|Pont du Gard #c
+gf: Salvation Islands #n|Guiana Space Centre #l|Kaw-Roura Marshland Nature Reserve #n|Devil's Island #nc
+pf: Bora Bora #n|Moʼorea=Moorea #n|Taputapuatea marae #rc|Rangiroa #n
+ga: Loango National Park #n|*Lopé National Park #n|Ivindo National Park #n|Pongara National Park #n
+es-ga: Santiago de Compostela Cathedral #r|As Catedrais beach #n|Tower of Hercules #c|Cíes Islands #n
+gm: Kunta Kinteh Island #nc|*Senegambian stone circles #c|Abuko Nature Reserve #n|Arch 22 #l
+ge: Old Tbilisi #o|Gergeti Trinity Church #nr|Svaneti #no|Vardzia #rc
+de: Brandenburg Gate #l|Neuschwanstein Castle #c|Cologne Cathedral #r|Miniatur Wunderland #u
+gh: Cape Coast Castle #c|Kakum National Park #n|Mole National Park #n|Elmina Castle #c
+gi: Rock of Gibraltar #n|St. Michael's Cave #n|Europa Point #n|Great Siege Tunnels #c
+gr: Acropolis of Athens #c|Santorini #n|Meteora #nr|*Delphi #c
+gl: Ilulissat Icefjord #n|Northeast Greenland National Park #n|Disko Island #n|Hvalsey Church #rc
+gd: Carriacou #n|Molinere Underwater Sculpture Park #nu|Fort George, Grenada #c
+gp: La Grande Soufrière #n|Guadeloupe National Park #n|Îles des Saintes #n|Carbet Falls #n
+gu: Two Lovers Point #n|Tumon, Guam #n|War in the Pacific National Historical Park #nc|Fort Nuestra Señora de la Soledad #c
+gt: *Tikal #c|Antigua Guatemala #o|Lake Atitlán #n|Semuc Champey #n
+gg: Castle Cornet #c|Sark #n|Herm #n|Little Chapel #r
+gn: Mount Nimba Strict Nature Reserve #n|Fouta Djallon #n|Îles de Los #n|Grand Mosque of Conakry #r
+gw: Bijagós Islands #n|Orango National Park #n|Cacheu #oc|Fortaleza de São José da Amura #c
+gy: Kaieteur Falls #n|Iwokrama Forest #n|St. George's Cathedral, Georgetown #r|Shell Beach, Guyana #n
+ht: Citadelle Laferrière #c|Sans-Souci Palace #c|Labadee #n|Bassin-Bleu #n
+hn: Copán #c|Roatán #n|Pico Bonito National Park #n|Lake Yojoa #n
+hk: Victoria Peak #nl|The Big Buddha (Hong Kong)=Tian Tan Buddha #rl|Star Ferry #l|Wong Tai Sin Temple (Hong Kong) #r
+hu: *Hungarian Parliament Building #l|Széchenyi thermal bath #l|Lake Balaton #n|*Fisherman's Bastion #cl
+is: Blue Lagoon (geothermal spa) #n|Gullfoss #n|Jökulsárlón #n|Þingvellir #n
+in: Taj Mahal #c|Amber Fort #c|Varanasi #or|Kerala backwaters #n
+id: Borobudur #rc|Bali #nr|Komodo National Park #n|Mount Bromo #n
+ir: Persepolis #c|Naqsh-e Jahan Square #o|Nasir-ol-Molk Mosque #r|Golestan Palace #c
+iq: *Ziggurat of Ur #rc|*Babylon #c|Imam Husayn Shrine #r|Hatra #c
+ie: Cliffs of Moher #n|Skellig Michael #nr|Book of Kells #u|Rock of Cashel #rc
+im: Laxey Wheel #l|Castle Rushen #c|Calf of Man #n|Snaefell Mountain Railway #nl
+il: Caesarea Maritima #c|Masada #c|*Baháʼí World Centre #rl|Dead Sea #n
+it: *Colosseum #c|Venice #o|*Pompeii #c|*Leaning Tower of Pisa #rl
+ci: Basilica of Our Lady of Peace #r|Taï National Park #n|Grand-Bassam #o|Comoé National Park #n
+jm: Dunn's River Falls #n|*Blue Mountains (Jamaica) #n|Bob Marley Museum #u|Negril #n
+jp: Mount Fuji #n|Fushimi Inari-taisha #r|Hiroshima Peace Memorial #l|Himeji Castle #c
+je: Mont Orgueil #c|Jersey Zoo #n|Elizabeth Castle #c|La Hougue Bie #cu
+jo: Petra #c|Wadi Rum #n|Jerash #c|Dead Sea #n
+kz: Charyn Canyon #n|Big Almaty Lake #n|Mausoleum of Khoja Ahmed Yasawi #r|Baiterek (monument) #l
+ke: Maasai Mara #n|*Mount Kenya #n|Lamu #o|Amboseli National Park #n
+ki: Phoenix Islands Protected Area #n|Kiritimati #n|Tarawa #n|Abaiang #n
+xk: Visoki Dečani #r|Gračanica Monastery #r|Prizren Fortress #c|Rugova Canyon #n
+iq-kr: Citadel of Erbil #oc|Lalish #r|Amedi #o|Rawandiz #no
+kw: Kuwait Towers #l|Failaka Island #n|Grand Mosque of Kuwait #r|Souq Al-Mubarakiya #o
+kg: Issyk-Kul #n|Ala-Too Square #l|Song-Köl #n|Burana Tower #c
+la: Luang Prabang #or|Kuang Si Falls #n|Pha That Luang #r|*Vat Phou #rc
+lv: *House of the Blackheads (Riga) #ol|Gauja National Park #n|Rundāle Palace #c|Jūrmala #no
+lb: Baalbek #c|Jeita Grotto #n|Byblos #oc|Cedars of God #n
+ls: Maletsunyane Falls #n|Thaba Bosiu #nc|Sehlabathebe National Park #n|Katse Dam #l
+lr: Sapo National Park #n|Providence Island, Liberia #nc|Robertsport #no|Lake Piso #n
+ly: Leptis Magna #c|*Sabratha #c|Ghadames #o|Cyrene, Libya #c
+li: Vaduz Castle #c|Gutenberg Castle #c|Malbun #n|Kunstmuseum Liechtenstein #u
+lt: Trakai Island Castle #c|Hill of Crosses #r|Curonian Spit #n|Vilnius Old Town #o
+lu: *Bock (Luxembourg) #c|Vianden Castle #c|Little Switzerland (Luxembourg)=Mullerthal, Little Switzerland #n|Notre-Dame Cathedral, Luxembourg #r
+mo: Ruins of Saint Paul's #rc|Senado Square #o|A-Ma Temple #r|Macau Tower #l
+mg: Avenue of the Baobabs #n|*Tsingy de Bemaraha National Park #n|Nosy Be #n|Isalo National Park #n
+pt-30: Laurisilva of Madeira #n|Cabo Girão #n|Pico Ruivo #n|Porto Santo Island #n
+mw: *Lake Malawi #n|Mulanje Massif #n|Liwonde National Park #n|Nyika National Park #n
+my: Petronas Towers #l|Batu Caves #nr|Kinabalu Park #n|George Town, Penang #o
+mv: Malé Friday Mosque #r|Baa Atoll #n|Maafushi (Kaafu Atoll) #n|Hulhumalé #n
+ml: *Great Mosque of Djenné #r|Timbuktu #or|Bandiagara Escarpment #no|Tomb of Askia #rc
+mt: Valletta #o|Mdina #o|Ħal Saflieni Hypogeum #c|Comino #n
+mh: Bikini Atoll #n|Laura, Marshall Islands #n|Arno Atoll #n|Mili Atoll #n
+mq: *Mount Pelée #n|Balata Garden #n|Saint-Pierre, Martinique #oc|Diamond Rock #n
+mr: Banc d'Arguin National Park #n|*Chinguetti #o|Richat Structure #n|*Ouadane #o
+mu: Le Morne Brabant #n|Chamarel #n|Black River Gorges National Park #n|Sir Seewoosagur Ramgoolam Botanical Garden #n
+yt: Mamoudzou #o|Mayotte Marine Natural Park #n|Mtsamboro #n
+mx: Chichen Itza #c|Teotihuacan #c|Palenque #c|Frida Kahlo Museum #u
+fm: Nan Madol #c|Chuuk Lagoon #n|Yap #n|Kosrae #n
+md: Old Orhei #rc|Mileștii Mici (winery) #l|Soroca Fort #c|Cricova (winery) #l
+mc: Monte Carlo Casino #l|Oceanographic Museum of Monaco #u|Prince's Palace of Monaco #c|Jardin Exotique de Monaco #n
+mn: Gobi Desert #n|Lake Khövsgöl #n|*Erdene Zuu Monastery #r|Equestrian statue of Genghis Khan #l
+me: *Kotor #o|*Durmitor #n|Ostrog Monastery #r|Sveti Stefan #no
+ms: Soufrière Hills #n|Montserrat Volcano Observatory #n
+ma: *Jemaa el-Fnaa #o|Hassan II Mosque #r|Chefchaouen #o|Aït Benhaddou #oc
+mz: Island of Mozambique #o|Bazaruto Archipelago #n|Gorongosa National Park #n|Maputo National Park #n
+mm: Bagan #rc|Shwedagon Pagoda #r|Inle Lake #n|Kyaiktiyo Pagoda #r
+na: Sossusvlei #n|Etosha National Park #n|Fish River Canyon #n|Skeleton Coast #n
+nr: Buada Lagoon #n|Command Ridge #nc|Anibare Bay #n
+np: *Mount Everest #n|Boudha Stupa #r|Chitwan National Park #n|Pashupatinath Temple #r
+nl: Rijksmuseum #u|*Kinderdijk #l|Keukenhof #n|Canals of Amsterdam #o
+nc: Voh #n|Isle of Pines (island) #n|Jean-Marie Tjibaou Cultural Centre #u|New Caledonian barrier reef #n
+nz: *Milford Sound #n|Hobbiton Movie Set #l|Tongariro National Park #n|Waitomo Glowworm Cave #n
+ni: Ometepe #n|Granada, Nicaragua #o|León Cathedral, Nicaragua #r|Masaya Volcano #n
+ne: *Aïr Mountains #n|*Agadez Mosque #r|W National Park #n|Ténéré #n
+ng: Zuma Rock #n|Yankari Game Reserve #n|Osun-Osogbo #nr|Olumo Rock #n
+nu: Mutalau #no|Hakupu #no|Alofi #o
+nf: *Kingston, Norfolk Island #oc|Norfolk Island National Park #n|Phillip Island (Norfolk Island) #n
+kp: Mount Kumgang #n|Juche Tower #l|Mount Paektu #n|Kumsusan Palace of the Sun #l
+mk: *Lake Ohrid #n|Matka Canyon #n|*Church of St. John at Kaneo #r|Skopje Fortress #c
+gb-nir: Giant's Causeway #n|Titanic Belfast #u|Carrick-a-Rede Rope Bridge #nl|Derry city walls #oc
+mp: Mañagaha #n|Banzai Cliff #nc|House of Taga #c|Mount Tapochau #n
+no: Geirangerfjord #n|Preikestolen #n|Bryggen #o|Lofoten #no
+om: Sultan Qaboos Grand Mosque #r|Nizwa Fort #c|Jebel Akhdar (Oman) #n|Sharqiya Sands #n
+pk: Badshahi Mosque #r|Hunza Valley #n|Mohenjo-daro #c|Lahore Fort #c
+pw: *Rock Islands #n|*Jellyfish Lake #n|Babeldaob #n|Peleliu #nc
+ps: Church of the Nativity #r|Cave of the Patriarchs #r|Tell es-Sultan #c|Mar Saba #r
+pa: Panama Canal #l|Casco Viejo, Panama #o|San Blas Islands #n|Bocas del Toro Archipelago #n
+pg: Kokoda Track #n|Mount Wilhelm #n|Kuk Swamp #c|Sepik #n
+py: Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue #rc|Itaipu Dam #l|National Pantheon of the Heroes #r|Ypacaraí Lake #n
+pe: Machu Picchu #nc|Nazca lines #c|Vinicunca #n|Colca Canyon #n
+ph: Chocolate Hills #n|Banaue Rice Terraces #n|Boracay #n|Puerto Princesa Subterranean River National Park #n
+pn: Henderson Island (Pitcairn Islands) #n|Adamstown, Pitcairn Islands #o|Bounty Bay #n
+pl: *Wawel Castle #c|Wieliczka Salt Mine #l|Malbork Castle #c|Morskie Oko #n
+pt: Belém Tower #c|*Pena Palace #c|*Dom Luís I Bridge #l|Algarve #n
+pr: Old San Juan #o|El Yunque National Forest #n|Castillo San Felipe del Morro #c|Vieques, Puerto Rico #n
+qa: Museum of Islamic Art, Doha #u|Souq Waqif #o|Zubarah #c|Khor Al Adaid #n
+cg: Odzala-Kokoua National Park #n|Nouabalé-Ndoki National Park #n|Conkouati-Douli National Park #n
+re: *Piton de la Fournaise #n|*Mafate #n|*Piton des Neiges #n|*Cilaos #no
+ro: Bran Castle #c|Churches of Moldavia #r|Peleș Castle #c|Transfăgărășan #nl
+ru: Red Square #ol|*Hermitage Museum #u|Lake Baikal #n|*Saint Basil's Cathedral #r
+rw: *Volcanoes National Park #n|Nyungwe Forest #n|Kigali Genocide Memorial #u|Akagera National Park #n
+bl: Gustavia #o|Saint-Jean, Saint Barthélemy #n|Fort Karl #c
+sh-hl: Longwood House #cu|Jacob's Ladder (Saint Helena) #l|Diana's Peak #n|Jamestown, Saint Helena #o
+kn: Brimstone Hill Fortress National Park #c|Nevis Peak #n|St. Kitts Scenic Railway #l|Basseterre #o
+lc: Pitons (Saint Lucia) #n|Pigeon Island (Saint Lucia) #n|Marigot Bay #n|Sulphur Springs, Saint Lucia #n
+mf: Fort Louis (Saint Martin) #c|Pic Paradis #n|Marigot, Saint Martin #o
+pm: Île-aux-Marins #n|Saint-Pierre, Saint Pierre and Miquelon #oc|Miquelon-Langlade #n
+vc: Tobago Cays #n|La Soufrière (Saint Vincent) #n|Mustique #n|Bequia #n
+ws: Savaiʻi #n|Robert Louis Stevenson Museum #u|Lalomanu #n|Alofaaga Blowholes #n
+sm: *Guaita #c|*Monte Titano #n|*Palazzo Pubblico (San Marino) #c|*Basilica di San Marino #r
+st: Pico Cão Grande #n|*Parque Natural Obô de São Tomé #n|Príncipe #n|São Sebastião Museum #cu
+sa: Hegra #c|*Diriyah #oc|Al Masmak Palace #c|Al-Balad, Jeddah #o
+gb-sct: *Edinburgh Castle #c|Loch Ness #n|Isle of Skye #n|Skara Brae #c
+sn: Gorée #oc|Lake Retba #n|African Renaissance Monument #l|Niokolo-Koba National Park #n
+rs: Belgrade Fortress #c|Church of Saint Sava #r|Studenica Monastery #r|Đavolja Varoš #n
+sc: Vallée de Mai #n|Anse Source d'Argent #n|Aldabra #n|Morne Seychellois #n
+sl: Outamba-Kilimi National Park #n|Bunce Island #c|Tiwai Island #n|Banana Islands #n
+sg: Gardens by the Bay #nl|Marina Bay Sands #l|Singapore Botanic Gardens #n|Sentosa #n
+bq-se: The Quill (volcano) #n|Fort Oranje (Sint Eustatius) #c
+sx: Maho Beach #n|Fort Amsterdam (Sint Maarten) #c|Philipsburg, Sint Maarten #o
+sk: Spiš Castle #c|Bratislava Castle #c|High Tatras #n|Bojnice Castle #c
+si: Lake Bled #n|Postojna Cave #n|Predjama Castle #c|Škocjan Caves #n
+sb: East Rennell #n|Marovo Lagoon #n|Tetepare Island #n|Tenaru Falls #n
+so: Laas Geel #c|Arba'a Rukun Mosque #r|Mogadishu #o|Berbera #o
+za: *Table Mountain #n|Kruger National Park #n|Robben Island #cu|Blyde River Canyon Nature Reserve #n
+kr: Gyeongbokgung #c|*Jeju Island #n|*Bulguksa #r|Bukchon Hanok Village #o
+ss: Boma National Park #n|Nimule National Park #n|Sudd #n|Bandingilo National Park #n
+es: Alhambra #c|Sagrada Família #rl|Mosque–Cathedral of Córdoba #rc|*Museo del Prado #u
+lk: Sigiriya #nc|*Temple of the Tooth #r|Yala National Park #n|*Galle Fort #c
+sd: Meroë #c|Jebel Barkal #nc|Dinder National Park #n|*Pyramids of Meroë #c
+sr: Central Suriname Nature Reserve #n|Saint Peter and Paul Cathedral, Paramaribo #r|Brownsberg Nature Park #n|Fort Zeelandia (Paramaribo) #c
+sj: Svalbard Global Seed Vault #l|Pyramiden #o|Ny-Ålesund #o|Beerenberg #n
+se: Vasa Museum #u|Gamla Stan #o|Icehotel (Jukkasjärvi) #l|*Visby #o
+ch: Matterhorn #n|Chillon Castle #c|Jungfraujoch #n|Kapellbrücke #ol
+sy: *Umayyad Mosque #r|Krak des Chevaliers #c|Palmyra #c|*Citadel of Aleppo #c
+tw: Taipei 101 #l|Taroko National Park #n|Sun Moon Lake #n|National Palace Museum #u
+tj: Iskanderkul #n|M41 highway=Pamir Highway #n|Karakul (Tajikistan) #n|Fann Mountains #n
+tz: Mount Kilimanjaro #n|Serengeti National Park #n|Stone Town #o|Ngorongoro Conservation Area #n
+th: Grand Palace #rc|Ayutthaya Historical Park #rc|Phi Phi Islands #n|Wat Rong Khun #r
+tg: Koutammakou #o|Togoville #or|Kpalimé #o|Fazao Malfakassa National Park #n
+tk: Fakaofo #n|Nukunonu #n|Atafu #n
+to: Haʻamonga ʻa Maui #c|Vavaʻu #n|Royal Palace, Tonga #c|ʻEua #n
+tt: Maracas Bay #n|Buccoo Reef #n|Caroni Swamp #n|Pitch Lake #n
+sh-ta: Edinburgh of the Seven Seas #o|Queen Mary's Peak #n|Gough Island #n
+tn: *Carthage #c|Amphitheatre of El Jem #c|Sidi Bou Said #o|Medina of Tunis #o
+tr: Hagia Sophia #r|*Cappadocia #nc|*Pamukkale #n|Ephesus #c
+tm: Darvaza gas crater #n|Merv #c|Konye-Urgench #c|Nisa, Turkmenistan #c
+tc: Providenciales #n|Grand Turk Island #n|Conch Bar Caves #n|Middle Caicos #n
+tv: Funafuti Conservation Area #n|Funafala #n|Nanumea #n
+ug: Bwindi Impenetrable National Park #n|Murchison Falls #n|Rwenzori Mountains National Park #n|Queen Elizabeth National Park #n
+ua: Saint Sophia Cathedral, Kyiv #r|Kyiv Pechersk Lavra #r|*Lviv #o|Potemkin Stairs #l
+ae: Burj Khalifa #l|Sheikh Zayed Grand Mosque #r|Louvre Abu Dhabi #ul|Jebel Jais #n
+gb: Stonehenge #c|Tower of London #c|*Edinburgh Castle #c|Giant's Causeway #n
+us: *Grand Canyon #n|Statue of Liberty #l|Yellowstone National Park #n|Golden Gate Bridge #l
+uy: *Colonia del Sacramento #o|Punta del Este #no|Cabo Polonio #n|Palacio Salvo #l
+vi: Virgin Islands National Park #n|Buck Island Reef National Monument #n|Magens Bay #n|Christiansted National Historic Site #oc
+uz: *Registan #rc|Itchan Kala #o|*Po-i-Kalyan #r|*Shah-i-Zinda #rc
+vu: Mount Yasur #n|Espiritu Santo #n|SS President Coolidge #n|Efate #n
+va: *St. Peter's Basilica #r|*Sistine Chapel #ru|*Vatican Museums #u|*Gardens of Vatican City #n
+ve: *Angel Falls #n|*Mount Roraima #n|Los Roques Archipelago #n|Médanos de Coro National Park #n
+vn: Hạ Long Bay #n|Hội An Ancient Town #o|Phong Nha–Kẻ Bàng National Park #n|*Imperial City of Huế #c
+gb-wls: *Conwy Castle #c|Snowdon #n|*Caernarfon Castle #c|Portmeirion #o
+wf: Lake Lalolalo #n|Talietumu #c|Cathedral of Our Lady of the Assumption, Mata-Utu #r
+eh: Laayoune #o|Dakhla, Western Sahara #no|Smara #o
+ye: Socotra #n|Old City of Sana'a #o|Shibam #o|Dar al-Hajar #c
+zm: Victoria Falls #n|South Luangwa National Park #n|Lower Zambezi National Park #n|Lake Kariba #n
+zw: Victoria Falls #n|Great Zimbabwe #c|Hwange National Park #n|Matobo National Park #n

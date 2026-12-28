@@ -6,6 +6,9 @@ places.txt lists English Wikipedia article titles per country ("Title=Name" show
 World Heritage site that Wikidata does not label as one). Each is looked up on Wikidata
 (https://query.wikidata.org) for its description and World Heritage status, and to check that it
 exists and lies in the right country. Anything doubtful is printed.
+
+The letters after "#" say what kind of place or landscape it is, for the suggested scores. They are
+listed under TASTES in ../app.js. No letters means it fits none of them.
 """
 import json, os, re, subprocess, sys
 
@@ -50,11 +53,12 @@ def label(title):
 
 if __name__ == '__main__':
     places, landscapes = read('places.txt'), read('landscapes.txt')
-    found = look_up(sorted({t.lstrip('*').split('=')[0] for ts in places.values() for t in ts}))
+    found = look_up(sorted({re.split('=| #', t.lstrip('*'))[0] for ts in places.values() for t in ts}))
     out = []
     for code, titles in places.items():
         rows = []
         for item in titles:
+            item, _, kinds = item.partition(' #')
             star, item = item.startswith('*'), item.lstrip('*')
             t, _, shown = item.partition('=')
             p = found.get(t)
@@ -67,11 +71,11 @@ if __name__ == '__main__':
                 print('DESCRIPTION?', code, '|', t, '|', p['about'])
             about = short(p['about'])
             heritage = p['heritage'] or star or re.search('(?<!tentative )world heritage', p['about'], re.I)
-            rows.append([shown or label(t), t, about, int(bool(heritage))])
+            rows.append([shown or label(t), t, about, int(bool(heritage)), kinds])
         out.append(f'  {json.dumps(code)}: {json.dumps(rows, ensure_ascii=False)}')
-    views = [f'  {json.dumps(c)}: {json.dumps(v, ensure_ascii=False)}' for c, v in landscapes.items()]
+    views = [f'  {json.dumps(c)}: {json.dumps([x.split(' #') for x in v], ensure_ascii=False)}' for c, v in landscapes.items()]
     with open(f'{HERE}/../places.js', 'w', encoding='utf8') as f:
         f.write('// Made by tools/make_places.py from places.txt and landscapes.txt. Do not edit by hand.\n'
-                '// [name, English Wikipedia article, description, 1 if World Heritage]\n'
+                '// [name, English Wikipedia article, description, 1 if World Heritage, kinds]; [landscape, kinds]\n'
                 'const PLACES = {\n' + ',\n'.join(out) + ',\n};\n\nconst LANDSCAPES = {\n' + ',\n'.join(views) + ',\n};\n')
     print(len(found), 'places found')

@@ -106,16 +106,16 @@ const FACT = [
     return { value: high[m], rain: rain[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
   },
   function beauty(code) {
-    return { short: 'scenery', panel: () => [
+    return { short: 'scenery', kinds: LANDSCAPES[code].map(([, kinds]) => kinds), panel: () => [
       el('strong', { textContent: 'Main landscapes' }),
-      el('ul', { className: 'views' }, ...LANDSCAPES[code].map(text => el('li', { textContent: text }))),
+      el('ul', { className: 'views' }, ...LANDSCAPES[code].map(([text, kinds]) => el('li', { textContent: text, className: state.advise && isLiked(3, kinds) ? 'liked' : '' }))),
     ] };
   },
   function special(code) {
     const places = PLACES[code];
-    return { short: `${places.length} ${places.length === 1 ? 'idea' : 'ideas'}`, panel: () => [
+    return { short: `${places.length} ${places.length === 1 ? 'idea' : 'ideas'}`, kinds: places.map(p => p[4]), panel: () => [
       el('strong', { textContent: 'Some places to see' }),
-      el('ul', { className: 'places' }, ...places.map(([name, page, about, heritage]) => el('li', {},
+      el('ul', { className: 'places' }, ...places.map(([name, page, about, heritage, kinds]) => el('li', { className: state.advise && isLiked(4, kinds) ? 'liked' : '' },
         el('a', { href: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.replaceAll(' ', '_'))}`, target: '_blank', rel: 'noopener', textContent: name }),
         heritage ? el('b', { textContent: 'World Heritage' }) : '',
         about ? el('span', { textContent: about }) : ''))),
@@ -128,6 +128,35 @@ function factFor(row, c) {
 }
 
 /* ---------- suggested scores ---------- */
+// What people can say they like, per category. The letters are the kinds in places.js.
+const TASTES = {
+  3: { m: 'Mountains and canyons', b: 'Beaches and coast', f: 'Forests', w: 'Lakes and rivers', d: 'Deserts and savanna', g: 'Green hills and fields' },
+  4: { n: 'Nature', o: 'Old towns', c: 'Castles and ruins', r: 'Religious buildings', u: 'Museums', l: 'Landmarks' },
+};
+const likes = c => state.likes?.[c] ?? '';
+const isLiked = (c, kinds) => [...kinds].some(k => likes(c).includes(k));
+function likeBoxes(c, onpick) {
+  return el('div', { className: 'likes', role: 'group', 'aria-label': `What do you like? ${CATEGORIES[c]}` }, ...Object.entries(TASTES[c]).map(([k, name]) => {
+    const box = el('input', { type: 'checkbox', checked: likes(c).includes(k) });
+    box.dataset.kind = k;
+    box.onchange = () => {
+      state.likes = { ...state.likes, [c]: likes(c).replace(k, '') + (box.checked ? k : '') };
+      filled = [];
+      save(); paint(); onpick?.();
+    };
+    return el('label', {}, box, el('span', { textContent: name }));
+  }));
+}
+const inWords = list => list.length < 2 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list.at(-1)}`;
+// No match is a middling 3, not a 1: the short lists can't show everything a country has.
+function tasteAdvice(c, kinds) {
+  if (!likes(c)) return null;
+  const n = kinds.filter(k => isLiked(c, k)).length;
+  if (!n) return [3, 'nothing listed here matches what you like, but there may be more to see'];
+  const liked = Object.entries(TASTES[c]).filter(([k]) => likes(c).includes(k) && kinds.some(x => x.includes(k))).map(([, name]) => name.toLowerCase());
+  return [n === 1 ? 4 : 5, `you like ${inWords(liked)}`];
+}
+
 // Fixed rules, also explained at the bottom of the page. Each returns [score, reason].
 const ADVICE = [
   ({ value: km }) => km <= 1000 ? [5, 'it’s close by'] : km <= 2500 ? [4, 'it’s fairly close'] : km <= 5000 ? [3, 'it’s a medium distance']
@@ -141,12 +170,14 @@ const ADVICE = [
   },
 ];
 function adviceFor(row, c) {
-  if (!state.advise || !ADVICE[c]) return null;
+  if (!state.advise) return null;
   const fact = factFor(row, c);
+  if (fact?.kinds) return tasteAdvice(c, fact.kinds);
+  if (!ADVICE[c]) return null;
   return fact.value === undefined ? null : ADVICE[c](fact);
 }
 let filled = [];   // boxes just filled with suggestions, so that can be undone
-const unfilled = () => inPlay().flatMap(row => ADVICE.map((_, c) => ({ row, c, n: row.scores[c] === null ? adviceFor(row, c)?.[0] : null }))).filter(b => b.n);
+const unfilled = () => inPlay().flatMap(row => CATEGORIES.map((_, c) => ({ row, c, n: row.scores[c] === null ? adviceFor(row, c)?.[0] : null }))).filter(b => b.n);
 function fillSuggestions() {
   if (filled.length) {
     for (const { row, c, n } of filled) if (row.scores[c] === n) row.scores[c] = null;
@@ -162,6 +193,8 @@ function fillSuggestions() {
 }
 $('advise').onchange = e => { state.advise = e.target.checked; filled = []; save(); paint(); };
 $('fill').onclick = fillSuggestions;
+for (const c in TASTES) $(`likes-${c}`).append(el('b', { textContent: CATEGORIES[c] }), likeBoxes(c));
+if (!likes(3) && !likes(4)) $('likes').open = true;
 
 function fillSelect(select, first, choices, onpick) {
   select.append(new Option(first, ''), ...choices.map(([value, text]) => new Option(text, value)));
@@ -176,6 +209,7 @@ makeSelect.home($('home'));
 makeSelect.month($('month'));
 
 // The facts shown while scoring: this country in words, then all countries side by side
+const adviceLine = ([score, reason]) => el('div', { className: 'advice', textContent: `Suggested score: ${score}, because ${reason}.` });
 function factPanel(row, c) {
   const fact = factFor(row, c);
   if (!fact) return '';
@@ -184,11 +218,24 @@ function factPanel(row, c) {
     select.onchange = () => { pick(); drawAsk(); };
     return el('div', { className: 'facts' }, el('label', { htmlFor: 'ask-setting', textContent: fact.need === 'home' ? 'Where are you travelling from?' : 'When are you travelling?' }), select);
   }
-  if (fact.panel) return el('div', { className: 'facts' }, ...fact.panel());
+  if (fact.panel) {
+    const taste = adviceFor(row, c), panel = el('div', { className: 'facts' }, ...fact.panel());
+    if (taste) panel.append(adviceLine(taste));
+    else if (state.advise) panel.append(el('div', { className: 'advice', textContent: 'What do you like? Tick it to get a suggested score.' }));
+    if (state.advise && (!taste || ask.ticking)) {
+      ask.ticking = true;   // keep the boxes in view after the first tick
+      panel.append(likeBoxes(c, () => {
+        const kind = document.activeElement.dataset.kind;
+        drawAsk();
+        $('ask').querySelector(`[data-kind="${kind}"]`)?.focus();
+      }));
+    }
+    return panel;
+  }
   const all = inPlay().map(r => [r, factFor(r, c)]).filter(([, f]) => f.value !== undefined).sort((a, b) => a[1].value - b[1].value);
   const panel = el('div', { className: 'facts' }, el('strong', { textContent: fact.long }));
   const advice = adviceFor(row, c);
-  if (advice) panel.append(el('div', { className: 'advice', textContent: `Suggested score: ${advice[0]}, because ${advice[1]}.` }));
+  if (advice) panel.append(adviceLine(advice));
   if (all.length > 1) panel.append(el('ul', {}, ...all.map(([r, f]) =>
     el('li', { className: r === row ? 'this' : '' }, el('span', { textContent: r.name.trim() }), el('span', { textContent: f.extra ? `${f.short}, ${f.extra}` : f.short })))));
   return panel;
@@ -302,6 +349,8 @@ function paint() {
   $('mode-solo').checked = state.mode === 'solo';
   $('mode-vote').checked = state.mode === 'vote';
   $('advise').checked = !!state.advise;
+  $('likes').hidden = !state.advise;
+  for (const c in TASTES) for (const box of $(`likes-${c}`).querySelectorAll('input')) box.checked = likes(c).includes(box.dataset.kind);
   $('fill').hidden = !state.advise;
   $('fill').disabled = !filled.length && !unfilled().length;
   $('fill').textContent = filled.length ? 'Undo the suggested scores' : 'Use the suggested scores';

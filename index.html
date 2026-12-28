@@ -55,6 +55,12 @@
     <input id="people" inputmode="numeric" maxlength="2" aria-labelledby="people-label">
     <button type="button" id="more" aria-label="One person more">+</button>
   </div>
+  <details id="likes" hidden>
+    <summary>What do you like?</summary>
+    <p>Tick what you like, and beauty and special places get suggested scores too.</p>
+    <div id="likes-3"></div>
+    <div id="likes-4"></div>
+  </details>
 </form>
 
 <main>
@@ -82,7 +88,7 @@
     <p><b>Distance</b> is a straight line between the two capitals, or the city named when you score. City positions: <a href="https://www.geonames.org/">GeoNames</a>, CC BY 4.0.</p>
     <p><b>Cost</b> compares what households pay for everyday things like food, transport and restaurants, after exchanging money. Tourist prices can differ, and flights are not included. Source: <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI">World Bank price level index</a>, CC BY 4.0.</p>
     <p><b>Weather</b> is the average for 1991–2020 in the area around the capital, so it can be different elsewhere in the country. Source: <a href="https://crudata.uea.ac.uk/cru/data/hrg/">CRU TS 4.10</a>, Climatic Research Unit, University of East Anglia, <a href="https://opendatacommons.org/licenses/odbl/1.0/">ODbL</a>.</p>
-    <p><b>Suggested scores</b> follow fixed rules. They assume that nearer, cheaper, and warm and dry are better, so ignore them if you like long journeys or snow. There are none for beauty and special places, because those are a matter of taste.</p>
+    <p><b>Suggested scores</b> follow fixed rules. They assume that nearer, cheaper, and warm and dry are better, so ignore them if you like long journeys or snow.</p>
     <table>
       <tr><th>Score</th><th>Distance</th><th>Prices compared with home</th><th>Afternoon temperature</th></tr>
       <tr><td>5</td><td>up to 1,000 km</td><td>at least 40% lower</td><td>20 to 28°C</td></tr>
@@ -92,6 +98,7 @@
       <tr><td>1</td><td>further</td><td>at least 40% higher</td><td>colder or hotter</td></tr>
     </table>
     <p>Weather loses one point if it rains on 16 days or more in the month.</p>
+    <p>Beauty and special places are a matter of taste, so their suggestions follow what you tick under “What do you like?”. One matching landscape or place gives a 4, and two or more give a 5. No match gives a 3 rather than a 1, because the lists are short and can’t show everything.</p>
     <p><b>Beauty</b> lists each country’s main landscapes. We wrote these from general knowledge, so they are a rough guide.</p>
     <p><b>Special places</b> are a handful of ideas chosen for this app, not a ranking. The names link to Wikipedia. Descriptions and World Heritage labels come from <a href="https://www.wikidata.org/">Wikidata</a>.</p>
   </details>

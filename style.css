@@ -39,6 +39,22 @@ select{appearance:none;min-height:44px;max-width:100%;padding:4px 38px 4px 16px;
 #advise:checked+span{background:var(--sun)}
 #advise:checked+span::after{transform:translateX(20px);background:var(--ink)}
 #advise:focus-visible+span{outline:3px solid var(--white);outline-offset:2px}
+#likes{flex-basis:100%}
+#likes>summary{width:max-content;font-weight:600}
+#likes p{margin:0 0 12px}
+#likes>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:12px}
+#likes b{width:120px;font-weight:600}
+.likes{display:flex;flex-wrap:wrap;gap:8px}
+.likes label{position:relative;cursor:pointer}
+.likes input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+.likes span{display:flex;align-items:center;min-height:40px;padding:4px 15px;border-radius:20px;border:2px solid #4f86a8;font-weight:500}
+.likes :checked+span{border-color:var(--sun);background:var(--sun);color:var(--ink);font-weight:600}
+.likes :focus-visible+span{outline:3px solid var(--white);outline-offset:2px}
+.facts .likes{justify-content:center;margin-top:10px}
+.facts .likes label{margin:0;font-weight:500}
+.facts .likes span{min-height:36px;padding:2px 13px;border-color:var(--blue);background:var(--white);font-size:15px}
+.facts .likes :checked+span{border-color:var(--sun);background:var(--sun)}
+.facts .likes :focus-visible+span{outline-color:var(--ink)}
 fieldset{border:0;margin:0 0 0 auto;padding:0;gap:0;background:var(--sea);border-radius:22px}
 legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 fieldset label{position:relative;cursor:pointer}
@@ -158,6 +174,8 @@ dialog p{margin:4px 0 16px;font-size:17px;color:#3f5b6c}
 .facts .this{background:var(--sun);font-weight:700}
 .facts .views{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .facts .views li{padding:7px 14px;border-radius:18px;background:var(--white);font-weight:600}
+.facts .views .liked{background:var(--sun)}
+.facts .places .liked{box-shadow:inset 4px 0 var(--sun);border-radius:0}
 .facts .views li::first-letter{text-transform:uppercase}
 .facts .places{max-height:min(264px,34vh)}
 .facts .places li{display:block;padding:7px 10px;line-height:1.3}

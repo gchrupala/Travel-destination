@@ -96,6 +96,83 @@ const isFull = r => r.scores.every(n => n !== null);
 const total = r => sum(r.scores);
 const ready = () => inPlay().length > 0 && inPlay().every(isFull);
 
+/* ---------- facts about distance, cost and weather ---------- */
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const NAMES = new Map(COUNTRIES);
+const nameOf = code => (/^(Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Azores|United |US |British |DR |.*(Islands|Republic|Territory|Region)$)/.test(NAMES.get(code)) ? 'the ' : '') + NAMES.get(code);
+
+function kilometres([lat1, lon1], [lat2, lon2]) {
+  const r = Math.PI / 180;
+  const h = Math.sin((lat2 - lat1) * r / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin((lon2 - lon1) * r / 2) ** 2;
+  const km = 2 * 6371 * Math.asin(Math.sqrt(h));
+  return km < 100 ? Math.round(km) : Math.round(km / 10) * 10;
+}
+
+// Each returns { value, short, long }, or { long } when there is nothing to show, or { need } when a setting is missing
+const FACT = [
+  function distance(code) {
+    if (!state.home) return { need: 'home' };
+    if (code === state.home) return { long: 'This is where you’re travelling from.' };
+    const from = FACTS[state.home], to = FACTS[code], km = kilometres(from.at, to.at), short = `${km.toLocaleString('en')} km`;
+    return { value: km, short, long: `${short} from ${from.city} to ${to.city}, in a straight line.` };
+  },
+  function cost(code) {
+    if (!state.home) return { need: 'home' };
+    if (code === state.home) return { long: 'This is where you’re travelling from.' };
+    const here = FACTS[state.home].price, there = FACTS[code].price;
+    if (!there || !here) return { long: `The World Bank has no recent prices for ${nameOf(there ? state.home : code)}.` };
+    const year = ['2025', '2024', '2021'].find(y => y in here && y in there);
+    if (!year) return { long: 'There are no prices from the same year to compare.' };
+    const percent = Math.round((there[year] / here[year] - 1) * 100), home = nameOf(state.home);
+    const whole = FACTS[code].priceOf ? ` This is the figure for all of ${nameOf(FACTS[code].priceOf)}.` : '';
+    return {
+      value: percent, short: percent === 0 ? 'same' : `${percent > 0 ? '+' : '−'}${Math.abs(percent)}%`,
+      extra: year === '2025' ? '' : `in ${year}`,
+      long: (percent === 0 ? `Everyday prices were about the same as in ${home} in ${year}.`
+        : `Everyday prices were ${Math.abs(percent)}% ${percent > 0 ? 'higher' : 'lower'} than in ${home} in ${year}.`) + whole,
+    };
+  },
+  function weather(code) {
+    if (!Number.isInteger(state.month)) return { need: 'month' };
+    const { city, high, rain } = FACTS[code], m = state.month;
+    if (!high) return { long: `There are no weather measurements for ${city}.` };
+    const t = `${high[m]}°C`.replace('-', '−'), days = `${rain[m]} rainy ${rain[m] === 1 ? 'day' : 'days'}`;
+    return { value: high[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
+  },
+];
+function factFor(row, c) {
+  const code = flagOf(row.name);
+  return !FACT[c] ? null : code ? FACT[c](code) : { long: 'There is no information for this name.' };
+}
+
+function fillSelect(select, first, choices, onpick) {
+  select.append(new Option(first, ''), ...choices.map(([value, text]) => new Option(text, value)));
+  select.onchange = () => { onpick(select.value); save(); paint(); };
+  return select;
+}
+const makeSelect = {
+  home: select => fillSelect(select, 'choose a country', COUNTRIES, v => { state.home = v; }),
+  month: select => fillSelect(select, 'choose a month', MONTHS.map((m, i) => [i, m]), v => { state.month = v === '' ? null : +v; }),
+};
+makeSelect.home($('home'));
+makeSelect.month($('month'));
+
+// The facts shown while scoring: this country in words, then all countries side by side
+function factPanel(row, c) {
+  const fact = factFor(row, c);
+  if (!fact) return '';
+  if (fact.need) {
+    const select = makeSelect[fact.need](el('select', { id: 'ask-setting' })), pick = select.onchange;
+    select.onchange = () => { pick(); drawAsk(); };
+    return el('div', { className: 'facts' }, el('label', { htmlFor: 'ask-setting', textContent: fact.need === 'home' ? 'Where are you travelling from?' : 'When are you travelling?' }), select);
+  }
+  const all = inPlay().map(r => [r, factFor(r, c)]).filter(([, f]) => f.short).sort((a, b) => a[1].value - b[1].value);
+  const panel = el('div', { className: 'facts' }, el('strong', { textContent: fact.long }));
+  if (all.length > 1) panel.append(el('ul', {}, ...all.map(([r, f]) =>
+    el('li', { className: r === row ? 'this' : '' }, el('span', { textContent: r.name.trim() }), el('span', { textContent: f.extra ? `${f.short}, ${f.extra}` : f.short })))));
+  return panel;
+}
+
 /* ---------- the table ---------- */
 $('head').append(...['Country', ...CATEGORIES, 'Total'].map(t => el('div', { role: 'columnheader', textContent: t })));
 const views = new Map();   // row -> its elements
@@ -116,12 +193,12 @@ function build() {
     country.onclick = e => { if (e.target !== side) input.focus(); };
     sizes.observe(country);
     const scores = CATEGORIES.map((cat, c) => {
-      const b = el('button', { type: 'button', className: 'score', 'data-l': cat, role: 'cell' });
+      const b = el('button', { type: 'button', className: 'score', 'data-l': cat, role: 'cell' }, el('span', { className: 'n' }), el('span', { className: 'fact' }));
       b.onclick = () => openBox(row, c);
       b.onkeydown = e => scoreKeys(e, row, c);
       return b;
     });
-    const tot = el('div', { className: 'total', role: 'cell', 'data-l': 'Total' });
+    const tot = el('div', { className: 'total', role: 'cell', 'data-l': 'Total' }, el('span', { className: 'n' }));
     const root = el('div', { className: 'row', role: 'row' }, country, ...scores, tot);
     views.set(row, { root, input, side, country, canvas, label, scores, tot });
     return root;
@@ -146,15 +223,20 @@ function paint() {
     v.side.textContent = row.out ? 'Put back' : '×';
     v.side.setAttribute('aria-label', `${row.out ? 'Put back' : 'Remove'} ${name || 'empty row'}`);
     v.scores.forEach((b, c) => {
-      b.textContent = row.scores[c] ?? '';
+      const fact = name && factFor(row, c)?.short || '';
+      b.firstChild.textContent = row.scores[c] ?? '';
+      b.lastChild.textContent = fact;
       b.disabled = locked || row.out;
-      b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}`);
+      b.setAttribute('aria-label', `${name || 'No country yet'}, ${CATEGORIES[c]}: ${row.scores[c] ?? 'empty'}${fact && ` (${fact})`}`);
     });
-    v.tot.textContent = name && isFull(row) ? total(row) : '';
+    v.tot.firstChild.textContent = name && isFull(row) ? total(row) : '';
   }
   $('board').classList.toggle('locked', locked);
   $('tools').hidden = locked;
-  $('settings').inert = locked;
+  $('settings').inert = $('trip').inert = locked;
+  $('home').value = state.home || '';
+  $('month').value = state.month ?? '';
+  $('trip-hint').hidden = !!state.home && Number.isInteger(state.month);
   $('mode-solo').checked = state.mode === 'solo';
   $('mode-vote').checked = state.mode === 'vote';
   $('people-box').hidden = state.mode !== 'vote';
@@ -295,12 +377,12 @@ function drawAsk() {
   const who = !voting ? 'What do you think?'
     : votes.length ? `Pass it on to person ${votes.length + 1} of ${people}`
     : `Person 1 of ${people}, your turn`;
-  body.replaceChildren(el('p', { textContent: who, 'aria-live': 'polite' }), picks,
+  body.replaceChildren(el('p', { textContent: who, 'aria-live': 'polite' }), factPanel(row, c), picks,
     el('div', { className: 'ends' }, el('span', { textContent: 'Horrible' }), el('span', { textContent: 'Great' })), after);
   picks.firstChild.focus();
 }
 $('ask').onkeydown = e => {
-  if (/^[1-5]$/.test(e.key)) $('ask-body').querySelectorAll('.picks button')[e.key - 1]?.click();
+  if (/^[1-5]$/.test(e.key) && e.target.tagName !== 'SELECT') $('ask-body').querySelectorAll('.picks button')[e.key - 1]?.click();
 };
 $('ask').onclick = e => { if (e.target === $('ask') && !ask.votes.length) $('ask').close(); };
 $('ask').onclose = () => { views.get(ask.row)?.scores[ask.c].focus(); revealIfDone(); };
@@ -417,7 +499,7 @@ function fly() {
   const visibleTop = Math.max(table.top, 0), visibleBottom = Math.min(table.bottom, H);
   const middle = clamp((visibleTop + visibleBottom) / 2, height / 2, H - height / 2);
 
-  const numbers = [...$('rows').querySelectorAll('.score,.total')].filter(e => e.textContent).map(e => {
+  const numbers = [...$('rows').querySelectorAll('.n')].filter(e => e.textContent).map(e => {
     const r = e.getBoundingClientRect(), clone = el('b', { textContent: e.textContent });
     $('sky').append(clone);
     return { clone, x: r.left + r.width / 2 - 8, y: r.top + r.height / 2 - 12 };

@@ -1,12 +1,12 @@
 // Keeps a copy of the app on the device so it opens without internet.
 importScripts('countries.js');
-const CACHE = 'travel-destination-2';
-const CORE = ['./', 'style.css', 'countries.js', 'app.js', 'manifest.webmanifest', 'icons/192.png',
+const CACHE = 'travel-destination-3';
+const CORE = ['./', 'style.css', 'countries.js', 'facts.js', 'app.js', 'manifest.webmanifest', 'icons/192.png',
   'fonts/eb-garamond-latin-wght-normal.woff2', 'fonts/eb-garamond-latin-ext-wght-normal.woff2'];
 
 self.addEventListener('install', e => e.waitUntil((async () => {
   const cache = await caches.open(CACHE);
-  await cache.addAll(CORE);
+  await cache.addAll(CORE.map(url => new Request(url, { cache: 'reload' })));
   // A flag that fails to download now is fetched when it is first needed
   await Promise.allSettled(COUNTRIES.map(([code]) => cache.add(`flags/${code}.svg`)));
   await self.skipWaiting();

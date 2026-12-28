@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Travel destination chooser</title>
-<meta name="claude:search" content="A travel destination chooser. People list countries, give each one a score from 1 to 5 for distance, cost, weather, beauty and special places, alone or by passing the screen around, and the highest total wins. A baby blue page with a ruled white table, flags behind the country names, a golden winner, confetti and a plane. Also a decision matrix or holiday picker.">
+<meta name="claude:search" content="A travel destination chooser. People list countries, give each one a score from 1 to 5 for distance, cost, weather, beauty and special places, helped by real distances, price levels and monthly weather, and the highest total wins. A baby blue page with a ruled white table, flags behind the country names, a golden winner, confetti and a plane. Also a decision matrix or holiday picker.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#a6d5f5">
 <meta name="apple-mobile-web-app-title" content="Where to go?">
@@ -16,6 +16,11 @@
 <header>
   <h1>Where shall we go?</h1>
   <p>Write down your countries, then score each one from 1 (horrible) to 5 (great).</p>
+  <div id="trip">
+    <label for="home">Travelling from</label> <select id="home"></select>
+    <label for="month">in</label> <select id="month"></select>
+    <span id="trip-hint">Fill this in to see distances, prices and weather.</span>
+  </div>
   <form id="settings">
     <fieldset>
       <legend>How do you want to score?</legend>
@@ -45,6 +50,15 @@
   </div>
 </main>
 
+<footer>
+  <details>
+    <summary>Where the information comes from</summary>
+    <p><b>Distance</b> is a straight line between the two capitals, or the city named when you score. City positions: <a href="https://www.geonames.org/">GeoNames</a>, CC BY 4.0.</p>
+    <p><b>Cost</b> compares what households pay for everyday things like food, transport and restaurants, after exchanging money. Tourist prices can differ, and flights are not included. Source: <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI">World Bank price level index</a>, CC BY 4.0.</p>
+    <p><b>Weather</b> is the average for 1991–2020 in the area around the capital, so it can be different elsewhere in the country. Source: <a href="https://crudata.uea.ac.uk/cru/data/hrg/">CRU TS 4.10</a>, Climatic Research Unit, University of East Anglia, <a href="https://opendatacommons.org/licenses/odbl/1.0/">ODbL</a>.</p>
+  </details>
+</footer>
+
 <section id="result" hidden aria-live="polite">
   <p id="result-intro"></p>
   <h2 id="result-name" tabindex="-1"></h2>
@@ -61,6 +75,7 @@
 <div id="sky" aria-hidden="true"></div>
 
 <script src="countries.js"></script>
+<script src="facts.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

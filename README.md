@@ -9,6 +9,8 @@ Open `index.html` in a browser. There is nothing to install or build.
 
 Entries are remembered in your browser. Categories are listed at the top of `app.js`; the table layout in `style.css` expects five.
 
+Choose where you travel from and in which month, and the app shows the distance, the price level compared with home and the usual weather. These facts are in `facts.js`, made by `tools/make_facts.py` from GeoNames (CC BY 4.0), World Bank (CC BY 4.0) and CRU TS 4.10 (ODbL) data; `facts.js` is therefore available under the ODbL.
+
 Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Font: EB Garamond (OFL). Both are included, with their licences; the flag files have a fixed width and height added.
 
 ## Installing on a phone

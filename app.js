@@ -74,7 +74,7 @@ function kilometres([lat1, lon1], [lat2, lon2]) {
   return km < 100 ? Math.round(km) : Math.round(km / 10) * 10;
 }
 
-// Each returns { value, short, long }, or { long } when there is nothing to show, or { need } when a setting is missing
+// Each returns { value, short, long } or { short, panel }, or { long } when there is nothing to show, or { need } when a setting is missing
 const FACT = [
   function distance(code) {
     if (!state.home) return { need: 'home' };
@@ -105,6 +105,22 @@ const FACT = [
     const t = `${high[m]}°C`.replace('-', '−'), days = `${rain[m]} rainy ${rain[m] === 1 ? 'day' : 'days'}`;
     return { value: high[m], short: t, extra: days, long: `${t} on an average ${MONTHS[m]} afternoon around ${city}, with ${days} in the month.` };
   },
+  function beauty(code) {
+    return { short: 'scenery', panel: () => [
+      el('strong', { textContent: 'Main landscapes' }),
+      el('ul', { className: 'views' }, ...LANDSCAPES[code].map(text => el('li', { textContent: text }))),
+    ] };
+  },
+  function special(code) {
+    const places = PLACES[code];
+    return { short: `${places.length} ${places.length === 1 ? 'idea' : 'ideas'}`, panel: () => [
+      el('strong', { textContent: 'Some places to see' }),
+      el('ul', { className: 'places' }, ...places.map(([name, page, about, heritage]) => el('li', {},
+        el('a', { href: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.replaceAll(' ', '_'))}`, target: '_blank', rel: 'noopener', textContent: name }),
+        heritage ? el('b', { textContent: 'World Heritage' }) : '',
+        about ? el('span', { textContent: about }) : ''))),
+    ] };
+  },
 ];
 function factFor(row, c) {
   const code = flagOf(row.name);
@@ -132,7 +148,8 @@ function factPanel(row, c) {
     select.onchange = () => { pick(); drawAsk(); };
     return el('div', { className: 'facts' }, el('label', { htmlFor: 'ask-setting', textContent: fact.need === 'home' ? 'Where are you travelling from?' : 'When are you travelling?' }), select);
   }
-  const all = inPlay().map(r => [r, factFor(r, c)]).filter(([, f]) => f.short).sort((a, b) => a[1].value - b[1].value);
+  if (fact.panel) return el('div', { className: 'facts' }, ...fact.panel());
+  const all = inPlay().map(r => [r, factFor(r, c)]).filter(([, f]) => f.value !== undefined).sort((a, b) => a[1].value - b[1].value);
   const panel = el('div', { className: 'facts' }, el('strong', { textContent: fact.long }));
   if (all.length > 1) panel.append(el('ul', {}, ...all.map(([r, f]) =>
     el('li', { className: r === row ? 'this' : '' }, el('span', { textContent: r.name.trim() }), el('span', { textContent: f.extra ? `${f.short}, ${f.extra}` : f.short })))));

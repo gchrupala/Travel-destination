@@ -1,0 +1,257 @@
+af: Hindu Kush mountains|high valleys|turquoise lakes|deserts
+ax: Rocky islets|pine woods|sheltered bays
+al: Albanian Alps|Ionian beaches|river canyons|lakes
+dz: Sahara dunes|Hoggar mountains|Mediterranean coast|Atlas mountains
+as: Volcanic peaks|rainforest|coral reefs
+ad: Pyrenees peaks|glacial valleys|mountain lakes
+ao: Atlantic beaches|waterfalls|savanna|Namib desert
+ai: White sand beaches|coral reefs|low limestone cliffs
+ag: Sandy bays|coral reefs|green hills|lagoons
+ar: Andes peaks|Patagonian glaciers|pampas grassland|waterfalls
+am: Caucasus highlands|gorges|Lake Sevan|volcanic peaks
+aw: White beaches|cactus desert|rocky coast
+sh-ac: Volcanic cones|lava fields|cloud forest|turtle beaches
+au: Red desert|coral reefs|eucalyptus forest|long beaches
+at: Alpine peaks|lakes|green valleys|Danube vineyards
+az: Caucasus mountains|mud volcanoes|Caspian coast|semi-desert
+pt-20: Volcanic craters|crater lakes|green pastures|sea cliffs
+bs: Turquoise shallows|sandy islands|blue holes|coral reefs
+bh: Desert|shallow Gulf coast|palm groves
+bd: River delta|mangrove forest|tea hills|long beach
+bb: Coral beaches|wild Atlantic coast|sugar cane hills|caves
+es-pv: Green hills|sea cliffs|beaches|limestone mountains
+by: Ancient forest|marshes|lakes|farmland plains
+be: North Sea dunes|Ardennes forest|river valleys|flat polders
+bz: Barrier reef|rainforest|limestone caves|small islands
+bj: Savanna|lagoons|palm-lined beaches|rocky hills
+bm: Pink sand beaches|coral reefs|limestone caves
+bt: Himalayan peaks|deep valleys|pine and rhododendron forest
+bo: Salt flats|Andes peaks|Amazon rainforest|high plateau
+bq-bo: Coral reefs|salt pans|cactus hills
+ba: Forested mountains|river canyons|waterfalls|green valleys
+bw: River delta|Kalahari desert|salt pans|savanna
+br: Amazon rainforest|tropical beaches|wetlands|waterfalls
+vg: Granite boulders|sheltered bays|green hills|coral reefs
+bn: Rainforest|mangroves|rivers|South China Sea coast
+bg: High mountains|Black Sea beaches|rose valleys|glacial lakes
+bf: Savanna|sandstone peaks|small waterfalls
+bi: Green hills|Lake Tanganyika|montane forest
+kh: Mekong floodplain|Tonlé Sap lake|jungle|tropical islands
+cm: Volcanic mountains|rainforest|savanna|beaches
+ca: Rocky Mountains|vast forests|lakes|Arctic tundra
+ic: Volcanoes|sand dunes|laurel forest|sea cliffs
+cv: Volcanic peaks|sand dunes|green valleys|beaches
+es-ct: Mediterranean coves|Pyrenees peaks|rocky massifs|vineyards
+ky: White beaches|coral walls|mangroves
+cf: Rainforest|savanna|rivers and waterfalls
+td: Sahara dunes|sandstone arches|desert lakes|savanna
+cl: Atacama Desert|Patagonian peaks|fjords|volcanoes
+cn: Himalayan peaks|karst hills|deserts|rice terraces
+cx: Rainforest|sea cliffs|coral reefs|small coves
+cc: Coral atolls|lagoon|palm-covered islets
+co: Caribbean coast|Andes mountains|Amazon rainforest|coffee hills
+km: Volcanoes|coral reefs|tropical forest|beaches
+ck: Lagoons|coral atolls|green volcanic peaks
+cr: Rainforest|volcanoes|cloud forest|Pacific beaches
+hr: Island-dotted coast|waterfalls and lakes|karst mountains
+cu: Limestone hills|tropical beaches|tobacco valleys|coral cays
+cw: Small coves|cactus hills|coral reefs|limestone caves
+cy: Mediterranean beaches|pine-covered mountains|sea caves
+cz: Sandstone rocks|forested hills|river valleys|karst caves
+dk: Sandy beaches|chalk cliffs|rolling farmland|islands
+dj: Salt lakes|volcanic desert|coral reefs
+dm: Rainforest|volcanic peaks|hot springs|waterfalls
+do: Palm beaches|high mountains|mangrove bays|waterfalls
+cd: Congo rainforest|volcanoes|great lakes|savanna
+tl: Rugged mountains|coral reefs|quiet beaches
+ec: Volcanic islands|Andean volcanoes|Amazon rainforest|Pacific coast
+eg: Sahara desert|Nile valley|Red Sea reefs|Sinai mountains
+sv: Volcanoes|crater lakes|surf beaches|coffee hills
+gb-eng: Rolling hills|lakes and fells|chalk cliffs|moorland
+gq: Volcanic island|rainforest|beaches
+er: Highlands|Red Sea islands|coastal desert
+ee: Forest|bogs|Baltic islands|limestone cliffs
+sz: Highland grassland|savanna|granite mountains
+et: Rugged highlands|salt desert|Rift Valley lakes|waterfalls
+fk: Windswept moorland|white beaches|rocky coast|low mountains
+fo: Steep green cliffs|fjords|waterfalls|grassy mountains
+fj: Coral islands|lagoons|rainforest|waterfalls
+fi: Thousands of lakes|boreal forest|Lapland fells|Baltic archipelago
+fr: Alps|Mediterranean coast|vineyards|Atlantic dunes
+gf: Amazon rainforest|mangroves|rivers|rocky islands
+pf: Lagoons|volcanic peaks|coral atolls|waterfalls
+ga: Rainforest|savanna|wild beaches|lagoons
+es-ga: Green hills|Atlantic cliffs|sandy inlets|oak forest
+gm: River Gambia|mangroves|sandy beaches|savanna
+ge: Caucasus peaks|green valleys|Black Sea coast|vineyards
+de: Bavarian Alps|Black Forest|river valleys|Baltic coast
+gh: Palm beaches|rainforest|savanna|Lake Volta
+gi: Limestone rock|caves|small beaches
+gr: Islands and beaches|rugged mountains|rock pillars|olive groves
+gl: Ice sheet|icebergs|fjords|tundra
+gd: Sandy bays|rainforest|crater lake|coral reefs
+gp: Volcano|rainforest|palm beaches|mangroves
+gu: Coral reefs|limestone cliffs|jungle|beaches
+gt: Volcanoes|highland lakes|rainforest|limestone pools
+gg: Sea cliffs|sandy bays|country lanes
+gn: Highland plateaus|waterfalls|rainforest|islands
+gw: Mangrove islands|river estuaries|beaches
+gy: Rainforest|giant waterfalls|savanna|rivers
+ht: Rugged mountains|Caribbean beaches|waterfalls
+hn: Coral reef islands|cloud forest|pine-covered mountains|beaches
+hk: Green peaks|islands|sandy bays|volcanic rock columns
+hu: Great plain|Lake Balaton|wooded hills|vineyards
+is: Volcanoes|glaciers|waterfalls|black beaches
+in: Himalayan peaks|Thar Desert|tropical backwaters|tea hills
+id: Volcanoes|rainforest|coral reefs|rice terraces
+ir: Salt deserts|high mountains|Caspian forest|Gulf coast
+iq: River plains|southern marshes|desert|northern mountains
+ie: Green hills|Atlantic cliffs|peat bogs|lakes
+im: Heather hills|wooded glens|sea cliffs|beaches
+il: Mediterranean beaches|Negev desert|green Galilee hills|Dead Sea shore
+it: Alps and Dolomites|rolling Tuscan hills|Mediterranean coast|volcanoes
+ci: Palm beaches|rainforest|savanna|lagoons
+jm: Blue Mountains|waterfalls|sandy beaches|rainforest
+jp: Volcanic mountains|forests|subtropical islands|hot springs
+je: Sandy bays|granite cliffs|green lanes
+jo: Red desert|sandstone canyons|Dead Sea shore|coral reefs
+kz: Vast steppe|Tian Shan mountains|canyons|alpine lakes
+ke: Savanna|Rift Valley lakes|snow-capped mountain|coral coast
+ki: Coral atolls|lagoons|palm beaches
+xk: Rugged mountains|river gorges|green plains
+iq-kr: Zagros mountains|gorges|waterfalls|spring meadows
+kw: Desert|Gulf coast|islands
+kg: Tian Shan mountains|alpine lakes|summer pastures|walnut forest
+la: Mekong valley|karst hills|waterfalls|jungle
+lv: Baltic beaches|forest|sandstone valleys|bogs
+lb: Mountain valleys|cedar groves|Mediterranean coast|caves
+ls: High mountains|deep valleys|waterfalls|grassland
+lr: Rainforest|surf beaches|lagoons
+ly: Sahara dunes|desert oases|Mediterranean coast|Green Mountains
+li: Alpine peaks|Rhine valley|mountain meadows|vineyards
+lt: Baltic dunes|pine forest|lakes|gentle hills
+lu: Sandstone gorges|wooded hills|Moselle vineyards
+mo: City coast|small green hills|beaches
+mg: Baobab plains|limestone pinnacles|rainforest|coral coast
+pt-30: Laurel forest|high peaks|sea cliffs|terraced slopes
+mw: Lake Malawi|high plateaus|granite mountains|savanna
+my: Rainforest|tropical islands|tea highlands|limestone caves
+mv: Coral islands|turquoise lagoons|white beaches|reefs
+ml: Sahara desert|sandstone cliffs|Niger river|savanna
+mt: Limestone cliffs|rocky coves|terraced fields|sea caves
+mh: Coral atolls|lagoons|reefs
+mq: Volcano|rainforest|palm beaches|coastal cliffs
+mr: Sahara dunes|rocky plateaus|oases|Atlantic mudflats
+mu: Lagoons|white beaches|steep green mountains|sugar cane fields
+yt: Vast lagoon|coral reefs|green hills|beaches
+mx: Deserts|jungle|Caribbean beaches|volcanoes
+fm: Green volcanic islands|lagoons|mangroves|coral reefs
+md: Vineyards|rolling hills|limestone cliffs|river valleys
+mc: Rocky coast|steep hillsides|Mediterranean harbour
+mn: Endless steppe|Gobi Desert|Altai mountains|clear lakes
+me: Fjord-like bay|rugged mountains|deep canyons|Adriatic beaches
+ms: Active volcano|green hills|black sand beaches
+ma: Atlas mountains|Sahara dunes|Atlantic beaches|gorges and oases
+mz: Palm beaches|coral islands|savanna|wetlands
+mm: River plains|Inle Lake|green hills|island archipelago
+na: Red sand dunes|desert coast|canyon|savanna
+nr: Coral cliffs|limestone pinnacles|sandy shore
+np: Himalayan peaks|terraced hills|jungle lowlands|mountain lakes
+nl: Flat polders|tulip fields|North Sea dunes|heathland
+nc: Huge lagoon|barrier reef|red-earth mountains|pine-fringed bays
+nz: Alpine peaks|fjords|green hills|volcanoes
+ni: Volcanoes|great lakes|rainforest|Pacific beaches
+ne: Sahara dunes|Aïr mountains|savanna|Niger river
+ng: Rainforest|savanna|granite hills|river delta
+nu: Coral cliffs|sea caves|rock pools|forest
+nf: Pine-covered hills|sea cliffs|coral lagoon
+kp: Rugged mountains|crater lake|forest|east coast beaches
+mk: Ancient lake|mountains|river canyons|vineyards
+gb-nir: Basalt coast|green glens|mountains|lakes
+mp: Lagoons|limestone cliffs|volcanic islands|beaches
+no: Fjords|high mountains|glaciers|Arctic islands
+om: Desert dunes|rocky mountains|green wadis|long coast
+pk: Karakoram peaks|green valleys|deserts|Arabian Sea coast
+pw: Limestone islands|lagoons|coral reefs|rainforest
+ps: Olive terraces|desert hills|Dead Sea shore
+pa: Rainforest|Caribbean islands|Pacific beaches|cloud forest
+pg: Misty highlands|rainforest|coral reefs|great rivers
+py: Subtropical forest|Chaco plains|wetlands|rivers
+pe: Andes peaks|Amazon rainforest|coastal desert|deep canyons
+ph: Tropical islands|rice terraces|volcanoes|limestone cliffs
+pn: Steep volcanic cliffs|coral island|subtropical woodland
+pl: Tatra mountains|primeval forest|lakes|Baltic dunes
+pt: Golden cliffs|Atlantic beaches|terraced vineyards|cork oak plains
+pr: Rainforest|Caribbean beaches|karst hills|glowing bays
+qa: Desert dunes|inland sea|Gulf beaches|mangroves
+cg: Rainforest|swamp forest|savanna|Atlantic coast
+re: Active volcano|deep green cirques|waterfalls|lagoon
+ro: Carpathian mountains|forest|Danube Delta|rolling hills
+ru: Siberian forest|Lake Baikal|volcanoes|steppe
+rw: Green hills|volcanoes|rainforest|Lake Kivu
+bl: White beaches|dry green hills|rocky coves
+sh-hl: Volcanic ridges|cloud forest|steep sea cliffs|green valleys
+kn: Volcanic peaks|rainforest|sandy beaches|green slopes
+lc: Volcanic spires|rainforest|sandy bays|hot springs
+mf: Sandy bays|green hills|lagoon
+pm: Rocky coast|low moorland|sand dunes
+vc: Active volcano|coral cays|rainforest|white beaches
+ws: Lagoons|lava fields|waterfalls|rainforest
+sm: Rocky mountain ridge|rolling green hills
+st: Volcanic spires|rainforest|quiet beaches
+sa: Desert dunes|sandstone rocks|Red Sea reefs|Asir mountains
+gb-sct: Highland mountains|lochs|rugged islands|moorland
+sn: Atlantic beaches|savanna|mangrove delta|pink lake
+rs: River gorges|forested mountains|Danube plains|rolling hills
+sc: Granite boulders|white beaches|palm forest|coral atolls
+sl: White beaches|rainforest hills|river islands|savanna
+sg: Tropical gardens|rainforest patches|mangroves|city skyline
+bq-se: Dormant volcano|crater rainforest|coral reefs
+sx: Sandy beaches|green hills|lagoon
+sk: High Tatras|caves|river canyons|forested hills
+si: Julian Alps|glacial lakes|karst caves|forest
+sb: Rainforest islands|lagoons|coral reefs|volcanoes
+so: Long Indian Ocean coast|semi-desert|northern mountains
+za: Savanna|mountain ranges|dramatic coast|semi-desert
+kr: Forested mountains|volcanic island|rocky coast|rice fields
+ss: White Nile wetlands|savanna|highland forest
+es: Mediterranean beaches|high sierras|dry plains|green northern coast
+lk: Tea hills|palm beaches|rainforest|savanna
+sd: Sahara desert|Nile valley|Red Sea reefs|savanna
+sr: Rainforest|rivers and rapids|savanna|mangrove coast
+sj: Glaciers|Arctic fjords|sharp peaks|tundra
+se: Vast forests|lakes|rocky archipelagos|Lapland mountains
+ch: Alpine peaks|glaciers|clear lakes|green meadows
+sy: Desert steppe|coastal mountains|Euphrates valley|Mediterranean coast
+tw: High mountains|marble gorges|tropical beaches|tea hills
+tj: Pamir mountains|turquoise lakes|glaciers|deep valleys
+tz: Savanna|Mount Kilimanjaro|coral islands|great lakes
+th: Limestone islands|white beaches|jungle|misty hills
+tg: Forested hills|savanna|palm coast|waterfalls
+tk: Coral atolls|lagoons|palm islets
+to: Coral islands|lagoons|sea cliffs|rainforest
+tt: Rainforest hills|Caribbean beaches|swamps|coral reefs
+sh-ta: Volcanic peak|sea cliffs|windswept grassland
+tn: Sahara dunes|Mediterranean beaches|salt lake|olive groves
+tr: Rock valleys|turquoise coast|high mountains|steppe
+tm: Karakum desert|canyons|dry mountains|gas crater
+tc: White beaches|coral reefs|limestone caves|wetlands
+tv: Coral atolls|lagoons|palm beaches
+ug: Rainforest|savanna|great lakes|snow-capped mountains
+ua: Carpathian mountains|steppe|Black Sea coast|sunflower fields
+ae: Desert dunes|rocky mountains|Gulf beaches|mangroves
+gb: Rolling hills|highland mountains|sea cliffs|lakes
+us: Canyons and deserts|Rocky Mountains|great forests|long coastlines
+uy: Rolling grassland|Atlantic beaches|dunes|lagoons
+vi: White beaches|green hills|coral reefs|small bays
+uz: Kyzylkum desert|mountains|river oases
+vu: Active volcanoes|coral reefs|rainforest|blue holes
+va: Formal gardens|city square
+ve: Table mountains|giant waterfalls|Caribbean islands|savanna
+vn: Limestone bay|rice terraces|river deltas|long beaches
+gb-wls: Rugged mountains|green valleys|sea cliffs|beaches
+wf: Crater lakes|lagoon|green hills
+eh: Sahara desert|dunes|wild Atlantic coast
+ye: Dragon blood trees|terraced mountains|desert valleys|Arabian Sea coast
+zm: Giant waterfall|savanna|great rivers|wetlands
+zw: Giant waterfall|savanna|granite hills|green highlands

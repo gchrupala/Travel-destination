@@ -11,6 +11,8 @@ Entries are remembered in your browser. Categories are listed at the top of `app
 
 Choose where you travel from and in which month, and the app shows the distance, the price level compared with home and the usual weather. These facts are in `facts.js`, made by `tools/make_facts.py` from GeoNames (CC BY 4.0), World Bank (CC BY 4.0) and CRU TS 4.10 (ODbL) data; `facts.js` is therefore available under the ODbL.
 
+Beauty shows each country's main landscapes and special places suggests a few sights. Edit `tools/landscapes.txt` and `tools/places.txt`, then run `tools/make_places.py` to rebuild `places.js`; it checks every place on Wikidata (CC0).
+
 Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT). Fonts: Josefin Sans and Figtree (OFL). All are included, with their licences; the flag files have a fixed width and height added.
 
 ## Installing on a phone

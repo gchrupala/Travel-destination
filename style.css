@@ -44,11 +44,12 @@ select{appearance:none;min-height:44px;max-width:100%;padding:4px 38px 4px 16px;
 #likes p{margin:0 0 12px}
 #likes>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:12px}
 #likes b{width:120px;font-weight:600}
+@media (min-width:721px){#likes>div{flex-wrap:nowrap}#likes b{flex:none}}
 .likes{display:flex;flex-wrap:wrap;gap:8px}
 .likes label{position:relative;cursor:pointer}
 .likes input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
 .likes span{display:flex;align-items:center;min-height:40px;padding:4px 15px;border-radius:20px;border:2px solid #4f86a8;font-weight:500}
-.likes :checked+span{border-color:var(--sun);background:var(--sun);color:var(--ink);font-weight:600}
+.likes :checked+span{border-color:var(--sun);background:var(--sun);color:var(--ink)}
 .likes :focus-visible+span{outline:3px solid var(--white);outline-offset:2px}
 .facts .likes{justify-content:center;margin-top:10px}
 .facts .likes label{margin:0;font-weight:500}

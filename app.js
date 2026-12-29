@@ -161,6 +161,7 @@ const landLabel = code => FACTS[code].kind ? `${FACTS[code].kind} in ${nameOf(co
 /* ---------- suggested scores ---------- */
 // What people can say they like, per category. The letters are the kinds in places.js.
 const TASTES = {
+  2: { h: 'Hot', w: 'Warm', c: 'Cool', s: 'Cold and snow', r: 'Rain is fine' },
   3: { m: 'Mountains and canyons', b: 'Beaches and coast', f: 'Forests', w: 'Lakes and rivers', d: 'Deserts and savanna', g: 'Green hills and fields' },
   4: { n: 'Nature', o: 'Old towns', c: 'Castles and ruins', r: 'Religious buildings', u: 'Museums', l: 'Landmarks' },
 };
@@ -189,16 +190,30 @@ function tasteAdvice(c, kinds) {
 }
 
 // Fixed rules, also explained at the bottom of the page. Each returns [score, reason].
+// Afternoon temperatures that suit each taste. With nothing ticked, warm is what people are taken to like.
+const SUITS = { h: [28, 36], w: [20, 28], c: [10, 19], s: [-99, 2] };
+const LIKED = { h: 'hot', w: 'warm', c: 'cool', s: 'cold' };
+const MUCH = { 4: 'a little ', 3: '', 2: 'much ', 1: 'far ' };
+function weatherAdvice({ value: t, rain }) {
+  const ticked = [...likes(2)].filter(k => SUITS[k]);
+  // 5 inside the range, then a point less for each step away from it
+  const [score, kind, side] = (ticked.length ? ticked : ['w']).map(k => {
+    const [low, high] = SUITS[k], gap = Math.max(low - t, t - high, 0), steps = t < low ? [4, 9, 15] : [3, 6, 10];
+    return [gap ? 4 - steps.filter(s => gap > s).length : 5, k, t < low ? 'colder' : 'warmer'];
+  }).sort((a, b) => b[0] - a[0])[0];
+  const feel = t < 5 ? 'cold' : t < 11 ? 'chilly' : t < 16 ? 'cool' : t < 20 ? 'mild' : t <= 28 ? 'pleasantly warm' : t <= 31 ? 'quite hot' : t <= 34 ? 'hot' : t <= 38 ? 'very hot' : 'extremely hot';
+  const why = !ticked.length ? `it’s ${feel}` : score === 5 ? `you like it ${LIKED[kind]}` : `it’s ${MUCH[score]}${side} than you like`;
+  if (kind === 's' && score === 5) return rain < 4 ? [4, `${why}, but it’s too dry for much new snow`] : [5, `${why}, and it’s cold enough for snow`];
+  if (likes(2).includes('r')) return [score, why];
+  if (rain >= 16) return [Math.max(1, score - 1), score === 5 || !ticked.length ? `${why}, but it rains often` : `${why}, and it rains often`];
+  return [score, !ticked.length ? `${why} and not too rainy` : score === 5 ? `${why} and it’s not too rainy` : why];
+}
 const ADVICE = [
   ({ value: km }) => km <= 1000 ? [5, 'it’s close by'] : km <= 2500 ? [4, 'it’s fairly close'] : km <= 5000 ? [3, 'it’s a medium distance']
     : km <= 9000 ? [2, 'it’s far away'] : [1, 'it’s very far away'],
   ({ value: percent }) => percent <= -40 ? [5, 'it’s much cheaper than home'] : percent <= -15 ? [4, 'it’s cheaper than home'] : percent < 15 ? [3, 'prices are similar to home']
     : percent < 40 ? [2, 'it’s more expensive than home'] : [1, 'it’s much more expensive than home'],
-  ({ value: t, rain }) => {
-    const [score, feel] = t >= 20 && t <= 28 ? [5, 'pleasantly warm'] : t >= 16 && t <= 31 ? [4, t < 20 ? 'mild' : 'quite hot'] : t >= 11 && t <= 34 ? [3, t < 16 ? 'cool' : 'hot']
-      : t >= 5 && t <= 38 ? [2, t < 11 ? 'chilly' : 'very hot'] : [1, t < 5 ? 'cold' : 'extremely hot'];
-    return rain >= 16 ? [Math.max(1, score - 1), `it’s ${feel}, but it rains often`] : [score, `it’s ${feel} and not too rainy`];
-  },
+  weatherAdvice,
 ];
 function adviceFor(row, c) {
   if (!state.advise) return null;
@@ -225,7 +240,7 @@ function fillSuggestions() {
 $('advise').onchange = e => { state.advise = e.target.checked; filled = []; save(); paint(); };
 $('fill').onclick = fillSuggestions;
 for (const c in TASTES) $(`likes-${c}`).append(el('b', { textContent: CATEGORIES[c] }), likeBoxes(c));
-if (!likes(3) && !likes(4)) $('likes').open = true;
+if (!likes(2) || !likes(3) || !likes(4)) $('likes').open = true;
 
 function fillSelect(select, first, choices, onpick) {
   select.append(new Option(first, ''), ...choices.map(([value, text]) => new Option(text, value)));
@@ -287,14 +302,15 @@ const views = new Map();   // row -> its elements
 
 /* ---------- sorting ---------- */
 let sorted = null;   // { column, reversed } while the rows are still in that order
-const BETTER = [-1, -1, 1];   // near, cheap and warm come first when scores are equal
+// Near, cheap and warm come first when scores are equal, or cold if that is what people like
+const BETTER = [() => -1, () => -1, () => state.advise && /[cs]/.test(likes(2)) && !/[hw]/.test(likes(2)) ? -1 : 1];
 
 // Sorts once, so rows don't jump around while people are scoring.
 // A to Z or highest score first; choosing the same column again reverses it.
 function sortBy(column, reversed = sorted?.column === column && !sorted.reversed) {
   const c = column - 1, way = reversed ? -1 : 1;
   const score = r => column === COLUMNS.length - 1 ? (isFull(r) ? total(r) : null) : r.scores[c];
-  const fact = r => { const v = factFor(r, c)?.value; return v === undefined ? null : v * BETTER[c]; };
+  const fact = r => { const v = factFor(r, c)?.value; return v === undefined ? null : v * BETTER[c](); };
   // Boxes with nothing in them go last in both directions
   const high = (a, b) => a === b ? 0 : a === null ? 1 : b === null ? -1 : (b - a) * way;
   const before = new Map([...views].map(([r, v]) => [r, v.root.offsetTop]));

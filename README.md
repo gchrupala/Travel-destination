@@ -9,7 +9,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 
 Entries are remembered in your browser. Categories are listed at the top of `app.js`; the table layout in `style.css` expects five.
 
-Turn on "Suggest scores" for suggested scores. Those for beauty and special places follow what you tick under "What do you like?"; the letters after "#" in `tools/landscapes.txt` and `tools/places.txt` say which kinds each item is (`TASTES` in `app.js`). The other rules are in `ADVICE` in `app.js` and in the table at the bottom of the page; change both together.
+Turn on "Suggest scores" for suggested scores. Those for weather, beauty and special places follow what you tick under "What do you like?"; the letters after "#" in `tools/landscapes.txt` and `tools/places.txt` say which kinds each item is (`TASTES` in `app.js`). The other rules are in `ADVICE` in `app.js` and in the table at the bottom of the page; change both together.
 
 Click a column heading to sort by it (highest first; click again to reverse). On phones, use "Sort by" above the list.
 

@@ -57,7 +57,8 @@
   </div>
   <details id="likes" hidden>
     <summary>What do you like?</summary>
-    <p>Tick what you like, and beauty and special places get suggested scores too.</p>
+    <p>Tick what you like, and the suggested scores follow it.</p>
+    <div id="likes-2"></div>
     <div id="likes-3"></div>
     <div id="likes-4"></div>
   </details>
@@ -89,16 +90,16 @@
     <p><b>Cost</b> compares what households pay for everyday things like food, transport and restaurants, after exchanging money. Tourist prices can differ, and flights are not included. Source: <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI">World Bank price level index</a>, CC BY 4.0.</p>
     <p><b>Weather</b> is the average for 1991–2020 in the area around the city you choose, or around the capital if you choose a country, so it can be different elsewhere in the country. Source: <a href="https://crudata.uea.ac.uk/cru/data/hrg/">CRU TS 4.10</a>, Climatic Research Unit, University of East Anglia, <a href="https://opendatacommons.org/licenses/odbl/1.0/">ODbL</a>.</p>
     <p><b>Cities and regions:</b> you can choose any city with more than 100,000 people, some smaller popular ones, and about 120 islands and regions. Distance and weather for an island or region are those of its main town. Names, positions and the country each city is listed under come from GeoNames. Prices are only known per country. The islands, the regions and about 220 popular cities have landscapes and special places.</p>
-    <p><b>Suggested scores</b> follow fixed rules. They assume that nearer, cheaper, and warm and dry are better, so ignore them if you like long journeys or snow.</p>
+    <p><b>Suggested scores</b> follow fixed rules. They assume that nearer and cheaper are better, so ignore them if you like long journeys.</p>
     <table>
-      <tr><th>Score</th><th>Distance</th><th>Prices compared with home</th><th>Afternoon temperature</th></tr>
+      <tr><th>Score</th><th>Distance</th><th>Prices compared with home</th><th>Afternoon temperature, if you like it warm</th></tr>
       <tr><td>5</td><td>up to 1,000 km</td><td>at least 40% lower</td><td>20 to 28°C</td></tr>
       <tr><td>4</td><td>up to 2,500 km</td><td>15 to 39% lower</td><td>16 to 19 or 29 to 31°C</td></tr>
       <tr><td>3</td><td>up to 5,000 km</td><td>within 14%</td><td>11 to 15 or 32 to 34°C</td></tr>
       <tr><td>2</td><td>up to 9,000 km</td><td>15 to 39% higher</td><td>5 to 10 or 35 to 38°C</td></tr>
       <tr><td>1</td><td>further</td><td>at least 40% higher</td><td>colder or hotter</td></tr>
     </table>
-    <p>Weather loses one point if it rains on 16 days or more in the month.</p>
+    <p>If you tick another kind of weather under “What do you like?”, the best temperatures are 28 to 36°C for hot, 10 to 19°C for cool and 2°C or less for cold and snow. If you tick several, the one that fits best counts. Weather loses one point if it rains on 16 days or more in the month, unless you tick “Rain is fine”. We have no snow measurements: snow is likely when it’s cold and there are enough wet days, and cold places with fewer than 4 wet days lose a point.</p>
     <p>Beauty and special places are a matter of taste, so their suggestions follow what you tick under “What do you like?”. One matching landscape or place gives a 4, and two or more give a 5. No match gives a 3 rather than a 1, because the lists are short and can’t show everything.</p>
     <p><b>Beauty</b> lists the main landscapes. We wrote these from general knowledge, so they are a rough guide.</p>
     <p><b>Special places</b> are a handful of ideas chosen for this app, not a ranking. The names link to Wikipedia. Descriptions and World Heritage labels come from <a href="https://www.wikidata.org/">Wikidata</a>.</p>

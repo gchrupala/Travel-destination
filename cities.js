@@ -344,6 +344,7 @@ Roatán|hn~Island|16.32|-86.54
 Galápagos Islands|ec~Islands|-0.74|-90.31|kmnmkjhhghhj42-.,2545220|Galapagos
 Easter Island|cl~Island|-27.15|-109.42|ghgfdbaaabdf(&##%&))'#&&|Rapa Nui
 Patagonia|ar~Region|-50.34|-72.28|__[XTQPRVY[^((*,+*+**)()
+High Tatras|sk~Mountains|49.14|20.24|KMRX]bdd^XQL322143401123|Vysoké Tatry;Tatry Wysokie;Hohe Tatra;Slovak Tatras
 Chongqing|cn|29.56|106.56|VY_ehkooic]W0/13550/2541
 Guangzhou|cn|23.12|113.25|_adhlmnnmkgb-.3258440**+
 Shenzhen|cn|22.55|114.07|abdhkmnnmjgc*,//37551*))
@@ -6353,6 +6354,7 @@ Object.assign(PLACES, {
   "@Galápagos Islands": [["Galápagos National Park", "Galápagos National Park", "National park and UNESCO World Heritage Site in Ecuador", 1, "n"], ["Charles Darwin Foundation", "Charles Darwin Research Station", "Biological research institute in the Galapagos Islands, Ecuador", 0, "u"], ["Bartolomé Island", "Bartolomé Island", "Island in the Pacific Ocean", 0, "n"], ["Isabela Island", "Isabela Island (Galápagos)", "Largest of the Galápagos Islands", 0, "n"]],
   "@Easter Island": [["Rapa Nui National Park", "Rapa Nui National Park", "Chilean national park, in Easter Island", 1, "cn"], ["Ahu Tongariki", "Ahu Tongariki", "Ahu on Easter Island", 0, "c"], ["Rano Raraku", "Rano Raraku", "Volcanic crater on Easter Island", 0, "cn"], ["Orongo", "Orongo", "Stone village and ceremonial center on Easter Island", 0, "c"]],
   "@Patagonia": [["Perito Moreno Glacier", "Perito Moreno Glacier", "Glacier located in the Patagonian Andes", 0, "n"], ["Fitz Roy", "Fitz Roy", "Mountain on the border of Argentina and Chile", 0, "n"], ["Cueva de las Manos", "Cueva de las Manos", "Cave with cave paintings in Santa Cruz, Argentina", 1, "c"], ["Valdes Peninsula", "Valdés Peninsula", "Argentinian peninsula", 1, "n"]],
+  "@High Tatras": [["Štrbské pleso", "Štrbské pleso", "Lake in the High Tatra Mountains", 0, "n"], ["Lomnický štít", "Lomnický štít", "Mountain in Slovakia", 0, "n"], ["Belianska Cave", "Belianska Cave", "Cave in Slovakia", 0, "n"], ["Tatra Electric Railway", "Tatra Electric Railway", "Railway line in Slovakia", 0, "l"]],
 });
 
 Object.assign(LANDSCAPES, {
@@ -6700,4 +6702,5 @@ Object.assign(LANDSCAPES, {
   "@Galápagos Islands": [["volcanoes", "m"], ["lava coast", "b"], ["dry cactus scrub", "d"], ["white beaches", "b"]],
   "@Easter Island": [["grassy volcanoes", "mg"], ["rocky coast", "b"], ["small beaches", "b"]],
   "@Patagonia": [["glaciers", "m"], ["jagged peaks", "m"], ["windy steppe", "d"], ["lakes", "w"]],
+  "@High Tatras": [["rocky peaks", "m"], ["mountain lakes", "mw"], ["spruce forest", "f"], ["waterfalls", "w"]],
 });

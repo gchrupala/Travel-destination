@@ -342,3 +342,4 @@ hn Roatán (island, Coxen Hole)/Roatan: coral reefs #b|white beaches #b|green hi
 ec Galápagos Islands (islands, Puerto Ayora)/Galapagos: volcanoes #m|lava coast #b|dry cactus scrub #d|white beaches #b ; Galápagos National Park #n|Charles Darwin Research Station=Charles Darwin Foundation #u|Bartolomé Island #n|Isabela Island (Galápagos)=Isabela Island #n
 cl Easter Island (island, Hanga Roa)/Rapa Nui: grassy volcanoes #mg|rocky coast #b|small beaches #b ; Rapa Nui National Park #cn|Ahu Tongariki #c|Rano Raraku #cn|Orongo #c
 ar Patagonia (region, El Calafate): glaciers #m|jagged peaks #m|windy steppe #d|lakes #w ; Perito Moreno Glacier #n|Fitz Roy #n|Cueva de las Manos #c|Valdés Peninsula=Valdes Peninsula #n
+sk High Tatras (mountains, Vysoké Tatry)/Vysoké Tatry/Tatry Wysokie/Hohe Tatra/Slovak Tatras: rocky peaks #m|mountain lakes #mw|spruce forest #f|waterfalls #w ; Štrbské pleso #n|Lomnický štít #n|Belianska Cave #n|Tatra Electric Railway #l
